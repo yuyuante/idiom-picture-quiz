@@ -33,13 +33,22 @@ export interface StoragePort { getItem(key: string): string | null; setItem(key:
 export type StorageProvider = () => StoragePort;
 const browserStorage: StorageProvider = () => globalThis.localStorage;
 
-export function loadProgress(catalog: readonly Idiom[], storage: StorageProvider = browserStorage): { progress: Progress; failed: boolean } {
+export function loadProgressDetailed(catalog: readonly Idiom[], storage: StorageProvider = browserStorage): { progress: Progress; failed: boolean; failure?: 'invalid' | 'storage' } {
+  let raw: string | null;
   try {
-    const raw = storage().getItem(CONFIG.storageKey);
+    raw = storage().getItem(CONFIG.storageKey);
+  } catch { return { progress: initialProgress(), failed: true, failure: 'storage' }; }
+  try {
     if (raw === null) return { progress: initialProgress(), failed: false };
     const progress = validateProgress(JSON.parse(raw), catalog);
-    return { progress: progress ?? initialProgress(), failed: progress === null };
-  } catch { return { progress: initialProgress(), failed: true }; }
+    return progress ? { progress, failed: false } : { progress: initialProgress(), failed: true, failure: 'invalid' };
+  } catch { return { progress: initialProgress(), failed: true, failure: 'invalid' }; }
+}
+
+// 保留原有讀取介面，畫面另用詳細結果區分錯誤原因。
+export function loadProgress(catalog: readonly Idiom[], storage: StorageProvider = browserStorage): { progress: Progress; failed: boolean } {
+  const { progress, failed } = loadProgressDetailed(catalog, storage);
+  return { progress, failed };
 }
 
 export function saveProgress(progress: Progress, storage: StorageProvider = browserStorage): boolean {

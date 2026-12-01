@@ -5,9 +5,13 @@ import { VitePWA } from 'vite-plugin-pwa';
 export default defineConfig({
   plugins: [react(), VitePWA({
     registerType: 'autoUpdate',
-    // 第 2 階段先確保授權原檔可離線讀取；完整應用資訊於第 4 階段補齊。
-    manifest: false,
+    manifest: {
+      name: '看圖猜成語', short_name: '看圖猜成語', lang: 'zh-Hant-TW',
+      display: 'standalone', start_url: './', scope: './',
+      theme_color: '#235d50', background_color: '#f1f4ed',
+      icons: [192, 512].map(size => ({ src: `icons/icon-${size}.png`, sizes: `${size}x${size}`, type: 'image/png' })),
+    },
     workbox: { globPatterns: ['**/*.{js,css,html,json,webp,png,svg,ico,pdf,txt,webmanifest}'] },
   })],
-  test: { environment: 'node' },
+  test: { environment: 'node', exclude: ['e2e/**', 'node_modules/**', 'dist/**', '.playwright-browsers/**'] },
 });
