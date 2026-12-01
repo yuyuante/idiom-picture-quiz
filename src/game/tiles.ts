@@ -1,6 +1,7 @@
 import { CONFIG } from './config';
 import { shuffle } from './rng';
 import { similarChars } from './similar-chars';
+import { variantChars } from './variant-chars';
 import type { Idiom, Tile } from './types';
 
 export function buildTiles(idiom: Idiom, catalog: readonly Idiom[]): Tile[] {
@@ -8,6 +9,7 @@ export function buildTiles(idiom: Idiom, catalog: readonly Idiom[]): Tile[] {
   if (answer.length !== CONFIG.answerLength || new Set(answer).size !== CONFIG.answerLength) {
     throw new Error('答案必須包含四個不重複的字');
   }
+  const excluded = new Set([...answer, ...answer.flatMap(char => variantChars[char] ?? [])]);
   const nearby = answer.flatMap(char => {
     if ((similarChars[char]?.length ?? 0) < 2) throw new Error(`尚未編寫「${char}」的形近字與義近字`);
     return similarChars[char];
@@ -15,7 +17,7 @@ export function buildTiles(idiom: Idiom, catalog: readonly Idiom[]): Tile[] {
   const pool = [...new Set([
     ...shuffle(nearby, idiom.id),
     ...shuffle(catalog.filter(item => item.id !== idiom.id).flatMap(item => [...item.text]), idiom.id),
-  ])].filter(char => !answer.includes(char));
+  ])].filter(char => !excluded.has(char));
   const needed = CONFIG.tileCount - CONFIG.answerLength;
   if (pool.length < needed) throw new Error('干擾字不足二十個');
   return shuffle([...answer, ...pool.slice(0, needed)], idiom.id)

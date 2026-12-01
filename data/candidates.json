@@ -1,0 +1,876 @@
+{
+  "status": "待審查",
+  "version": "dict_idioms_2020_20260929",
+  "checkedOn": "2026-12-01",
+  "candidates": [
+    {
+      "list": "primary",
+      "order": 1,
+      "text": "畫蛇添足",
+      "isMainText": true,
+      "entryId": "23",
+      "sourceNumber": "23",
+      "sourceRow": 24,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%95%AB%E8%9B%87%E6%B7%BB%E8%B6%B3&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 2,
+      "text": "對牛彈琴",
+      "isMainText": true,
+      "entryId": "47",
+      "sourceNumber": "47",
+      "sourceRow": 48,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%B0%8D%E7%89%9B%E5%BD%88%E7%90%B4&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 3,
+      "text": "守株待兔",
+      "isMainText": true,
+      "entryId": "39",
+      "sourceNumber": "39",
+      "sourceRow": 40,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%AE%88%E6%A0%AA%E5%BE%85%E5%85%94&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 4,
+      "text": "井底之蛙",
+      "isMainText": true,
+      "entryId": "380",
+      "sourceNumber": "380",
+      "sourceRow": 381,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%BA%95%E5%BA%95%E4%B9%8B%E8%9B%99&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 5,
+      "text": "亡羊補牢",
+      "isMainText": true,
+      "entryId": "482",
+      "sourceNumber": "482",
+      "sourceRow": 483,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%BA%A1%E7%BE%8A%E8%A3%9C%E7%89%A2&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 6,
+      "text": "狐假虎威",
+      "isMainText": true,
+      "entryId": "32",
+      "sourceNumber": "32",
+      "sourceRow": 33,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%8B%90%E5%81%87%E8%99%8E%E5%A8%81&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 7,
+      "text": "盲人摸象",
+      "isMainText": true,
+      "entryId": "320",
+      "sourceNumber": "320",
+      "sourceRow": 321,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%9B%B2%E4%BA%BA%E6%91%B8%E8%B1%A1&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 8,
+      "text": "掩耳盜鈴",
+      "isMainText": true,
+      "entryId": "2",
+      "sourceNumber": "2",
+      "sourceRow": 3,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%8E%A9%E8%80%B3%E7%9B%9C%E9%88%B4&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 9,
+      "text": "畫龍點睛",
+      "isMainText": true,
+      "entryId": "382",
+      "sourceNumber": "382",
+      "sourceRow": 383,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%95%AB%E9%BE%8D%E9%BB%9E%E7%9D%9B&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 10,
+      "text": "鶴立雞群",
+      "isMainText": true,
+      "entryId": "217",
+      "sourceNumber": "217",
+      "sourceRow": 218,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%B6%B4%E7%AB%8B%E9%9B%9E%E7%BE%A4&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 11,
+      "text": "刻舟求劍",
+      "isMainText": true,
+      "entryId": "43",
+      "sourceNumber": "43",
+      "sourceRow": 44,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%88%BB%E8%88%9F%E6%B1%82%E5%8A%8D&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 12,
+      "text": "自相矛盾",
+      "isMainText": true,
+      "entryId": "89",
+      "sourceNumber": "89",
+      "sourceRow": 90,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%87%AA%E7%9B%B8%E7%9F%9B%E7%9B%BE&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 13,
+      "text": "望梅止渴",
+      "isMainText": true,
+      "entryId": "26",
+      "sourceNumber": "26",
+      "sourceRow": 27,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9C%9B%E6%A2%85%E6%AD%A2%E6%B8%B4&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 14,
+      "text": "胸有成竹",
+      "isMainText": true,
+      "entryId": "9",
+      "sourceNumber": "9",
+      "sourceRow": 10,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%83%B8%E6%9C%89%E6%88%90%E7%AB%B9&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 15,
+      "text": "如魚得水",
+      "isMainText": true,
+      "entryId": "187",
+      "sourceNumber": "187",
+      "sourceRow": 188,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%A6%82%E9%AD%9A%E5%BE%97%E6%B0%B4&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 16,
+      "text": "水滴石穿",
+      "isMainText": true,
+      "entryId": "179",
+      "sourceNumber": "179",
+      "sourceRow": 180,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%B0%B4%E6%BB%B4%E7%9F%B3%E7%A9%BF&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 17,
+      "text": "雪中送炭",
+      "isMainText": true,
+      "entryId": "135",
+      "sourceNumber": "135",
+      "sourceRow": 136,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%9B%AA%E4%B8%AD%E9%80%81%E7%82%AD&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 18,
+      "text": "錦上添花",
+      "isMainText": true,
+      "entryId": "279",
+      "sourceNumber": "279",
+      "sourceRow": 280,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%8C%A6%E4%B8%8A%E6%B7%BB%E8%8A%B1&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 19,
+      "text": "打草驚蛇",
+      "isMainText": true,
+      "entryId": "55",
+      "sourceNumber": "55",
+      "sourceRow": 56,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%89%93%E8%8D%89%E9%A9%9A%E8%9B%87&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 20,
+      "text": "九牛一毛",
+      "isMainText": true,
+      "entryId": "343",
+      "sourceNumber": "343",
+      "sourceRow": 344,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B9%9D%E7%89%9B%E4%B8%80%E6%AF%9B&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 21,
+      "text": "杯弓蛇影",
+      "isMainText": true,
+      "entryId": "49",
+      "sourceNumber": "49",
+      "sourceRow": 50,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9D%AF%E5%BC%93%E8%9B%87%E5%BD%B1&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 22,
+      "text": "一箭雙鵰",
+      "isMainText": true,
+      "entryId": "1555",
+      "sourceNumber": "1554",
+      "sourceRow": 1555,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B8%80%E7%AE%AD%E9%9B%99%E9%B5%B0&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 23,
+      "text": "騎虎難下",
+      "isMainText": true,
+      "entryId": "70",
+      "sourceNumber": "70",
+      "sourceRow": 71,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%A8%8E%E8%99%8E%E9%9B%A3%E4%B8%8B&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 24,
+      "text": "抱薪救火",
+      "isMainText": true,
+      "entryId": "154",
+      "sourceNumber": "154",
+      "sourceRow": 155,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%8A%B1%E8%96%AA%E6%95%91%E7%81%AB&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 25,
+      "text": "走馬看花",
+      "isMainText": true,
+      "entryId": "44",
+      "sourceNumber": "44",
+      "sourceRow": 45,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%B5%B0%E9%A6%AC%E7%9C%8B%E8%8A%B1&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 26,
+      "text": "葉公好龍",
+      "isMainText": true,
+      "entryId": "486",
+      "sourceNumber": "486",
+      "sourceRow": 487,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%91%89%E5%85%AC%E5%A5%BD%E9%BE%8D&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 27,
+      "text": "對症下藥",
+      "isMainText": true,
+      "entryId": "277",
+      "sourceNumber": "277",
+      "sourceRow": 278,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%B0%8D%E7%97%87%E4%B8%8B%E8%97%A5&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 28,
+      "text": "老馬識途",
+      "isMainText": true,
+      "entryId": "36",
+      "sourceNumber": "36",
+      "sourceRow": 37,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%80%81%E9%A6%AC%E8%AD%98%E9%80%94&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 29,
+      "text": "驚弓之鳥",
+      "isMainText": true,
+      "entryId": "17",
+      "sourceNumber": "17",
+      "sourceRow": 18,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%A9%9A%E5%BC%93%E4%B9%8B%E9%B3%A5&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 30,
+      "text": "杯水車薪",
+      "isMainText": true,
+      "entryId": "119",
+      "sourceNumber": "119",
+      "sourceRow": 120,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9D%AF%E6%B0%B4%E8%BB%8A%E8%96%AA&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 31,
+      "text": "南轅北轍",
+      "isMainText": true,
+      "entryId": "28",
+      "sourceNumber": "28",
+      "sourceRow": 29,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%8D%97%E8%BD%85%E5%8C%97%E8%BD%8D&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 32,
+      "text": "杞人憂天",
+      "isMainText": true,
+      "entryId": "37",
+      "sourceNumber": "37",
+      "sourceRow": 38,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9D%9E%E4%BA%BA%E6%86%82%E5%A4%A9&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 33,
+      "text": "鷸蚌相爭",
+      "isMainText": true,
+      "entryId": "1471",
+      "sourceNumber": "1470",
+      "sourceRow": 1471,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%B7%B8%E8%9A%8C%E7%9B%B8%E7%88%AD&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 34,
+      "text": "塞翁失馬",
+      "isMainText": true,
+      "entryId": "534",
+      "sourceNumber": "534",
+      "sourceRow": 535,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%A1%9E%E7%BF%81%E5%A4%B1%E9%A6%AC&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 35,
+      "text": "螳臂當車",
+      "isMainText": true,
+      "entryId": "60",
+      "sourceNumber": "60",
+      "sourceRow": 61,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%9E%B3%E8%87%82%E7%95%B6%E8%BB%8A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 36,
+      "text": "狗尾續貂",
+      "isMainText": true,
+      "entryId": "501",
+      "sourceNumber": "501",
+      "sourceRow": 502,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%8B%97%E5%B0%BE%E7%BA%8C%E8%B2%82&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 37,
+      "text": "指鹿為馬",
+      "isMainText": true,
+      "entryId": "11",
+      "sourceNumber": "11",
+      "sourceRow": 12,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%8C%87%E9%B9%BF%E7%82%BA%E9%A6%AC&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 38,
+      "text": "囫圇吞棗",
+      "isMainText": true,
+      "entryId": "4",
+      "sourceNumber": "4",
+      "sourceRow": 5,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%9B%AB%E5%9C%87%E5%90%9E%E6%A3%97&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 39,
+      "text": "破釜沉舟",
+      "isMainText": true,
+      "entryId": "1718",
+      "sourceNumber": "1714",
+      "sourceRow": 1715,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%A0%B4%E9%87%9C%E6%B2%89%E8%88%9F&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 40,
+      "text": "臥薪嘗膽",
+      "isMainText": true,
+      "entryId": "198",
+      "sourceNumber": "198",
+      "sourceRow": 199,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%87%A5%E8%96%AA%E5%98%97%E8%86%BD&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 41,
+      "text": "紙上談兵",
+      "isMainText": true,
+      "entryId": "50",
+      "sourceNumber": "50",
+      "sourceRow": 51,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%B4%99%E4%B8%8A%E8%AB%87%E5%85%B5&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 42,
+      "text": "負荊請罪",
+      "isMainText": true,
+      "entryId": "46",
+      "sourceNumber": "46",
+      "sourceRow": 47,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%B2%A0%E8%8D%8A%E8%AB%8B%E7%BD%AA&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 43,
+      "text": "完璧歸趙",
+      "isMainText": true,
+      "entryId": "340",
+      "sourceNumber": "340",
+      "sourceRow": 341,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%AE%8C%E7%92%A7%E6%AD%B8%E8%B6%99&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 44,
+      "text": "圖窮匕見",
+      "isMainText": true,
+      "entryId": "806",
+      "sourceNumber": "806",
+      "sourceRow": 807,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%9C%96%E7%AA%AE%E5%8C%95%E8%A6%8B&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 45,
+      "text": "買櫝還珠",
+      "isMainText": true,
+      "entryId": "199",
+      "sourceNumber": "199",
+      "sourceRow": 200,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%B2%B7%E6%AB%9D%E9%82%84%E7%8F%A0&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 46,
+      "text": "削足適履",
+      "isMainText": true,
+      "entryId": "873",
+      "sourceNumber": "873",
+      "sourceRow": 874,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%89%8A%E8%B6%B3%E9%81%A9%E5%B1%A5&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 47,
+      "text": "緣木求魚",
+      "isMainText": true,
+      "entryId": "86",
+      "sourceNumber": "86",
+      "sourceRow": 87,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%B7%A3%E6%9C%A8%E6%B1%82%E9%AD%9A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 48,
+      "text": "班門弄斧",
+      "isMainText": true,
+      "entryId": "5",
+      "sourceNumber": "5",
+      "sourceRow": 6,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%8F%AD%E9%96%80%E5%BC%84%E6%96%A7&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 49,
+      "text": "黔驢技窮",
+      "isMainText": true,
+      "entryId": "356",
+      "sourceNumber": "356",
+      "sourceRow": 357,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%BB%94%E9%A9%A2%E6%8A%80%E7%AA%AE&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 50,
+      "text": "東施效顰",
+      "isMainText": true,
+      "entryId": "176",
+      "sourceNumber": "176",
+      "sourceRow": 177,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9D%B1%E6%96%BD%E6%95%88%E9%A1%B0&qTp=1"
+    },
+    {
+      "list": "reserve",
+      "order": 1,
+      "text": "雞鳴狗盜",
+      "isMainText": true,
+      "entryId": "474",
+      "sourceNumber": "474",
+      "sourceRow": 475,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%9B%9E%E9%B3%B4%E7%8B%97%E7%9B%9C&qTp=1"
+    },
+    {
+      "list": "reserve",
+      "order": 2,
+      "text": "魚目混珠",
+      "isMainText": true,
+      "entryId": "350",
+      "sourceNumber": "350",
+      "sourceRow": 351,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%AD%9A%E7%9B%AE%E6%B7%B7%E7%8F%A0&qTp=1"
+    },
+    {
+      "list": "reserve",
+      "order": 3,
+      "text": "一丘之貉",
+      "isMainText": true,
+      "entryId": "3",
+      "sourceNumber": "3",
+      "sourceRow": 4,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B8%80%E4%B8%98%E4%B9%8B%E8%B2%89&qTp=1"
+    },
+    {
+      "list": "reserve",
+      "order": 4,
+      "text": "投鼠忌器",
+      "isMainText": true,
+      "entryId": "71",
+      "sourceNumber": "71",
+      "sourceRow": 72,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%8A%95%E9%BC%A0%E5%BF%8C%E5%99%A8&qTp=1"
+    },
+    {
+      "list": "reserve",
+      "order": 5,
+      "text": "愚公移山",
+      "isMainText": true,
+      "entryId": "267",
+      "sourceNumber": "267",
+      "sourceRow": 268,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%84%9A%E5%85%AC%E7%A7%BB%E5%B1%B1&qTp=1"
+    },
+    {
+      "list": "reserve",
+      "order": 6,
+      "text": "夜郎自大",
+      "isMainText": true,
+      "entryId": "29",
+      "sourceNumber": "29",
+      "sourceRow": 30,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%A4%9C%E9%83%8E%E8%87%AA%E5%A4%A7&qTp=1"
+    }
+  ],
+  "replacements": [],
+  "selected": [
+    {
+      "id": "01",
+      "text": "畫蛇添足",
+      "entryId": "23"
+    },
+    {
+      "id": "02",
+      "text": "對牛彈琴",
+      "entryId": "47"
+    },
+    {
+      "id": "03",
+      "text": "守株待兔",
+      "entryId": "39"
+    },
+    {
+      "id": "04",
+      "text": "井底之蛙",
+      "entryId": "380"
+    },
+    {
+      "id": "05",
+      "text": "亡羊補牢",
+      "entryId": "482"
+    },
+    {
+      "id": "06",
+      "text": "狐假虎威",
+      "entryId": "32"
+    },
+    {
+      "id": "07",
+      "text": "盲人摸象",
+      "entryId": "320"
+    },
+    {
+      "id": "08",
+      "text": "掩耳盜鈴",
+      "entryId": "2"
+    },
+    {
+      "id": "09",
+      "text": "畫龍點睛",
+      "entryId": "382"
+    },
+    {
+      "id": "10",
+      "text": "鶴立雞群",
+      "entryId": "217"
+    },
+    {
+      "id": "11",
+      "text": "刻舟求劍",
+      "entryId": "43"
+    },
+    {
+      "id": "12",
+      "text": "自相矛盾",
+      "entryId": "89"
+    },
+    {
+      "id": "13",
+      "text": "望梅止渴",
+      "entryId": "26"
+    },
+    {
+      "id": "14",
+      "text": "胸有成竹",
+      "entryId": "9"
+    },
+    {
+      "id": "15",
+      "text": "如魚得水",
+      "entryId": "187"
+    },
+    {
+      "id": "16",
+      "text": "水滴石穿",
+      "entryId": "179"
+    },
+    {
+      "id": "17",
+      "text": "雪中送炭",
+      "entryId": "135"
+    },
+    {
+      "id": "18",
+      "text": "錦上添花",
+      "entryId": "279"
+    },
+    {
+      "id": "19",
+      "text": "打草驚蛇",
+      "entryId": "55"
+    },
+    {
+      "id": "20",
+      "text": "九牛一毛",
+      "entryId": "343"
+    },
+    {
+      "id": "21",
+      "text": "杯弓蛇影",
+      "entryId": "49"
+    },
+    {
+      "id": "22",
+      "text": "一箭雙鵰",
+      "entryId": "1555"
+    },
+    {
+      "id": "23",
+      "text": "騎虎難下",
+      "entryId": "70"
+    },
+    {
+      "id": "24",
+      "text": "抱薪救火",
+      "entryId": "154"
+    },
+    {
+      "id": "25",
+      "text": "走馬看花",
+      "entryId": "44"
+    },
+    {
+      "id": "26",
+      "text": "葉公好龍",
+      "entryId": "486"
+    },
+    {
+      "id": "27",
+      "text": "對症下藥",
+      "entryId": "277"
+    },
+    {
+      "id": "28",
+      "text": "老馬識途",
+      "entryId": "36"
+    },
+    {
+      "id": "29",
+      "text": "驚弓之鳥",
+      "entryId": "17"
+    },
+    {
+      "id": "30",
+      "text": "杯水車薪",
+      "entryId": "119"
+    },
+    {
+      "id": "31",
+      "text": "南轅北轍",
+      "entryId": "28"
+    },
+    {
+      "id": "32",
+      "text": "杞人憂天",
+      "entryId": "37"
+    },
+    {
+      "id": "33",
+      "text": "鷸蚌相爭",
+      "entryId": "1471"
+    },
+    {
+      "id": "34",
+      "text": "塞翁失馬",
+      "entryId": "534"
+    },
+    {
+      "id": "35",
+      "text": "螳臂當車",
+      "entryId": "60"
+    },
+    {
+      "id": "36",
+      "text": "狗尾續貂",
+      "entryId": "501"
+    },
+    {
+      "id": "37",
+      "text": "指鹿為馬",
+      "entryId": "11"
+    },
+    {
+      "id": "38",
+      "text": "囫圇吞棗",
+      "entryId": "4"
+    },
+    {
+      "id": "39",
+      "text": "破釜沉舟",
+      "entryId": "1718"
+    },
+    {
+      "id": "40",
+      "text": "臥薪嘗膽",
+      "entryId": "198"
+    },
+    {
+      "id": "41",
+      "text": "紙上談兵",
+      "entryId": "50"
+    },
+    {
+      "id": "42",
+      "text": "負荊請罪",
+      "entryId": "46"
+    },
+    {
+      "id": "43",
+      "text": "完璧歸趙",
+      "entryId": "340"
+    },
+    {
+      "id": "44",
+      "text": "圖窮匕見",
+      "entryId": "806"
+    },
+    {
+      "id": "45",
+      "text": "買櫝還珠",
+      "entryId": "199"
+    },
+    {
+      "id": "46",
+      "text": "削足適履",
+      "entryId": "873"
+    },
+    {
+      "id": "47",
+      "text": "緣木求魚",
+      "entryId": "86"
+    },
+    {
+      "id": "48",
+      "text": "班門弄斧",
+      "entryId": "5"
+    },
+    {
+      "id": "49",
+      "text": "黔驢技窮",
+      "entryId": "356"
+    },
+    {
+      "id": "50",
+      "text": "東施效顰",
+      "entryId": "176"
+    }
+  ]
+}
