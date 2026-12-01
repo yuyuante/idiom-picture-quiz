@@ -1,0 +1,135 @@
+# 7.3 生圖紀錄
+
+狀態：待審查（等待使用者挑圖）。提示詞版本：v1。使用內建生圖工具。
+
+| 圖片 | 原始路徑 | 提示詞版本 | 產生時間（複製時記錄） |
+|---|---|---|---|
+| 01-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-8709638a-1b62-4c21-973c-452212378a75.png | v1 | 2026-12-02T00:51:25.6254833+08:00 |
+
+## 本次工作階段停止紀錄（2026-12-02T00:52:11+08:00）
+
+狀態：待審查。
+
+- 本次內建生圖呼叫成功 1 次：01-a，提示詞 v1。原始路徑：`C:\Users\user\.codex\generated_images\01a23283-9f31-76e2-9e0a-b9e76fe9ca50\exec-aea26acd-43b1-468f-969f-74d492af82d5.png`。產生時間：工具未提供時間戳；本次未於回傳當下擷取時間，無精確產生時間。停止紀錄時間見本節標題。
+- 未複製本次圖片：複製準備時發現原本不存在的 raw-images/ 已出現，且其中 01-a.png 與 log.md 使用另一原始圖片路徑。保留現有檔案，不覆寫。
+- 停止原因：偵測到本次操作以外的檔案新增，避免重複生圖及交錯寫入紀錄。建立目錄指令退出碼 1；未重試生圖。
+- 目前候選檔數：1。本次複製張數：0。生圖拒絕：無。HTTP 429 或額度不足：未遇到。
+- 缺少候選：01-b、02-a、02-b、03-a、03-b、04-a、04-b、05-a、05-b、06-a、06-b、07-a、07-b、08-a、08-b、09-a、09-b、10-a、10-b、11-a、11-b、12-a、12-b、13-a、13-b、14-a、14-b、15-a、15-b、16-a、16-b、17-a、17-b、18-a、18-b、19-a、19-b、20-a、20-b、21-a、21-b、22-a、22-b、23-a、23-b、24-a、24-b、25-a、25-b、26-a、26-b、27-a、27-b、28-a、28-b、29-a、29-b、30-a、30-b、31-a、31-b、32-a、32-b、33-a、33-b、34-a、34-b、35-a、35-b、36-a、36-b、37-a、37-b、38-a、38-b、39-a、39-b、40-a、40-b、41-a、41-b、42-a、42-b、43-a、43-b、44-a、44-b、45-a、45-b、46-a、46-b、47-a、47-b、48-a、48-b、49-a、49-b、50-a、50-b。
+- 未完成題號：01（缺 b）、02 至 50（缺 a、b）；以磁碟現況為準。
+- 未執行 git add、git commit、轉檔或挑圖。
+## 本次續作圖片
+
+| 圖片 | 原始路徑 | 提示詞版本 | 產生時間（複製時記錄） |
+|---|---|---|---|
+| 01-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-8b9ea35c-980b-46bc-8468-f38eb246d24a.png | v1 | 2026-12-02T00:52:15.7749914+08:00 |
+
+補充觀察（2026-12-02T00:52:31+08:00）：停止後再次執行 `Get-ChildItem raw-images -File`，已出現 01-b.png；目前觀察到 2 張候選，缺少 02 至 50 共 98 張。顯示其他來源仍在寫入，以上數量均為各次檢查當下快照。本次維持停止。檢查及紀錄指令退出碼 0。
+| 02-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-aa14fea4-edc9-4016-ac39-6470c542b1f2.png | v1 | 2026-12-02T00:52:45.7427547+08:00 |
+| 02-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-abbf18d5-ab6f-4b1a-863d-44fe57d2e47a.png | v1 | 2026-12-02T00:53:14.5896893+08:00 |
+| 03-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-c10cc600-55ce-4d00-86e1-f0a99c69fe0c.png | v1 | 2026-12-02T00:53:39.0691745+08:00 |
+| 03-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-4d03477e-ce8a-4433-999a-2d7c625d97ea.png | v1 | 2026-12-02T00:54:11.3919632+08:00 |
+| 04-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-578be950-d658-4ac5-bed7-9da1e5dd9477.png | v1 | 2026-12-02T00:54:36.4514000+08:00 |
+| 04-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-9eeaf453-62d3-41bb-b888-7fe4ec0a3c76.png | v1 | 2026-12-02T00:55:01.9768464+08:00 |
+| 05-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-ccb865f9-f328-4f3a-9e84-1105f15745a9.png | v1 | 2026-12-02T00:55:36.8193379+08:00 |
+| 05-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-54a79d4e-68ec-4a7d-90c0-6a7d1726a0d5.png | v1 | 2026-12-02T00:56:11.2200813+08:00 |
+| 06-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-87e805da-3956-4cfb-bb03-456b7f6adbce.png | v1 | 2026-12-02T00:56:43.2406154+08:00 |
+| 06-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-4a4c16e9-b45a-4e7d-949d-95a43c3620a1.png | v1 | 2026-12-02T00:57:07.3245231+08:00 |
+| 07-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-d60b58c7-a677-4ea1-bb5a-c9d666108973.png | v1 | 2026-12-02T00:57:37.5303391+08:00 |
+| 07-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-444f2d9c-0ae5-4769-b59f-fd9301f6e157.png | v1 | 2026-12-02T00:58:02.1242004+08:00 |
+| 08-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-944247e1-dc0b-4ad3-8de8-2afd0af801f3.png | v1 | 2026-12-02T00:58:30.7532500+08:00 |
+| 08-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-92ecc4fb-9d39-4138-aa6e-3d8ff2397b3d.png | v1 | 2026-12-02T00:58:58.5657277+08:00 |
+| 09-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-1137f9f8-a36c-4309-b4bc-39a6586e02b5.png | v1 | 2026-12-02T00:59:32.7932002+08:00 |
+| 09-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-893f1ecb-fb2c-4770-9f69-c8fcca0b0c64.png | v1 | 2026-12-02T01:00:08.4672301+08:00 |
+| 10-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-65eabfb4-5b22-4c13-93b6-838540b4c006.png | v1 | 2026-12-02T01:00:27.8133639+08:00 |
+| 10-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-04ddeae4-df57-4210-807e-724fe2679ed9.png | v1 | 2026-12-02T01:00:46.5644476+08:00 |
+| 11-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-a33454a1-f842-40c7-a4f6-788d2c46c1bc.png | v1 | 2026-12-02T01:01:08.2893056+08:00 |
+| 11-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-871d7c19-ce7b-4d23-8582-dd359fad724b.png | v1 | 2026-12-02T01:01:37.8075149+08:00 |
+| 12-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-62cf8f39-ffec-4991-bc7c-8515105bf7bf.png | v1 | 2026-12-02T01:02:03.6318568+08:00 |
+| 12-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-8dc2941a-fffe-438d-8c8d-3cbf21acc5ee.png | v1 | 2026-12-02T01:02:37.7404038+08:00 |
+| 13-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-bf953b6d-a8c7-4e3a-8ce4-c2a569529183.png | v1 | 2026-12-02T01:03:14.0805977+08:00 |
+| 13-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-bab6f45a-19a1-4dc9-bf5b-c244db7be2dc.png | v1 | 2026-12-02T01:03:50.7465808+08:00 |
+| 14-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-450b997c-6356-40a4-8e85-0b9dab7b4ec9.png | v1 | 2026-12-02T01:04:11.6136380+08:00 |
+| 14-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-af9fc819-90c1-4999-8ddf-775a2ad99518.png | v1 | 2026-12-02T01:04:35.3946936+08:00 |
+| 15-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-d60341ca-49a3-4cbe-830c-05f4b8f19a5c.png | v1 | 2026-12-02T01:05:00.6358688+08:00 |
+| 15-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-7e501fd1-e360-4d14-bebd-2a659915824a.png | v1 | 2026-12-02T01:05:24.5163094+08:00 |
+| 16-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-05f79c07-1940-4d21-aa30-edf243b82be5.png | v1 | 2026-12-02T01:05:55.1122825+08:00 |
+| 16-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-b6391862-5a8c-46ad-9a55-79e13bdabded.png | v1 | 2026-12-02T01:06:21.5967092+08:00 |
+| 17-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-64769b61-e315-4ea0-9276-8d3c138f4482.png | v1 | 2026-12-02T01:06:47.1475622+08:00 |
+| 17-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-af07a02a-1c7e-4069-9083-516d8b7deb1a.png | v1 | 2026-12-02T01:07:21.4221625+08:00 |
+| 18-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-7671bc29-3f8b-4f10-86e6-cdde6a7960f1.png | v1 | 2026-12-02T01:07:48.8932887+08:00 |
+| 18-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-66a9ecfa-4d3b-4cdc-a321-f10bbfddb6c2.png | v1 | 2026-12-02T01:08:16.8034110+08:00 |
+| 19-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-61ea9778-8b82-49dc-adde-2131f05d8084.png | v1 | 2026-12-02T01:08:47.6266524+08:00 |
+| 19-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-b1bd83e0-b960-4280-a3d1-cb6e49b8eff4.png | v1 | 2026-12-02T01:09:16.3947862+08:00 |
+| 20-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-b584d1b2-17a9-468d-9f6a-7dd2a7a4abb8.png | v1 | 2026-12-02T01:09:43.9513126+08:00 |
+| 20-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-a13ae66c-18a0-4e4c-863e-fa9d688b3566.png | v1 | 2026-12-02T01:10:07.4092266+08:00 |
+| 21-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-60ce1de8-4319-484e-a3b3-918ebcea19d5.png | v1 | 2026-12-02T01:10:34.2536043+08:00 |
+| 21-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-4923329c-c703-476f-9536-8868dfff5aa5.png | v1 | 2026-12-02T01:11:00.4157383+08:00 |
+| 22-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-c8ba6d8e-40c5-4094-82c4-dfd831b0b4fe.png | v1 | 2026-12-02T01:11:24.6330725+08:00 |
+| 22-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-6699c48b-95aa-4d69-a1a4-ff7333914621.png | v1 | 2026-12-02T01:11:51.1508913+08:00 |
+| 23-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-509df66c-629a-415f-9792-5fc0a23bd9f7.png | v1 | 2026-12-02T01:12:18.4583478+08:00 |
+| 23-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-c293b04f-300c-4e00-b498-4b8fc891bb9e.png | v1 | 2026-12-02T01:12:49.6667106+08:00 |
+| 24-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-d6e2b988-890d-489b-89a7-41013c9a118c.png | v1 | 2026-12-02T01:13:14.3326474+08:00 |
+| 24-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-1cab7c98-f2ac-4eb3-86a4-58df60b0b17b.png | v1 | 2026-12-02T01:13:37.6879091+08:00 |
+| 25-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-546dae94-c8d9-4ccf-8f4c-35827dadbb18.png | v1 | 2026-12-02T01:14:02.3311013+08:00 |
+| 25-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-b5742e14-68fc-41e5-b6b1-38af0f1136fc.png | v1 | 2026-12-02T01:14:27.5055053+08:00 |
+| 26-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-6ab16aae-2788-43a9-9dff-5ec9e5e12662.png | v1 | 2026-12-02T01:14:57.7368044+08:00 |
+| 26-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-0e324583-a5fb-453c-a178-2d66ee398236.png | v1 | 2026-12-02T01:15:27.6018129+08:00 |
+| 27-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-3a9fd18d-5ca2-427d-81c2-019281481147.png | v1 | 2026-12-02T01:15:49.1545472+08:00 |
+| 27-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-f28a0c6f-ba6c-4b72-a93d-ebd530245c20.png | v1 | 2026-12-02T01:16:10.1643056+08:00 |
+| 28-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-39743173-3a32-482d-ae27-3b8ab323176f.png | v1 | 2026-12-02T01:16:40.5720675+08:00 |
+| 28-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-2e033936-31e1-43f3-a3fb-dc9a65b942f1.png | v1 | 2026-12-02T01:17:07.4609892+08:00 |
+| 29-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-c5c56c50-d207-407d-9894-01ae393478cd.png | v1 | 2026-12-02T01:17:32.9726152+08:00 |
+| 29-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-5a416e25-df13-4b00-9c1b-d78f0c26df30.png | v1 | 2026-12-02T01:17:52.9799733+08:00 |
+| 30-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-f0990043-66ea-47bc-9cba-d9ce927b29d5.png | v1 | 2026-12-02T01:18:23.6520486+08:00 |
+| 30-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-f2c469ba-3516-4ef5-9cd5-05f1c9c12e3c.png | v1 | 2026-12-02T01:18:54.6481300+08:00 |
+| 31-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-3b061418-4d95-479a-b0f2-e23e286cc880.png | v1 | 2026-12-02T01:19:25.7062386+08:00 |
+| 31-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-ec81578f-3838-4621-8bf5-e0a62624c86d.png | v1 | 2026-12-02T01:19:55.8746579+08:00 |
+| 32-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-d3451643-6bf2-4ad7-894b-dc79df19e7d3.png | v1 | 2026-12-02T01:20:29.9806986+08:00 |
+| 32-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-2611423c-47b6-40c6-a1e9-624c2bb34a46.png | v1 | 2026-12-02T01:21:02.9006200+08:00 |
+| 33-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-40aa005f-95e8-4482-a222-b18e872ec7e3.png | v1 | 2026-12-02T01:21:37.4920909+08:00 |
+| 33-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-e78447d8-bf7d-49e0-96f4-d428344e15de.png | v1 | 2026-12-02T01:22:08.7754133+08:00 |
+| 34-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-f77d8344-1174-459a-bbf8-326d947d60a3.png | v1 | 2026-12-02T01:22:33.6952525+08:00 |
+| 34-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-81e80bd5-207a-45d8-b802-871a1650f6c1.png | v1 | 2026-12-02T01:22:58.1102531+08:00 |
+| 35-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-3b6cd6fe-eeeb-4974-88c0-088a2d9b27b7.png | v1 | 2026-12-02T01:23:22.1554584+08:00 |
+| 35-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-565dd507-50ae-4d64-b118-e53ea019ee39.png | v1 | 2026-12-02T01:23:48.3153093+08:00 |
+| 36-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-7d7db6e5-5cf5-4bb8-82aa-9d93e9f01fd1.png | v1 | 2026-12-02T01:24:20.4483649+08:00 |
+| 36-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-d4ed6755-fa6d-43cd-9154-e975a95d7666.png | v1 | 2026-12-02T01:24:53.6379591+08:00 |
+| 37-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-31ed9bc9-e767-4847-b4e5-0d2d7477f108.png | v1 | 2026-12-02T01:25:27.4967527+08:00 |
+| 37-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-d11dd381-b187-4490-b377-2e030badaa26.png | v1 | 2026-12-02T01:25:58.4281410+08:00 |
+| 38-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-739d2761-82ed-4985-8725-c74e9e2f2dc1.png | v1 | 2026-12-02T01:26:20.3803584+08:00 |
+| 38-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-862546e8-b81a-44fb-8623-65cc6ce6f724.png | v1 | 2026-12-02T01:26:44.2029413+08:00 |
+| 39-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-4e5d3a76-330a-4fb5-ae1a-704fd7709517.png | v1 | 2026-12-02T01:27:23.3705610+08:00 |
+| 39-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-d0123dde-ed80-4c99-a9ca-68232e1cb8aa.png | v1 | 2026-12-02T01:28:01.5295146+08:00 |
+| 40-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-7cada2ea-38f3-4199-b224-4a42186fe2b8.png | v1 | 2026-12-02T01:28:28.4829287+08:00 |
+| 40-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-2814a6a4-9b1d-443b-92b2-4e1739525360.png | v1 | 2026-12-02T01:28:55.4134581+08:00 |
+| 41-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-72e25692-bc0e-42d5-bf83-f16683b7a1cb.png | v1 | 2026-12-02T01:29:27.2118891+08:00 |
+| 41-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-2f2484a9-88a2-46f3-9dab-dcfba3ba0cba.png | v1 | 2026-12-02T01:29:56.8454267+08:00 |
+| 42-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-1a54d797-3ce5-467d-9715-592d8ec2c2f1.png | v1 | 2026-12-02T01:30:27.5025547+08:00 |
+| 42-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-fe8e368d-2529-4faa-9886-69801ca41978.png | v1 | 2026-12-02T01:31:00.9374164+08:00 |
+| 43-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-3489af92-29f7-4415-9725-1561cc64492c.png | v1 | 2026-12-02T01:31:34.9562920+08:00 |
+| 43-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-41073e38-5ab5-4e99-9e19-8e1877fd52e1.png | v1 | 2026-12-02T01:32:07.3112177+08:00 |
+| 44-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-eed5896d-65c3-4303-83f3-4b4b30936206.png | v1 | 2026-12-02T01:32:40.4962041+08:00 |
+| 44-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-a830edca-7fba-43ac-9de7-5cef19a7c05a.png | v1 | 2026-12-02T01:33:15.0838656+08:00 |
+| 45-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-010b600f-b555-4ed8-9339-ddc2db7c481f.png | v1 | 2026-12-02T01:33:47.9665712+08:00 |
+| 45-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-64d2a1dc-4c98-4201-8781-64bd151b181d.png | v1 | 2026-12-02T01:34:19.0195347+08:00 |
+| 46-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-533f2e75-616d-4582-ae13-0c4b7eec0238.png | v1 | 2026-12-02T01:34:42.2409083+08:00 |
+| 47-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-3f341bd4-07aa-4183-ad5b-f5be5867b3c4.png | v1 | 2026-12-02T01:35:12.4377089+08:00 |
+| 47-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-7456a8fc-5f6e-4b66-bb5d-ee9683f23bdd.png | v1 | 2026-12-02T01:35:41.3823955+08:00 |
+| 48-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-a8d6ff02-efb9-4873-aac8-45b0ada0868f.png | v1 | 2026-12-02T01:36:20.2905685+08:00 |
+| 48-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-38f288a9-af58-4096-8b78-633dd019e1fc.png | v1 | 2026-12-02T01:36:56.5490142+08:00 |
+| 49-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-8b675511-0afc-4dc0-8be0-b564278cf19c.png | v1 | 2026-12-02T01:37:22.8241392+08:00 |
+| 49-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-e2ecfc2b-3c45-4bc2-b06d-e6817d942c7f.png | v1 | 2026-12-02T01:37:48.0149631+08:00 |
+| 50-a.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-265d4a83-0b4b-4221-8bc3-65ff8f962f19.png | v1 | 2026-12-02T01:38:13.1639037+08:00 |
+| 50-b.png | C:\Users\user\.codex\generated_images\01a23283-850e-73b2-aafb-620cb840a5b2\exec-b5caf00b-6250-4b47-b49e-9922040689f2.png | v1 | 2026-12-02T01:38:37.0934564+08:00 |
+
+## 拒絕紀錄
+
+- 46-b.png：工具拒絕，跳過該題。原因：image generation failed: http 400 Bad Request: Some("{\n  \"error\": {\n    \"message\": \"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID f3206d72-a16c-4ad6-b365-efc1d59ee449. safety_violations=[violence].\",\n    \"type\": \"image_generation_user_error\",\n    \"param\": null,\n    \"code\": \"moderation_blocked\",\n    \"moderation_details\": {\n      \"moderation_stage\": \"input\",\n      \"categories\": [\n        \"violence\"\n      ]\n    }\n  }\n}")
+
+## 本次結果
+
+- 已保存：99 張。01–45、47–50 題各 2 張，46 題僅 a。
+- 未完成圖片：46-b.png（工具拒絕，未重試）。
+- 工具其他失敗：0；HTTP 429 或額度不足：0；重試：0 次。
+- 停止原因：50 題皆已嘗試，等待使用者填寫 raw-images/selection.json。
+- 檔案與紀錄檢查：7 項通過，0 項失敗，退出碼 0；99 張 SHA256 與原始檔一致。
