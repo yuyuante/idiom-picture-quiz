@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/raw/
+raw-images/*.png
+test-results/
+playwright-report/
+.env
+*.tsbuildinfo

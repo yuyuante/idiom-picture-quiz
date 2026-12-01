@@ -1,0 +1,48 @@
+import { CONFIG } from './config';
+import { buildTiles, removalIndices } from './tiles';
+import type { Idiom, Progress } from './types';
+
+export const initialProgress = (): Progress => ({ version: 1, unlockedLevel: 1, solved: [], coins: 0, hints: {} });
+const object = (value: unknown): value is Record<string, unknown> =>
+  typeof value === 'object' && value !== null && !Array.isArray(value)
+  && (Object.getPrototypeOf(value) === Object.prototype || Object.getPrototypeOf(value) === null);
+const unique = (values: unknown[]) => new Set(values).size === values.length;
+
+export function validateProgress(value: unknown, catalog: readonly Idiom[]): Progress | null {
+  try {
+    if (!object(value) || value.version !== 1 || !Array.isArray(value.solved) || !object(value.hints)
+      || !Number.isInteger(value.unlockedLevel) || Number(value.unlockedLevel) < 1 || Number(value.unlockedLevel) > CONFIG.levelCount
+      || !Number.isSafeInteger(value.coins) || Number(value.coins) < 0) return null;
+    const validId = (id: unknown): id is string => typeof id === 'string' && catalog.some(item => item.id === id);
+    if (!value.solved.every(validId) || !unique(value.solved)) return null;
+    for (const [id, hint] of Object.entries(value.hints)) {
+      if (!validId(id) || !object(hint) || !Array.isArray(hint.revealed) || !Array.isArray(hint.removedTiles)) return null;
+      if (!unique(hint.revealed) || !hint.revealed.every(index => Number.isInteger(index) && index >= 0 && index < CONFIG.answerLength)) return null;
+      if (hint.removedTiles.length) {
+        const expected = removalIndices(id, buildTiles(catalog.find(item => item.id === id)!, catalog));
+        if (hint.removedTiles.length !== CONFIG.removeCount || !hint.removedTiles.every((index, i) => index === expected[i])) return null;
+      }
+    }
+    const progress = structuredClone(value) as unknown as Progress;
+    progress.unlockedLevel = Math.min(CONFIG.levelCount, Math.max(progress.unlockedLevel, ...progress.solved.map(id => Number(id) + 1)));
+    return progress;
+  } catch { return null; }
+}
+
+export interface StoragePort { getItem(key: string): string | null; setItem(key: string, value: string): void }
+export type StorageProvider = () => StoragePort;
+const browserStorage: StorageProvider = () => globalThis.localStorage;
+
+export function loadProgress(catalog: readonly Idiom[], storage: StorageProvider = browserStorage): { progress: Progress; failed: boolean } {
+  try {
+    const raw = storage().getItem(CONFIG.storageKey);
+    if (raw === null) return { progress: initialProgress(), failed: false };
+    const progress = validateProgress(JSON.parse(raw), catalog);
+    return { progress: progress ?? initialProgress(), failed: progress === null };
+  } catch { return { progress: initialProgress(), failed: true }; }
+}
+
+export function saveProgress(progress: Progress, storage: StorageProvider = browserStorage): boolean {
+  try { storage().setItem(CONFIG.storageKey, JSON.stringify(progress)); return true; }
+  catch { return false; }
+}
