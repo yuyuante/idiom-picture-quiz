@@ -133,3 +133,19 @@
 - 工具其他失敗：0；HTTP 429 或額度不足：0；重試：0 次。
 - 停止原因：50 題皆已嘗試，等待使用者填寫 raw-images/selection.json。
 - 檔案與紀錄檢查：7 項通過，0 項失敗，退出碼 0；99 張 SHA256 與原始檔一致。
+
+
+## v2 重生紀錄（31、43、50；待審查）
+
+| 檔名 | 原始路徑 | 提示詞版本 | 時間 | 結果 |
+|---|---|---|---|---|
+| 31-a.png | C:\Users\user\.codex\generated_images\01a236ed-f423-7c72-b89c-947402eeb5de\exec-645d81fe-0be7-4ac2-9cc6-208f9f723cc3.png | v2 | 2026-12-02T21:26:17.1482926+08:00 | 已產生並複製，待審查 |
+| 31-b.png | C:\Users\user\.codex\generated_images\01a236ed-f423-7c72-b89c-947402eeb5de\exec-0a4bfbbd-8205-4854-906a-ac1e0960ad74.png | v2 | 2026-12-02T21:27:11.0508081+08:00 | 已產生並複製，待審查 |
+| 43-a.png | C:\Users\user\.codex\generated_images\01a236ed-f423-7c72-b89c-947402eeb5de\exec-5232d6ee-b215-4cd4-afa3-f63025e4c578.png | v2 | 2026-12-02T21:28:02.5613100+08:00 | 已產生並複製，待審查 |
+| 43-b.png | C:\Users\user\.codex\generated_images\01a236ed-f423-7c72-b89c-947402eeb5de\exec-b76668e1-86f8-4529-9ad5-4dc5d671aa53.png | v2 | 2026-12-02T21:28:56.3974185+08:00 | 已產生並複製，待審查 |
+| 50-a.png | C:\Users\user\.codex\generated_images\01a236ed-f423-7c72-b89c-947402eeb5de\exec-fefc4d99-f488-4c56-a9ce-1e072acd90b1.png | v2 | 2026-12-02T21:29:52.0652426+08:00 | 已產生並複製，待審查 |
+| 50-b.png | C:\Users\user\.codex\generated_images\01a236ed-f423-7c72-b89c-947402eeb5de\exec-f185c423-4e67-4990-828c-5bf7f27ca635.png | v2 | 2026-12-02T21:30:48.9498885+08:00 | 已產生並複製，待審查 |
+
+- 本次內建生圖：6 張成功、0 張失敗；HTTP 429、額度不足、安全拒絕及重試均為 0。
+- 驗證指令：Get-FileHash -Algorithm SHA256（比對 6 張複製檔及 7 個既有檔案）；13 項通過、0 項失敗，退出碼 0。
+- 狀態：待審查，等待使用者挑圖。未操作 Git、未執行 npm、未修改 selection.json，6 張舊版圖片均保留不動。

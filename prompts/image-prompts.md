@@ -457,3 +457,29 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. On a village path, a graceful woman presses a hand to her chest and frowns naturally from discomfort as a passerby offers support. Behind her, another woman watches her sideways while deliberately copying the chest-clutching pose with an exaggerated forced frown; a second passerby steps away in confusion. Show intentional imitation rather than two sick people. Avoid demeaning facial caricatures. No written marks, signage, calligraphy, seals, or watermarks on any surface.
 
+
+## v2 重生提示詞（2026-12-02，使用者同意重生 31、43、50）
+
+### 31 南轅北轍（v2）
+
+構圖說明：側視構圖，左側遠方是無字城門（目的地），右側道路上馬車朝右遠離城門；車中旅人回頭伸手指向左側城門，車夫仍向右揚鞭。車轍從城門方向延伸到馬車下方。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Side view of a long dirt road. A small ancient city gate stands far away on the left. A horse-drawn carriage in the middle-right travels toward the right, away from the gate. The passenger leans out and points back toward the gate on the left with an anxious face, while the driver keeps whipping the horse forward to the right. Wheel ruts run along the road. No direction labels, arrows, or compass letters. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 43 完璧歸趙（v2）
+
+構圖說明：單一畫面，使者高舉一枚大而完整的青綠玉璧，面帶喜色走向左側原君王，君王伸手接璧；背景遠處另一座宮殿前，覬覦的君王空手懊惱。玉璧佔畫面明顯比例、無裂痕。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A single scene: an ancient envoy proudly holds up a large, perfectly intact green jade bi disc (round with a central hole, no cracks) and hands it back to the original ruler, who reaches out with a relieved smile. Far in the background, a rival king in front of a different palace stands empty-handed and frustrated. The jade disc is the brightest and most prominent object. No national labels. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 50 東施效顰（v2）
+
+構圖說明：村路上兩名女子並肩，左側女子因不適自然捧胸皺眉，右側女子側眼偷看她，刻意以完全相同姿勢捧胸、表情誇張僵硬；路人看到右側女子後掩口避開。不醜化外貌。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Two women walk side by side on a village path. The left woman presses a hand to her chest with a gentle natural frown. The right woman glances sideways at her and stiffly copies the exact same chest-clutching pose with an exaggerated forced frown. Two villagers nearby look at the right woman with puzzled faces and step back. Both women are equally attractive. Avoid demeaning facial caricatures. No written marks, signage, calligraphy, seals, or watermarks on any surface.
