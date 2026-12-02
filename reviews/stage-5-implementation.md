@@ -83,3 +83,11 @@ raw-images/selection.json、既有 105 張 raw PNG 與 50 張 public WebP 全部
 接續本次工作前，18 題替換名單仍含走馬看花／看花走馬、老馬識途／識途老馬、螳臂當車／當車螳臂、狗尾續貂／狗續貂尾 4 組命中，當時正式題庫未覆寫。前次 npm run data -- --write 及 node scripts/check-anagrams.ts --candidates 均退出碼 1；最後一次 npm test 為 245 測試、219 通過、26 失敗、0 略過，退出碼 1；npm run build 通過但使用舊題庫，退出碼 0。原 50 題共有 22 題、27 組命中；本次依使用者新增替換授權排除。
 
 本次未執行 npm audit、生圖、npm run images、任何 Git 指令。未執行 npm run test:e2e；本次範圍為資料、提示詞與測試修正，22 題新圖尚待重生與使用者審核，未進入畫面驗收。狀態維持待審查。
+
+## 最終狀態補記（2026-12-02，Claude 記錄）
+
+- 22 題新圖共 44 張已由 Codex 產生（提示詞版本：第 5 階段），Claude 逐張檢視後選定並更新 `raw-images/selection.json`。第 28 題 28-a 為 1774x887 非正方形，未選用。第 40 題最初選 a，Codex 審查指出實景有持矛人形，改選 b。
+- 已執行 `npm run images`，22 題 public WebP 已更新，其餘 28 題不變。
+- Codex 審查（reviews/stage-5-review-codex.md）發現第 03 題出現「栘」、第 21 題出現「摩」。已在 variant-chars.ts 補排除，similar-chars.ts 換成合法近似字，並新增回歸測試。
+- 取代前文「圖片待重生」與「public 圖片不變」的敘述；`src/data/stage-5.test.ts` 的圖片檢查已改為 28 題不變、22 題已更新。
+- 最終驗證：npm test 252 項通過、npm run build 成功、npm run test:e2e 24 項通過。

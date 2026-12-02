@@ -174,3 +174,78 @@
 - 第 5 階段已完成：03、05、06、10、11、13 的 a、b，以及 16-a。
 - 未完成（共 31 張）：16-b、18、19、21、25、28、31、34、35、36、39、40、43、45、47、48 的 a、b（16 只缺 b）。
 - 額度重置時間約 2026-12-02 23:41，之後從未完成清單繼續。
+
+
+## 第 5 階段指定九張補圖紀錄（待審查）
+
+| 檔名 | 原始路徑 | 提示詞版本 | 時間 | 結果 |
+|---|---|---|---|---|
+| 16-b.png | C:\Users\user\.codex\generated_images\01a2374c-aa96-71e0-80c2-d69c712faceb\exec-6689a3d3-bce1-4bd1-8ba1-a3e4a9684f02.png | 第 5 階段 | 2026-12-02T23:09:44.1111056+08:00 | 已產生並複製，待審查 |
+| 18-a.png | C:\Users\user\.codex\generated_images\01a2374c-aa96-71e0-80c2-d69c712faceb\exec-6d4bdcd4-f6e3-4db3-8bfb-e9a16a058350.png | 第 5 階段 | 2026-12-02T23:10:39.4167582+08:00 | 已產生並複製，待審查 |
+| 18-b.png | C:\Users\user\.codex\generated_images\01a2374c-aa96-71e0-80c2-d69c712faceb\exec-3d991fde-35ca-48c9-8cc0-5ee076752a8f.png | 第 5 階段 | 2026-12-02T23:11:28.5474737+08:00 | 已產生並複製，待審查 |
+| 19-a.png | C:\Users\user\.codex\generated_images\01a2374c-aa96-71e0-80c2-d69c712faceb\exec-5c102778-c7a4-48fe-9874-0ff0a9ae5c81.png | 第 5 階段 | 2026-12-02T23:12:57.3133715+08:00 | 已產生並複製，待審查 |
+| 19-b.png | C:\Users\user\.codex\generated_images\01a2374c-aa96-71e0-80c2-d69c712faceb\exec-891df562-279a-4027-ae23-a94f19a6e433.png | 第 5 階段 | 2026-12-02T23:14:29.3309353+08:00 | 已產生並複製，待審查 |
+| 21-a.png | C:\Users\user\.codex\generated_images\01a2374c-aa96-71e0-80c2-d69c712faceb\exec-9517b6d7-ff8d-4dbc-a57f-c4cde3b48fdc.png | 第 5 階段 | 2026-12-02T23:15:24.1173948+08:00 | 已產生並複製，待審查 |
+| 21-b.png | C:\Users\user\.codex\generated_images\01a2374c-aa96-71e0-80c2-d69c712faceb\exec-1f664b5d-14d0-4788-a376-bb5bd4a7bb79.png | 第 5 階段 | 2026-12-02T23:16:22.2773576+08:00 | 已產生並複製，待審查 |
+| 25-a.png | C:\Users\user\.codex\generated_images\01a2374c-aa96-71e0-80c2-d69c712faceb\exec-c72d8b35-5c1a-4499-9904-902265eab197.png | 第 5 階段 | 2026-12-02T23:17:07.7199283+08:00 | 已產生並複製，待審查 |
+| 25-b.png | C:\Users\user\.codex\generated_images\01a2374c-aa96-71e0-80c2-d69c712faceb\exec-34a38d3b-d39e-4ac3-8b52-b5d4169b611e.png | 第 5 階段 | 2026-12-02T23:18:11.2899804+08:00 | 已產生並複製，待審查 |
+
+- 本批內建生圖：9 張成功、0 張失敗；每張嘗試 1 次；HTTP 429、額度不足、安全拒絕及重試均為 0，未因額度停止。
+- 驗證指令：Get-FileHash -Algorithm SHA256（9 張原始圖片與複製檔、120 個既有 raw-images 檔案）；129 項通過、0 項失敗，退出碼 0。新增紀錄 UTF-8 無 BOM、LF 核對通過，退出碼 0。
+- 狀態：待審查。僅新增本批九張圖片並附加本節紀錄；未操作 Git、未執行 npm，未修改 selection.json、tests、題庫或 retired 舊圖。
+
+## 第 5 階段指定八張補產生紀錄（待審查）
+
+| 檔名 | 原始路徑 | 提示詞版本 | 時間 | 結果 |
+|---|---|---|---|---|
+| 28-a.png | C:\Users\user\.codex\generated_images\01a23756-2384-7be0-8f9c-908834f497e0\exec-66dd914e-cfa4-49dc-bbe9-6627210c1ef2.png | 第 5 階段 | 2026-12-02T23:20:16.7217183+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 28-b.png | C:\Users\user\.codex\generated_images\01a23756-2384-7be0-8f9c-908834f497e0\exec-eeb1eddd-7e63-4523-b501-84377fe8acbf.png | 第 5 階段 | 2026-12-02T23:21:42.7563931+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 31-a.png | C:\Users\user\.codex\generated_images\01a23756-2384-7be0-8f9c-908834f497e0\exec-95b90d99-03ab-416f-a5e8-b257917af085.png | 第 5 階段 | 2026-12-02T23:22:44.7092109+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 31-b.png | C:\Users\user\.codex\generated_images\01a23756-2384-7be0-8f9c-908834f497e0\exec-2bf14c58-a210-435d-be1d-935228db88e3.png | 第 5 階段 | 2026-12-02T23:23:49.0983104+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 34-a.png | C:\Users\user\.codex\generated_images\01a23756-2384-7be0-8f9c-908834f497e0\exec-d29cb902-1e63-4212-9a2d-c71cf347c19e.png | 第 5 階段 | 2026-12-02T23:24:33.9371543+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 34-b.png | C:\Users\user\.codex\generated_images\01a23756-2384-7be0-8f9c-908834f497e0\exec-eeeeedf5-a2a3-4e03-ba57-8c7dbaa343d7.png | 第 5 階段 | 2026-12-02T23:25:14.9093044+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 35-a.png | C:\Users\user\.codex\generated_images\01a23756-2384-7be0-8f9c-908834f497e0\exec-66c69cf3-8ea4-49b5-b77a-43ad43b6d7ed.png | 第 5 階段 | 2026-12-02T23:26:08.6267939+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 35-b.png | C:\Users\user\.codex\generated_images\01a23756-2384-7be0-8f9c-908834f497e0\exec-be177b51-e54b-4493-827a-d20411a02350.png | 第 5 階段 | 2026-12-02T23:27:15.4611217+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+
+- 本批內建生圖：8 張成功、0 張失敗；每張嘗試 1 次。HTTP 429：0；額度不足：0；安全拒絕：0；重試：0；未因額度停止。
+- 提示詞：prompts/image-prompts.md 第 28、31、34、35 題英文提示詞原文（第 5 階段）。
+- 驗證指令：Get-FileHash -Algorithm SHA256（依本節 8 筆原始路徑比對 raw-images 複製檔），8 項通過、0 項失敗，退出碼 0；PNG 標頭尺寸已讀取，新節 LF 換行檢查通過。
+- 待審查觀察：28-a.png 為 1774x887，未符合提示詞的正方形要求；28-a.png 與 28-b.png 左側額外呈現蹲下擺炭的人物。依每張最多嘗試 1 次規則保留原輸出，不重試。
+- 狀態：待審查。僅新增這 8 張圖片與本節紀錄；未執行 Git 或 npm，未修改 selection.json、tests、題庫或 retired。
+
+## 第 5 階段 36、39、40、43 題補圖紀錄（待審查）
+
+| 檔名 | 原始路徑 | 提示詞版本 | 時間 | 結果 |
+|---|---|---|---|---|
+| 36-a.png | C:\Users\user\.codex\generated_images\01a2375e-48d3-7673-a69b-e9ebbbcafae7\exec-8b506c28-8e29-478b-aa75-9271d1287510.png | 第 5 階段 | 2026-12-02T23:29:02.1963904+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 36-b.png | C:\Users\user\.codex\generated_images\01a2375e-48d3-7673-a69b-e9ebbbcafae7\exec-e085ae68-13dc-4cea-81e7-a6091a415ea6.png | 第 5 階段 | 2026-12-02T23:29:54.6180213+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 39-a.png | C:\Users\user\.codex\generated_images\01a2375e-48d3-7673-a69b-e9ebbbcafae7\exec-c6672406-8b5c-4bbc-9f9a-ca1196d707bb.png | 第 5 階段 | 2026-12-02T23:30:59.3397694+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 39-b.png | C:\Users\user\.codex\generated_images\01a2375e-48d3-7673-a69b-e9ebbbcafae7\exec-9389075f-8afd-4559-88af-6c07b0762b3e.png | 第 5 階段 | 2026-12-02T23:32:06.5401704+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 40-a.png | C:\Users\user\.codex\generated_images\01a2375e-48d3-7673-a69b-e9ebbbcafae7\exec-4c8758d1-8320-4852-b68a-152e5ef97a1d.png | 第 5 階段 | 2026-12-02T23:33:06.0275197+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 40-b.png | C:\Users\user\.codex\generated_images\01a2375e-48d3-7673-a69b-e9ebbbcafae7\exec-7a240acb-75da-4117-a894-e1f14b201c72.png | 第 5 階段 | 2026-12-02T23:34:00.8273540+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 43-a.png | C:\Users\user\.codex\generated_images\01a2375e-48d3-7673-a69b-e9ebbbcafae7\exec-9abcf02c-c095-4730-a911-d7d7aaec0e48.png | 第 5 階段 | 2026-12-02T23:34:50.4385051+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 43-b.png | C:\Users\user\.codex\generated_images\01a2375e-48d3-7673-a69b-e9ebbbcafae7\exec-e52312e2-0ef5-4801-9918-ad3b6ff80b3b.png | 第 5 階段 | 2026-12-02T23:35:58.0227879+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+
+- 本批內建生圖：8 張成功、0 張失敗；每張嘗試 1 次。HTTP 429：0；額度不足：0；安全拒絕：0；重試：0；未因額度停止。
+- 提示詞：prompts/image-prompts.md 第 36、39、40、43 題英文提示詞原文（第 5 階段）。
+- 驗證指令：Get-FileHash -LiteralPath <原始路徑或複製檔> -Algorithm SHA256；8 項通過、0 項失敗，退出碼 0。PNG 尺寸皆為 1254x1254；新增節 LF 換行及 UTF-8 無 BOM 檢查通過。
+- 待審查觀察：40-a.png 的實景山坡亦出現持矛人形輪廓，未完全符合實景只有草木的要求；保留原始輸出，不重試。
+- 狀態：待審查。僅新增指定 8 張圖片並附加本節紀錄；未覆寫既有圖片，未操作 Git、未執行 npm，未修改 selection.json、tests、題庫或 retired。
+
+
+## 第 5 階段 45、47、48 題補圖紀錄（待審查）
+
+| 檔名 | 原始路徑 | 提示詞版本 | 時間 | 結果 |
+|---|---|---|---|---|
+| 45-a.png | C:\Users\user\.codex\generated_images\01a23766-3364-7693-9bd3-e2564cebed4b\exec-bc88047b-70f7-4e5a-8b46-66b9fe7584f9.png | 第 5 階段 | 2026-12-02T23:37:39.4954233+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 45-b.png | C:\Users\user\.codex\generated_images\01a23766-3364-7693-9bd3-e2564cebed4b\exec-d7cd0f80-37f8-43e1-aed6-efcaea1408ec.png | 第 5 階段 | 2026-12-02T23:38:44.4421206+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 47-a.png | C:\Users\user\.codex\generated_images\01a23766-3364-7693-9bd3-e2564cebed4b\exec-39dc982f-34c2-4271-a075-70e1b41e07fb.png | 第 5 階段 | 2026-12-02T23:39:36.9132862+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 47-b.png | C:\Users\user\.codex\generated_images\01a23766-3364-7693-9bd3-e2564cebed4b\exec-c9c62fe7-023c-4926-a9db-8445e4ace62a.png | 第 5 階段 | 2026-12-02T23:40:29.7757301+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 48-a.png | C:\Users\user\.codex\generated_images\01a23766-3364-7693-9bd3-e2564cebed4b\exec-c32adf28-9e8f-419e-ae8a-0cd91526f6e9.png | 第 5 階段 | 2026-12-02T23:41:33.2142318+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+| 48-b.png | C:\Users\user\.codex\generated_images\01a23766-3364-7693-9bd3-e2564cebed4b\exec-0af536c6-f009-4d79-ba5d-92666752ea47.png | 第 5 階段 | 2026-12-02T23:42:50.1520917+08:00 | 已產生並複製，待審查；嘗試 1 次 |
+
+- 本批內建生圖：6 張成功、0 張失敗；每張嘗試 1 次。HTTP 429：0；額度不足：0；安全拒絕：0；重試：0；未因額度停止。
+- 提示詞：prompts/image-prompts.md 第 45、47、48 題英文提示詞原文（第 5 階段），未增刪提示詞。
+- 驗證指令：Get-FileHash -LiteralPath <原始路徑或複製檔> -Algorithm SHA256；6 項通過、0 項失敗，退出碼 0。讀取 PNG 標頭尺寸皆為 1254x1254。
+- 待審查觀察：45-a.png、45-b.png 背景為完整院落而非白底；48-b.png 僕人頭頂出現問號狀符號，未完全符合無文字與符號的要求。保留原始輸出，不重試。
+- 狀態：待審查。僅新增指定 6 張圖片並在本檔末尾追加本節；未覆寫既有圖片，未操作 Git、未執行 npm，未修改 selection.json、tests、題庫或 retired。

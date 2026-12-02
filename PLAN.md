@@ -318,7 +318,7 @@ interface Progress {
 
 ## 9. 題目名單
 
-第 5 階段狀態：待審查。使用者維持排除規則，授權共 22 題原位替換；正式題庫依核對名單重新產生，其餘 28 題全欄位不變。22 題圖片待重生，詳見 reviews/stage-5-implementation.md。
+第 5 階段狀態：22 題已原位替換，新圖已選定並轉檔，等待 Codex 複核。完整紀錄見 reviews/stage-5-implementation.md。
 
 | 關卡 | 成語 |
 |---|---|

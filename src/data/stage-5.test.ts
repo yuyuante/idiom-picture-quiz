@@ -54,18 +54,38 @@ describe('第 5 階段變更邊界', () => {
     expect(prompts).toContain('### 50 東施效顰（v2）');
   });
 
-  it('selection.json 與 50 張 public 圖片逐位元組不變', () => {
-    const files = Object.entries(baseline.hashes).filter(([path]) => path === 'raw-images/selection.json' || path.startsWith('public/images/'));
-    expect(files).toHaveLength(51);
-    for (const [path, hash] of files) expect(createHash('sha256').update(readFileSync(path)).digest('hex'), path).toBe(hash);
+  const replaced = ['03', '05', '06', '10', '11', '13', '16', '18', '19', '21', '25', '28', '31', '34', '35', '36', '39', '40', '43', '45', '47', '48'];
+  const sha = (path: string) => createHash('sha256').update(readFileSync(path)).digest('hex');
+
+  it('未替換的 28 題 public 圖片與階段前逐位元組相同', () => {
+    for (const [path, hash] of Object.entries(baseline.hashes).filter(([p]) => p.startsWith('public/images/'))) {
+      const id = path.slice('public/images/'.length, -'.webp'.length);
+      if (replaced.includes(id)) continue;
+      expect(sha(path), path).toBe(hash);
+    }
   });
 
-  it('本機既有 raw 圖片逐位元組不變；未提供的原圖明確列出', () => {
-    const files = Object.entries(baseline.hashes).filter(([path]) => path.startsWith('raw-images/') && path.endsWith('.png'));
-    expect(files).toHaveLength(105);
-    for (const [path, hash] of files) {
-      if (!existsSync(path)) throw new Error(`原圖缺少：${path}，無法證明保留狀態。`);
-      expect(createHash('sha256').update(readFileSync(path)).digest('hex'), path).toBe(hash);
+  it('替換的 22 題 public 圖片已更換為新圖', () => {
+    expect(replaced).toHaveLength(22);
+    for (const id of replaced) expect(sha(`public/images/${id}.webp`), id).not.toBe((baseline.hashes as Record<string, string>)[`public/images/${id}.webp`]);
+  });
+
+  it('未替換題的 raw 圖片與階段前逐位元組相同；替換題的新 a、b 原圖都存在', () => {
+    for (const [path, hash] of Object.entries(baseline.hashes).filter(([p]) => p.startsWith('raw-images/') && p.endsWith('.png'))) {
+      const id = path.slice('raw-images/'.length, 'raw-images/'.length + 2);
+      if (replaced.includes(id)) continue;
+      expect(existsSync(path), `原圖缺少：${path}`).toBe(true);
+      expect(sha(path), path).toBe(hash);
+    }
+    for (const id of replaced) for (const side of ['a', 'b']) if (!(id === '46' && side === 'b')) expect(existsSync(`raw-images/${id}-${side}.png`), `${id}-${side}`).toBe(true);
+  });
+
+  it('審查回歸：第 03 題不出現「栘」，第 21 題不出現「摩」', async () => {
+    const { buildTiles } = await import('../game/tiles');
+    const catalog = JSON.parse(readFileSync('src/data/idioms.json', 'utf8'));
+    for (const [id, char] of [['03', '栘'], ['21', '摩']]) {
+      const tiles = buildTiles(catalog.find((item: { id: string }) => item.id === id), catalog);
+      expect(tiles.map(tile => tile.char), id).not.toContain(char);
     }
   });
 });
