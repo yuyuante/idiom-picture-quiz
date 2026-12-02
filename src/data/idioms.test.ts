@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import idioms from './idioms.json';
 import candidates from '../../data/candidates.json';
+import baseline from '../../data/stage-5-baseline.json';
 import { readSourceIdioms } from '../../scripts/source-idioms';
 import type { SourceIdiom } from '../../scripts/source-idioms';
 import { buildTiles, removalIndices } from '../game/tiles';
@@ -13,10 +14,10 @@ let source: SourceIdiom[];
 beforeAll(() => { source = readSourceIdioms(); }, 30_000);
 
 describe('正式題庫', () => {
-  it('手寫異體字表涵蓋 50 題的 200 個答案字，鍵只含正式詞目用字', () => {
+  it('手寫異體字表涵蓋 50 題的 200 個答案字及保留的舊題回歸用字', () => {
     const answer = idioms.flatMap(idiom => [...idiom.text]);
     expect(answer).toHaveLength(200);
-    expect(Object.keys(variantChars).sort()).toEqual([...new Set(answer)].sort());
+    expect(Object.keys(variantChars).sort()).toEqual([...new Set([...answer, ...baseline.idioms.flatMap(item => [...item.text])])].sort());
     for (const [char, variants] of Object.entries(variantChars)) {
       expect(new Set(variants).size).toBe(variants.length);
       expect(variants).not.toContain(char);
@@ -38,11 +39,13 @@ describe('正式題庫', () => {
 
   it.each([
     ['鵰', '雕'], ['嘗', '嚐'], ['沉', '沈'],
+    ['針', '鍼'], ['衛', '衞'], ['螂', '蜋'], ['薦', '荐'], ['雞', '鷄'], ['張', '张'],
+    ['繭', '茧'], ['縛', '缚'], ['甕', '瓮'], ['甕', '罋'], ['瓶', '缾'],
     ['杯', '盃'], ['杯', '桮'], ['一', '壹'],
-  ])('明確排除 %s／%s，所有含該答案字的正式關卡均適用', (answer, variant) => {
+  ])('明確排除 %s／%s，所有含該答案字的正式或舊題回歸關卡均適用', (answer, variant) => {
     expect(variantChars[answer]).toContain(variant);
     expect(similarChars[answer]).not.toContain(variant);
-    const levels = idioms.filter(idiom => idiom.text.includes(answer));
+    const levels = [...idioms, ...baseline.idioms].filter(idiom => idiom.text.includes(answer));
     expect(levels.length).toBeGreaterThan(0);
     for (const idiom of levels) {
       const chars = buildTiles(idiom, idioms).map(tile => tile.char);
@@ -53,7 +56,7 @@ describe('正式題庫', () => {
   });
 
   it('從其他成語補字也排除異體字，不能靠異體字湊足 24 字', () => {
-    const idiom = idioms.find(item => item.text === '杯弓蛇影')!;
+    const idiom = baseline.idioms.find(item => item.text === '杯弓蛇影')!;
     // 僅有 19 個合法干擾字。另提供盃、桮，仍須回報不足，不能把它們當候補。
     const catalog = [{ ...idiom, id: '候補', text: '盃桮甲乙丙丁戊己庚辛壬癸' }];
     expect(buildTiles(idiom, [...catalog, { ...idiom, id: '足額', text: '卯辰巳午未申酉戌亥' }]))
@@ -70,19 +73,21 @@ describe('正式題庫', () => {
     expect(variantChars['斧']).not.toContain('釜');
     expect(similarChars['釜']).toContain('斧');
     expect(similarChars['斧']).toContain('釜');
-    const idiom = idioms.find(item => item.text === '破釜沉舟')!;
+    const idiom = baseline.idioms.find(item => item.text === '破釜沉舟')!;
     const tiles = buildTiles(idiom, idioms);
     expect(tiles.find(tile => tile.char === '釜')?.isAnswer).toBe(true);
     expect(tiles.find(tile => tile.char === '斧')?.isAnswer).toBe(false);
   });
 
-  it('50 題編號連續，詞目與正文 ID 唯一，56 筆核對紀錄齊全，無替換', () => {
+  it('50 題編號連續，詞目與正文 ID 唯一，51 筆現行紀錄及 22 筆授權替換齊全', () => {
     expect(idioms).toHaveLength(50);
     expect(idioms.map(item => item.id)).toEqual(Array.from({ length: 50 }, (_, index) => String(index + 1).padStart(2, '0')));
     expect(new Set(idioms.map(item => item.text)).size).toBe(50);
     expect(new Set(idioms.map(item => item.entryId)).size).toBe(50);
-    expect(candidates.candidates).toHaveLength(56);
-    expect(candidates.replacements).toEqual([]);
+    expect(candidates.candidates).toHaveLength(51);
+    expect(candidates.replacements).toHaveLength(22);
+    expect(candidates.replacements.every(item => item.approved)).toBe(true);
+    expect(candidates.replacementApproval).toBeTruthy();
     expect(candidates.candidates.every(item => item.isMainText)).toBe(true);
   });
 

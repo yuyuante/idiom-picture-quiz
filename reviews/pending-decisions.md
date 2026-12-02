@@ -48,3 +48,11 @@
 - 提交作者信箱已改為 GitHub noreply 位址，並強制推送覆寫遠端歷史。
 - 其餘有瑕疵的題目（07、24 等）維持原狀。
 - 釋義符號（＃、△、（變））：使用者 2026-12-02 決定維持現狀，逐字顯示，不隱藏。
+
+## 存檔點（2026-12-02 22:40）
+
+- 使用者規則：有同字異序說法的成語不收錄。22 題已原位替換，資料與提示詞階段審查通過（reviews/stage-5-review-claude.md）。
+- 圖片重生進度：22 題需 44 張，已完成 13 張（03、05、06、10、11、13 的 a、b 與 16-a）。Codex 額度用盡，23:41 後才能繼續，剩 31 張。
+- 繼續前不要部署：src/data/idioms.json 已換題，但 public/images 仍是舊成語的圖，目前也尚未提交。
+- 繼續後還需：挑圖、更新 selection.json、npm run images、更新 stage-5.test.ts 的圖片雜湊期望、重跑 npm test 與 e2e，審查、提交、推送，讓 GitHub Pages 更新。
+- 現在 npm test 的 stage-5 圖片雜湊檢查會失敗，因為 22 題舊圖已移到 raw-images/retired/。

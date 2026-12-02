@@ -7,3 +7,4 @@ playwright-report/
 .env
 *.tsbuildinfo
 .playwright-browsers/
+raw-images/retired/

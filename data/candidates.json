@@ -1,7 +1,7 @@
 {
   "status": "待審查",
   "version": "dict_idioms_2020_20260929",
-  "checkedOn": "2026-12-01",
+  "checkedOn": "2026-12-02",
   "candidates": [
     {
       "list": "primary",
@@ -28,13 +28,16 @@
     {
       "list": "primary",
       "order": 3,
-      "text": "守株待兔",
+      "text": "愚公移山",
       "isMainText": true,
-      "entryId": "39",
-      "sourceNumber": "39",
-      "sourceRow": 40,
+      "entryId": "267",
+      "sourceNumber": "267",
+      "sourceRow": 268,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%AE%88%E6%A0%AA%E5%BE%85%E5%85%94&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%84%9A%E5%85%AC%E7%A7%BB%E5%B1%B1&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=267",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -50,24 +53,30 @@
     {
       "list": "primary",
       "order": 5,
-      "text": "亡羊補牢",
+      "text": "夜郎自大",
       "isMainText": true,
-      "entryId": "482",
-      "sourceNumber": "482",
-      "sourceRow": 483,
+      "entryId": "29",
+      "sourceNumber": "29",
+      "sourceRow": 30,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%BA%A1%E7%BE%8A%E8%A3%9C%E7%89%A2&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%A4%9C%E9%83%8E%E8%87%AA%E5%A4%A7&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=29",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
       "order": 6,
-      "text": "狐假虎威",
+      "text": "魚目混珠",
       "isMainText": true,
-      "entryId": "32",
-      "sourceNumber": "32",
-      "sourceRow": 33,
+      "entryId": "350",
+      "sourceNumber": "350",
+      "sourceRow": 351,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%8B%90%E5%81%87%E8%99%8E%E5%A8%81&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%AD%9A%E7%9B%AE%E6%B7%B7%E7%8F%A0&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=350",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -105,24 +114,30 @@
     {
       "list": "primary",
       "order": 10,
-      "text": "鶴立雞群",
+      "text": "投鼠忌器",
       "isMainText": true,
-      "entryId": "217",
-      "sourceNumber": "217",
-      "sourceRow": 218,
+      "entryId": "71",
+      "sourceNumber": "71",
+      "sourceRow": 72,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%B6%B4%E7%AB%8B%E9%9B%9E%E7%BE%A4&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%8A%95%E9%BC%A0%E5%BF%8C%E5%99%A8&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=71",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
       "order": 11,
-      "text": "刻舟求劍",
+      "text": "揠苗助長",
       "isMainText": true,
-      "entryId": "43",
-      "sourceNumber": "43",
-      "sourceRow": 44,
+      "entryId": "56",
+      "sourceNumber": "56",
+      "sourceRow": 57,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%88%BB%E8%88%9F%E6%B1%82%E5%8A%8D&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%8F%A0%E8%8B%97%E5%8A%A9%E9%95%B7&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=56",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -138,13 +153,16 @@
     {
       "list": "primary",
       "order": 13,
-      "text": "望梅止渴",
+      "text": "濫竽充數",
       "isMainText": true,
-      "entryId": "26",
-      "sourceNumber": "26",
-      "sourceRow": 27,
+      "entryId": "54",
+      "sourceNumber": "54",
+      "sourceRow": 55,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9C%9B%E6%A2%85%E6%AD%A2%E6%B8%B4&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%BF%AB%E7%AB%BD%E5%85%85%E6%95%B8&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=54",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -171,13 +189,16 @@
     {
       "list": "primary",
       "order": 16,
-      "text": "水滴石穿",
+      "text": "精衛填海",
       "isMainText": true,
-      "entryId": "179",
-      "sourceNumber": "179",
-      "sourceRow": 180,
+      "entryId": "1195",
+      "sourceNumber": "1195",
+      "sourceRow": 1196,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%B0%B4%E6%BB%B4%E7%9F%B3%E7%A9%BF&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%B2%BE%E8%A1%9B%E5%A1%AB%E6%B5%B7&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1195",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -193,24 +214,30 @@
     {
       "list": "primary",
       "order": 18,
-      "text": "錦上添花",
+      "text": "按圖索驥",
       "isMainText": true,
-      "entryId": "279",
-      "sourceNumber": "279",
-      "sourceRow": 280,
+      "entryId": "158",
+      "sourceNumber": "158",
+      "sourceRow": 159,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%8C%A6%E4%B8%8A%E6%B7%BB%E8%8A%B1&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%8C%89%E5%9C%96%E7%B4%A2%E9%A9%A5&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=158",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
       "order": 19,
-      "text": "打草驚蛇",
+      "text": "三人成虎",
       "isMainText": true,
-      "entryId": "55",
-      "sourceNumber": "55",
-      "sourceRow": 56,
+      "entryId": "683",
+      "sourceNumber": "683",
+      "sourceRow": 684,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%89%93%E8%8D%89%E9%A9%9A%E8%9B%87&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B8%89%E4%BA%BA%E6%88%90%E8%99%8E&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=683",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -226,13 +253,16 @@
     {
       "list": "primary",
       "order": 21,
-      "text": "杯弓蛇影",
+      "text": "磨杵成針",
       "isMainText": true,
-      "entryId": "49",
-      "sourceNumber": "49",
-      "sourceRow": 50,
+      "entryId": "1008",
+      "sourceNumber": "1008",
+      "sourceRow": 1009,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9D%AF%E5%BC%93%E8%9B%87%E5%BD%B1&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%A3%A8%E6%9D%B5%E6%88%90%E9%87%9D&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1008",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -270,13 +300,16 @@
     {
       "list": "primary",
       "order": 25,
-      "text": "走馬看花",
+      "text": "作繭自縛",
       "isMainText": true,
-      "entryId": "44",
-      "sourceNumber": "44",
-      "sourceRow": 45,
+      "entryId": "642",
+      "sourceNumber": "642",
+      "sourceRow": 643,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%B5%B0%E9%A6%AC%E7%9C%8B%E8%8A%B1&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%BD%9C%E7%B9%AD%E8%87%AA%E7%B8%9B&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=642",
+      "verificationMethod": "官方正文頁搜尋索引核對標題、詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -303,13 +336,16 @@
     {
       "list": "primary",
       "order": 28,
-      "text": "老馬識途",
+      "text": "請君入甕",
       "isMainText": true,
-      "entryId": "36",
-      "sourceNumber": "36",
-      "sourceRow": 37,
+      "entryId": "365",
+      "sourceNumber": "365",
+      "sourceRow": 366,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%80%81%E9%A6%AC%E8%AD%98%E9%80%94&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%AB%8B%E5%90%9B%E5%85%A5%E7%94%95&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=365",
+      "verificationMethod": "官方正文頁搜尋索引核對標題、詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -336,13 +372,16 @@
     {
       "list": "primary",
       "order": 31,
-      "text": "南轅北轍",
+      "text": "螳螂捕蟬",
       "isMainText": true,
-      "entryId": "28",
-      "sourceNumber": "28",
-      "sourceRow": 29,
+      "entryId": "1096",
+      "sourceNumber": "1096",
+      "sourceRow": 1097,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%8D%97%E8%BD%85%E5%8C%97%E8%BD%8D&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%9E%B3%E8%9E%82%E6%8D%95%E8%9F%AC&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1096",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -369,35 +408,44 @@
     {
       "list": "primary",
       "order": 34,
-      "text": "塞翁失馬",
+      "text": "虎頭蛇尾",
       "isMainText": true,
-      "entryId": "534",
-      "sourceNumber": "534",
-      "sourceRow": 535,
+      "entryId": "129",
+      "sourceNumber": "129",
+      "sourceRow": 130,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%A1%9E%E7%BF%81%E5%A4%B1%E9%A6%AC&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%99%8E%E9%A0%AD%E8%9B%87%E5%B0%BE&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=129",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
       "order": 35,
-      "text": "螳臂當車",
+      "text": "吹毛求疵",
       "isMainText": true,
-      "entryId": "60",
-      "sourceNumber": "60",
-      "sourceRow": 61,
+      "entryId": "68",
+      "sourceNumber": "68",
+      "sourceRow": 69,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%9E%B3%E8%87%82%E7%95%B6%E8%BB%8A&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%90%B9%E6%AF%9B%E6%B1%82%E7%96%B5&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=68",
+      "verificationMethod": "官方正文頁搜尋索引核對標題、詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
       "order": 36,
-      "text": "狗尾續貂",
+      "text": "守口如瓶",
       "isMainText": true,
-      "entryId": "501",
-      "sourceNumber": "501",
-      "sourceRow": 502,
+      "entryId": "426",
+      "sourceNumber": "426",
+      "sourceRow": 427,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%8B%97%E5%B0%BE%E7%BA%8C%E8%B2%82&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%AE%88%E5%8F%A3%E5%A6%82%E7%93%B6&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=426",
+      "verificationMethod": "官方正文頁搜尋索引核對標題、詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -424,24 +472,30 @@
     {
       "list": "primary",
       "order": 39,
-      "text": "破釜沉舟",
+      "text": "毛遂自薦",
       "isMainText": true,
-      "entryId": "1718",
-      "sourceNumber": "1714",
-      "sourceRow": 1715,
+      "entryId": "291",
+      "sourceNumber": "291",
+      "sourceRow": 292,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%A0%B4%E9%87%9C%E6%B2%89%E8%88%9F&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%AF%9B%E9%81%82%E8%87%AA%E8%96%A6&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=291",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
       "order": 40,
-      "text": "臥薪嘗膽",
+      "text": "草木皆兵",
       "isMainText": true,
-      "entryId": "198",
-      "sourceNumber": "198",
-      "sourceRow": 199,
+      "entryId": "20",
+      "sourceNumber": "20",
+      "sourceRow": 21,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%87%A5%E8%96%AA%E5%98%97%E8%86%BD&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%8D%89%E6%9C%A8%E7%9A%86%E5%85%B5&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=20",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -468,13 +522,16 @@
     {
       "list": "primary",
       "order": 43,
-      "text": "完璧歸趙",
+      "text": "如虎添翼",
       "isMainText": true,
-      "entryId": "340",
-      "sourceNumber": "340",
-      "sourceRow": 341,
+      "entryId": "1211",
+      "sourceNumber": "1211",
+      "sourceRow": 1212,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%AE%8C%E7%92%A7%E6%AD%B8%E8%B6%99&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%A6%82%E8%99%8E%E6%B7%BB%E7%BF%BC&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1211",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -490,13 +547,16 @@
     {
       "list": "primary",
       "order": 45,
-      "text": "買櫝還珠",
+      "text": "聞雞起舞",
       "isMainText": true,
-      "entryId": "199",
-      "sourceNumber": "199",
-      "sourceRow": 200,
+      "entryId": "366",
+      "sourceNumber": "366",
+      "sourceRow": 367,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%B2%B7%E6%AB%9D%E9%82%84%E7%8F%A0&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%81%9E%E9%9B%9E%E8%B5%B7%E8%88%9E&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=366",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -512,24 +572,30 @@
     {
       "list": "primary",
       "order": 47,
-      "text": "緣木求魚",
+      "text": "臨渴掘井",
       "isMainText": true,
-      "entryId": "86",
-      "sourceNumber": "86",
-      "sourceRow": 87,
+      "entryId": "240",
+      "sourceNumber": "240",
+      "sourceRow": 241,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%B7%A3%E6%9C%A8%E6%B1%82%E9%AD%9A&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%87%A8%E6%B8%B4%E6%8E%98%E4%BA%95&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=240",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
       "order": 48,
-      "text": "班門弄斧",
+      "text": "張冠李戴",
       "isMainText": true,
-      "entryId": "5",
-      "sourceNumber": "5",
-      "sourceRow": 6,
+      "entryId": "388",
+      "sourceNumber": "388",
+      "sourceRow": 389,
       "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%8F%AD%E9%96%80%E5%BC%84%E6%96%A7&qTp=1"
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%BC%B5%E5%86%A0%E6%9D%8E%E6%88%B4&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=388",
+      "verificationMethod": "官方正文頁搜尋索引核對詞目及 URL ID；未由原始編號推算",
+      "checkedOn": "2026-12-02"
     },
     {
       "list": "primary",
@@ -556,28 +622,6 @@
     {
       "list": "reserve",
       "order": 1,
-      "text": "雞鳴狗盜",
-      "isMainText": true,
-      "entryId": "474",
-      "sourceNumber": "474",
-      "sourceRow": 475,
-      "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%9B%9E%E9%B3%B4%E7%8B%97%E7%9B%9C&qTp=1"
-    },
-    {
-      "list": "reserve",
-      "order": 2,
-      "text": "魚目混珠",
-      "isMainText": true,
-      "entryId": "350",
-      "sourceNumber": "350",
-      "sourceRow": 351,
-      "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%AD%9A%E7%9B%AE%E6%B7%B7%E7%8F%A0&qTp=1"
-    },
-    {
-      "list": "reserve",
-      "order": 3,
       "text": "一丘之貉",
       "isMainText": true,
       "entryId": "3",
@@ -585,42 +629,164 @@
       "sourceRow": 4,
       "sourceCategory": "主條成語",
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B8%80%E4%B8%98%E4%B9%8B%E8%B2%89&qTp=1"
-    },
-    {
-      "list": "reserve",
-      "order": 4,
-      "text": "投鼠忌器",
-      "isMainText": true,
-      "entryId": "71",
-      "sourceNumber": "71",
-      "sourceRow": 72,
-      "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%8A%95%E9%BC%A0%E5%BF%8C%E5%99%A8&qTp=1"
-    },
-    {
-      "list": "reserve",
-      "order": 5,
-      "text": "愚公移山",
-      "isMainText": true,
-      "entryId": "267",
-      "sourceNumber": "267",
-      "sourceRow": 268,
-      "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%84%9A%E5%85%AC%E7%A7%BB%E5%B1%B1&qTp=1"
-    },
-    {
-      "list": "reserve",
-      "order": 6,
-      "text": "夜郎自大",
-      "isMainText": true,
-      "entryId": "29",
-      "sourceNumber": "29",
-      "sourceRow": 30,
-      "sourceCategory": "主條成語",
-      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%A4%9C%E9%83%8E%E8%87%AA%E5%A4%A7&qTp=1"
     }
   ],
-  "replacements": [],
+  "replacements": [
+    {
+      "id": "03",
+      "original": "守株待兔",
+      "replacement": "愚公移山",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "05",
+      "original": "亡羊補牢",
+      "replacement": "夜郎自大",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "06",
+      "original": "狐假虎威",
+      "replacement": "魚目混珠",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "10",
+      "original": "鶴立雞群",
+      "replacement": "投鼠忌器",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "11",
+      "original": "刻舟求劍",
+      "replacement": "揠苗助長",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "13",
+      "original": "望梅止渴",
+      "replacement": "濫竽充數",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "16",
+      "original": "水滴石穿",
+      "replacement": "精衛填海",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "18",
+      "original": "錦上添花",
+      "replacement": "按圖索驥",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "19",
+      "original": "打草驚蛇",
+      "replacement": "三人成虎",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "21",
+      "original": "杯弓蛇影",
+      "replacement": "磨杵成針",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "25",
+      "original": "走馬看花",
+      "replacement": "作繭自縛",
+      "approved": true,
+      "reason": "同字異序排除；使用者維持排除規則並指定追加原位替換"
+    },
+    {
+      "id": "28",
+      "original": "老馬識途",
+      "replacement": "請君入甕",
+      "approved": true,
+      "reason": "同字異序排除；使用者維持排除規則並指定追加原位替換"
+    },
+    {
+      "id": "31",
+      "original": "南轅北轍",
+      "replacement": "螳螂捕蟬",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "34",
+      "original": "塞翁失馬",
+      "replacement": "虎頭蛇尾",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "35",
+      "original": "螳臂當車",
+      "replacement": "吹毛求疵",
+      "approved": true,
+      "reason": "同字異序排除；使用者維持排除規則並指定追加原位替換"
+    },
+    {
+      "id": "36",
+      "original": "狗尾續貂",
+      "replacement": "守口如瓶",
+      "approved": true,
+      "reason": "同字異序排除；使用者維持排除規則並指定追加原位替換"
+    },
+    {
+      "id": "39",
+      "original": "破釜沉舟",
+      "replacement": "毛遂自薦",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "40",
+      "original": "臥薪嘗膽",
+      "replacement": "草木皆兵",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "43",
+      "original": "完璧歸趙",
+      "replacement": "如虎添翼",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "45",
+      "original": "買櫝還珠",
+      "replacement": "聞雞起舞",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "47",
+      "original": "緣木求魚",
+      "replacement": "臨渴掘井",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    },
+    {
+      "id": "48",
+      "original": "班門弄斧",
+      "replacement": "張冠李戴",
+      "approved": true,
+      "reason": "同字異序排除；使用者指定原位替換"
+    }
+  ],
   "selected": [
     {
       "id": "01",
@@ -634,8 +800,8 @@
     },
     {
       "id": "03",
-      "text": "守株待兔",
-      "entryId": "39"
+      "text": "愚公移山",
+      "entryId": "267"
     },
     {
       "id": "04",
@@ -644,13 +810,13 @@
     },
     {
       "id": "05",
-      "text": "亡羊補牢",
-      "entryId": "482"
+      "text": "夜郎自大",
+      "entryId": "29"
     },
     {
       "id": "06",
-      "text": "狐假虎威",
-      "entryId": "32"
+      "text": "魚目混珠",
+      "entryId": "350"
     },
     {
       "id": "07",
@@ -669,13 +835,13 @@
     },
     {
       "id": "10",
-      "text": "鶴立雞群",
-      "entryId": "217"
+      "text": "投鼠忌器",
+      "entryId": "71"
     },
     {
       "id": "11",
-      "text": "刻舟求劍",
-      "entryId": "43"
+      "text": "揠苗助長",
+      "entryId": "56"
     },
     {
       "id": "12",
@@ -684,8 +850,8 @@
     },
     {
       "id": "13",
-      "text": "望梅止渴",
-      "entryId": "26"
+      "text": "濫竽充數",
+      "entryId": "54"
     },
     {
       "id": "14",
@@ -699,8 +865,8 @@
     },
     {
       "id": "16",
-      "text": "水滴石穿",
-      "entryId": "179"
+      "text": "精衛填海",
+      "entryId": "1195"
     },
     {
       "id": "17",
@@ -709,13 +875,13 @@
     },
     {
       "id": "18",
-      "text": "錦上添花",
-      "entryId": "279"
+      "text": "按圖索驥",
+      "entryId": "158"
     },
     {
       "id": "19",
-      "text": "打草驚蛇",
-      "entryId": "55"
+      "text": "三人成虎",
+      "entryId": "683"
     },
     {
       "id": "20",
@@ -724,8 +890,8 @@
     },
     {
       "id": "21",
-      "text": "杯弓蛇影",
-      "entryId": "49"
+      "text": "磨杵成針",
+      "entryId": "1008"
     },
     {
       "id": "22",
@@ -744,8 +910,8 @@
     },
     {
       "id": "25",
-      "text": "走馬看花",
-      "entryId": "44"
+      "text": "作繭自縛",
+      "entryId": "642"
     },
     {
       "id": "26",
@@ -759,8 +925,8 @@
     },
     {
       "id": "28",
-      "text": "老馬識途",
-      "entryId": "36"
+      "text": "請君入甕",
+      "entryId": "365"
     },
     {
       "id": "29",
@@ -774,8 +940,8 @@
     },
     {
       "id": "31",
-      "text": "南轅北轍",
-      "entryId": "28"
+      "text": "螳螂捕蟬",
+      "entryId": "1096"
     },
     {
       "id": "32",
@@ -789,18 +955,18 @@
     },
     {
       "id": "34",
-      "text": "塞翁失馬",
-      "entryId": "534"
+      "text": "虎頭蛇尾",
+      "entryId": "129"
     },
     {
       "id": "35",
-      "text": "螳臂當車",
-      "entryId": "60"
+      "text": "吹毛求疵",
+      "entryId": "68"
     },
     {
       "id": "36",
-      "text": "狗尾續貂",
-      "entryId": "501"
+      "text": "守口如瓶",
+      "entryId": "426"
     },
     {
       "id": "37",
@@ -814,13 +980,13 @@
     },
     {
       "id": "39",
-      "text": "破釜沉舟",
-      "entryId": "1718"
+      "text": "毛遂自薦",
+      "entryId": "291"
     },
     {
       "id": "40",
-      "text": "臥薪嘗膽",
-      "entryId": "198"
+      "text": "草木皆兵",
+      "entryId": "20"
     },
     {
       "id": "41",
@@ -834,8 +1000,8 @@
     },
     {
       "id": "43",
-      "text": "完璧歸趙",
-      "entryId": "340"
+      "text": "如虎添翼",
+      "entryId": "1211"
     },
     {
       "id": "44",
@@ -844,8 +1010,8 @@
     },
     {
       "id": "45",
-      "text": "買櫝還珠",
-      "entryId": "199"
+      "text": "聞雞起舞",
+      "entryId": "366"
     },
     {
       "id": "46",
@@ -854,13 +1020,13 @@
     },
     {
       "id": "47",
-      "text": "緣木求魚",
-      "entryId": "86"
+      "text": "臨渴掘井",
+      "entryId": "240"
     },
     {
       "id": "48",
-      "text": "班門弄斧",
-      "entryId": "5"
+      "text": "張冠李戴",
+      "entryId": "388"
     },
     {
       "id": "49",
@@ -872,5 +1038,6 @@
       "text": "東施效顰",
       "entryId": "176"
     }
-  ]
+  ],
+  "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變"
 }

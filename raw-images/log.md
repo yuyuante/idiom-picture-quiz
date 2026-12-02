@@ -149,3 +149,28 @@
 - 本次內建生圖：6 張成功、0 張失敗；HTTP 429、額度不足、安全拒絕及重試均為 0。
 - 驗證指令：Get-FileHash -Algorithm SHA256（比對 6 張複製檔及 7 個既有檔案）；13 項通過、0 項失敗，退出碼 0。
 - 狀態：待審查，等待使用者挑圖。未操作 Git、未執行 npm、未修改 selection.json，6 張舊版圖片均保留不動。
+
+## 第 5 階段 22 題重生紀錄（待審查）
+
+| 檔名 | 原始路徑 | 提示詞版本 | 時間 | 結果 |
+|---|---|---|---|---|
+| 03-a.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-1b45d59f-2747-4e2f-85e7-4ad71b229cbc.png | 第 5 階段 | 2026-12-02T22:25:53.2495240+08:00 | 已產生並複製，待審查 |
+| 03-b.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-435f2979-1590-4e96-a98f-2f1a1776a25c.png | 第 5 階段 | 2026-12-02T22:26:51.5879126+08:00 | 已產生並複製，待審查 |
+| 05-a.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-52695087-2551-4cb1-9c9a-ffbb2efe7579.png | 第 5 階段 | 2026-12-02T22:28:04.8677433+08:00 | 已產生並複製，待審查 |
+| 05-b.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-285d4800-33ae-4ed2-822a-346704176eda.png | 第 5 階段 | 2026-12-02T22:29:19.0405020+08:00 | 已產生並複製，待審查 |
+| 06-a.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-8a067c38-0cbb-4793-8940-58c980b3111d.png | 第 5 階段 | 2026-12-02T22:30:09.1897599+08:00 | 已產生並複製，待審查 |
+| 06-b.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-4ea433b0-431c-43a3-815b-3534e30758c3.png | 第 5 階段 | 2026-12-02T22:30:58.1800842+08:00 | 已產生並複製，待審查 |
+| 10-a.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-015bd397-8aaf-49a2-8dc0-268c9edc3ba5.png | 第 5 階段 | 2026-12-02T22:31:53.8011639+08:00 | 已產生並複製，待審查 |
+| 10-b.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-79c1b493-d316-4dc2-9608-3612b832fad5.png | 第 5 階段 | 2026-12-02T22:32:47.6810721+08:00 | 已產生並複製，待審查 |
+| 11-a.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-db052025-3ab6-4f8c-8f7b-55577f52852a.png | 第 5 階段 | 2026-12-02T22:33:31.1216760+08:00 | 已產生並複製，待審查 |
+| 11-b.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-36c24c0d-fa86-4d87-9431-4d4a5bcdb6a3.png | 第 5 階段 | 2026-12-02T22:34:18.2408667+08:00 | 已產生並複製，待審查 |
+| 13-a.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-4acaf38d-387a-4eae-b054-b289c12a46b3.png | 第 5 階段 | 2026-12-02T22:35:46.3476426+08:00 | 已產生並複製，待審查 |
+| 13-b.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-d011a6d3-cebf-486b-8900-effd657acb54.png | 第 5 階段 | 2026-12-02T22:37:19.1992991+08:00 | 已產生並複製，待審查 |
+| 16-a.png | C:\Users\user\.codex\generated_images\01a23724-1840-7910-a6ae-89a6d6e17aa9\exec-1d9d0107-937d-40a7-b569-0d8363f9f334.png | 第 5 階段 | 2026-12-02T22:38:09.2767889+08:00 | 已產生並複製，待審查 |
+
+## 額度停止紀錄（2026-12-02T22:38+08:00，Claude 記錄）
+
+- Codex 回報「You've hit your usage limit ... try again at 11:41 PM」，依規則不重試，在此存檔點停止。
+- 第 5 階段已完成：03、05、06、10、11、13 的 a、b，以及 16-a。
+- 未完成（共 31 張）：16-b、18、19、21、25、28、31、34、35、36、39、40、43、45、47、48 的 a、b（16 只缺 b）。
+- 額度重置時間約 2026-12-02 23:41，之後從未完成清單繼續。

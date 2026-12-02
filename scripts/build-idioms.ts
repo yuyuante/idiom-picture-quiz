@@ -1,13 +1,17 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { spawnSync } from 'node:child_process';
 import { readSourceIdioms } from './source-idioms.ts';
+import { findAnagrams } from './check-anagrams.ts';
 
 try {
   const manifest = JSON.parse(readFileSync('data/candidates.json', 'utf8'));
-  if (manifest.replacements.length !== 0) throw new Error('名單有替換，須先取得使用者確認，不產生題庫。');
+  if (manifest.replacements.some((item: { approved?: boolean }) => item.approved !== true) ||
+      (manifest.replacements.length > 0 && !manifest.replacementApproval)) {
+    throw new Error('名單有未確認的替換，不產生題庫。');
+  }
   if (manifest.version !== 'dict_idioms_2020_20260929') throw new Error('核對名單的資料版本不符。');
   const source = readSourceIdioms();
   const errors: string[] = [];
+  if (findAnagrams(manifest.selected, source).length) errors.push('題庫仍含同字異序說法');
   const idioms = manifest.selected.map((item: { id: string; text: string; entryId: string }) => {
     const candidate = manifest.candidates.find((row: { list: string; text: string }) => row.list === 'primary' && row.text === item.text);
     const raw = source.find(row => row.sourceNumber === candidate?.sourceNumber);
@@ -34,8 +38,7 @@ try {
   if (errors.length) throw new Error(errors.join('\n'));
   const output = 'src/data/idioms.json';
   if (existsSync(output)) {
-    const tracked = spawnSync('git', ['ls-files', '--error-unmatch', output], { encoding: 'utf8' });
-    if (tracked.status !== 0) throw new Error('正式題庫已存在但未追蹤，停止以免覆寫。');
+    if (!process.argv.includes('--write')) throw new Error('正式題庫已存在；確認已授權覆寫後，使用 --write。');
   }
   mkdirSync('src/data', { recursive: true });
   writeFileSync(output, JSON.stringify(idioms, null, 2) + '\n', 'utf8');
