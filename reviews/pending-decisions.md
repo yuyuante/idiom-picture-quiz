@@ -56,3 +56,17 @@
 - 繼續前不要部署：src/data/idioms.json 已換題，但 public/images 仍是舊成語的圖，目前也尚未提交。
 - 繼續後還需：挑圖、更新 selection.json、npm run images、更新 stage-5.test.ts 的圖片雜湊期望、重跑 npm test 與 e2e，審查、提交、推送，讓 GitHub Pages 更新。
 - 現在 npm test 的 stage-5 圖片雜湊檢查會失敗，因為 22 題舊圖已移到 raw-images/retired/。
+
+## 現狀與後續（2026-12-03）
+
+現狀：
+- 第 5 階段完成並已部署（https://yuyuante.github.io/idiom-picture-quiz/）。22 題換成無同字異序說法的成語，44 張新圖已選定。
+- Codex 複核：Blocker 0、Major 0、Minor 2。npm test 252 項、Playwright 24 項通過，build 成功。
+- 備選成語：一丘之貉。
+
+後續（皆需使用者決定，未自行開工）：
+1. 圖片風格：07、15、19、24、34、36、38、40、48 仍有現代或西式元素。可重生，或維持現狀。
+2. 28-a 為非正方形，未選用；46 只有 a（舊 46-b 被安全系統拒絕）。
+3. Minor：stage-5.test.ts 的筆數與 selection 鍵檢查偏弱；字型檢查對系統字型偏弱；提示詞文件狀態文字待 Codex 複核。
+4. npm audit 有 4 個中度開發相依套件弱點，未處理（需使用者同意才跑 audit 修正）。
+5. 僅本機保存（gitignore）：raw-images 的 PNG、data/raw 的 xlsx、raw-images/retired。換電腦前需自行備份。
