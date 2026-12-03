@@ -25,10 +25,10 @@ describe('同字異序排除規則', () => {
 const hasRaw = existsSync('data/raw/dict_idioms_2020_20260929.xlsx');
 if (!hasRaw) console.warn('略過原始資料同字異序檢查：data/raw XLSX 不存在，未驗證，不能視為通過。');
 describe.skipIf(!hasRaw)('原始成語典全表比對（缺原檔時明確略過）', () => {
-  it('全部 50 題均無同字異序說法，且能辨識原有的水滴石穿反例', () => {
+  it('全部 53 題均無同字異序說法，且能辨識原有的水滴石穿反例', () => {
     const source = readSourceIdioms();
     expect(source).toHaveLength(5489);
-    expect(idioms).toHaveLength(50);
+    expect(idioms).toHaveLength(53);
     expect(findAnagrams(idioms, source)).toEqual([]);
     expect(findAnagrams([{ text: '水滴石穿' }], source)).toContainEqual({ text: '水滴石穿', alternative: '滴水穿石' });
   }, 30_000);

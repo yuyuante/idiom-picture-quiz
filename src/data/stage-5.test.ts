@@ -18,11 +18,12 @@ const replacements = {
 describe('第 5 階段變更邊界', () => {
   it('恰有指定的 22 題原位替換，其餘 28 題所有欄位逐字不變', () => {
     expect(baseline.idioms).toHaveLength(50);
+    expect(idioms.slice(50).map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉']);
     expect(Object.keys(replacements)).toHaveLength(22);
     expect(candidates.replacements.map(row => row.id)).toEqual(Object.keys(replacements).sort());
-    const changed = idioms.filter((item, index) => JSON.stringify(item) !== JSON.stringify(baseline.idioms[index]));
+    const changed = idioms.slice(0, 50).filter((item, index) => JSON.stringify(item) !== JSON.stringify(baseline.idioms[index]));
     expect(changed.map(item => item.id)).toEqual(Object.keys(replacements).sort());
-    const unchanged = idioms.filter(item => !(item.id in replacements));
+    const unchanged = idioms.slice(0, 50).filter(item => !(item.id in replacements));
     expect(unchanged).toHaveLength(28);
     for (const item of unchanged) expect(item).toEqual(baseline.idioms.find(old => old.id === item.id));
     for (const [id, text] of Object.entries(replacements)) {
@@ -56,13 +57,14 @@ describe('第 5 階段變更邊界', () => {
   });
 
   const replaced = Object.keys(replacements);
-  const allIds = Array.from({ length: 50 }, (_, index) => String(index + 1).padStart(2, '0'));
+  const baseIds = Array.from({ length: 50 }, (_, index) => String(index + 1).padStart(2, '0'));
+  const allIds = [...baseIds, '51', '52', '53'];
   const selection = JSON.parse(readFileSync('raw-images/selection.json', 'utf8')) as Record<string, string>;
   const sha = (path: string) => createHash('sha256').update(readFileSync(path)).digest('hex');
 
   it('未替換的 28 題 public 圖片與階段前逐位元組相同', () => {
     const publicEntries = Object.entries(baseline.hashes).filter(([p]) => p.startsWith('public/images/'));
-    expect(publicEntries.map(([p]) => p).sort()).toEqual(allIds.map(id => `public/images/${id}.webp`));
+    expect(publicEntries.map(([p]) => p).sort()).toEqual(baseIds.map(id => `public/images/${id}.webp`));
     expect(publicEntries.filter(([p]) => !replaced.includes(p.slice('public/images/'.length, -'.webp'.length)))).toHaveLength(28);
     for (const [path, hash] of publicEntries) {
       const id = path.slice('public/images/'.length, -'.webp'.length);
@@ -87,9 +89,10 @@ describe('第 5 階段變更邊界', () => {
     for (const id of replaced) for (const side of ['a', 'b']) expect(existsSync(`raw-images/${id}-${side}.png`), `${id}-${side}`).toBe(true);
   });
 
-  it('selection 恰有 01 至 50 的鍵，未替換題選的圖在受保護的基準內，替換題選新圖', () => {
+  it('selection 恰有 01 至 53 的鍵，未替換題選的圖在受保護的基準內，替換題選新圖', () => {
     expect(Object.keys(selection).sort()).toEqual(allIds);
     for (const id of allIds) {
+      if (id > '50') { expect(selection[id], id).toMatch(/^[ab]$/); continue; }
       const letter = selection[id];
       expect(letter, id).toMatch(/^[ab]$/);
       expect(existsSync(`raw-images/${id}-${letter}.png`), `${id}-${letter}`).toBe(true);
@@ -99,7 +102,7 @@ describe('第 5 階段變更邊界', () => {
     }
   });
 
-  it('50 張 public 圖片都是所選原圖的轉檔結果（512 見方，品質 80 至 50 之一）', async () => {
+  it('53 張 public 圖片都是所選原圖的轉檔結果（512 見方，品質 80 至 50 之一）', async () => {
     for (const id of allIds) {
       const actual = sha(`public/images/${id}.webp`);
       let matched = false;

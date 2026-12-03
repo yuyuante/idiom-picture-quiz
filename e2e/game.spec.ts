@@ -84,23 +84,23 @@ test('6. 讀取失敗仍可玩、寫入成功清除警告', async ({ page }) => 
 
 test('7. 阻擋未解鎖關卡與直接網址', async ({ page }) => {
   await page.goto('/#/');
-  await expect(page.locator('.levels button')).toHaveCount(50);
+  await expect(page.locator('.levels button')).toHaveCount(53);
   await expect(page.getByRole('button', { name: '第 2 關，未解鎖' })).toBeDisabled();
   await page.goto('/#/level/02');
   await expect(page).toHaveURL(/#\/$/);
   await expect(page.locator('.levels')).toBeVisible();
 });
 
-test('8. 第 50 關全部通關', async ({ page }) => {
-  await seed(page, { unlockedLevel: 50 });
-  await page.goto('/#/level/50');
-  await solve(page, '50');
+test('8. 第 53 關全部通關', async ({ page }) => {
+  await seed(page, { unlockedLevel: 53 });
+  await page.goto('/#/level/53');
+  await solve(page, '53');
   await expect(page.getByRole('heading', { name: '全部通關' })).toBeVisible();
   await expect(page.getByRole('link', { name: '下一關' })).toHaveCount(0);
   await expect(page.getByRole('link', { name: '回到關卡選擇' })).toBeVisible();
 });
 
-test('9. 離線作答、50 張圖與授權檔快取', async ({ page, context }) => {
+test('9. 離線作答、53 張圖與授權檔快取', async ({ page, context }) => {
   await page.goto('/#/');
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
@@ -120,9 +120,9 @@ test('9. 離線作答、50 張圖與授權檔快取', async ({ page, context }) 
   await expect(page.getByRole('heading', { name: '關於看圖猜成語' })).toBeVisible();
 });
 
-test('10. 50 題字庫字型檢查與逐頁截圖', async ({ page }, testInfo) => {
+test('10. 53 題字庫字型檢查與逐頁截圖', async ({ page }, testInfo) => {
   test.setTimeout(180_000);
-  await seed(page, { unlockedLevel: 50 });
+  await seed(page, { unlockedLevel: 53 });
   for (const idiom of idioms) {
     await page.goto(`/#/level/${idiom.id}`);
     await expect(page.locator('.tiles button')).toHaveCount(24);
@@ -155,7 +155,7 @@ test('資料損毀訊息與寫入失敗訊息分開', async ({ page }) => {
 });
 
 test('注音與釋義保留逐字原文和標記', async ({ page }) => {
-  await seed(page, { unlockedLevel: 50 });
+  await seed(page, { unlockedLevel: 53 });
   const marked = idioms.filter(item => /[＃△]|（變）|[\r\n]/.test(item.definition + item.zhuyin));
   expect(marked.length).toBeGreaterThan(0);
   for (const idiom of marked) {
@@ -166,4 +166,35 @@ test('注音與釋義保留逐字原文和標記', async ({ page }) => {
     await expect(page.getByTestId('definition')).toHaveCSS('white-space', 'pre-line');
     await expect(page.getByTestId('zhuyin')).toHaveCSS('white-space', 'pre-line');
   }
+});
+
+test('分鏡輪播：依序聚焦各格，結束後顯示全圖，可重播', async ({ page }) => {
+  await seed(page, { unlockedLevel: 53 });
+  await page.goto('/#/level/51');
+  const veils = page.getByTestId('veil');
+  await expect(veils).toHaveCount(3);
+  await expect(veils.nth(0)).not.toHaveClass(/on/);
+  await expect(veils.nth(1)).toHaveClass(/on/);
+  await expect(veils.nth(1)).not.toHaveClass(/on/, { timeout: 5000 });
+  await expect(page.getByRole('button', { name: '逐格播放' })).toBeVisible({ timeout: 8000 });
+  for (let i = 0; i < 3; i++) await expect(veils.nth(i)).not.toHaveClass(/on/);
+  await page.getByRole('button', { name: '逐格播放' }).click();
+  await expect(veils.nth(0)).not.toHaveClass(/on/);
+  await expect(veils.nth(2)).toHaveClass(/on/);
+  await page.getByRole('button', { name: '看全圖' }).click();
+  for (let i = 0; i < 3; i++) await expect(veils.nth(i)).not.toHaveClass(/on/);
+});
+
+test('分鏡輪播：減少動態效果時不自動播放', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await seed(page, { unlockedLevel: 53 });
+  await page.goto('/#/level/51');
+  await expect(page.getByRole('button', { name: '逐格播放' })).toBeVisible();
+  for (let i = 0; i < 3; i++) await expect(page.getByTestId('veil').nth(i)).not.toHaveClass(/on/);
+});
+
+test('沒有分鏡資料的關卡不顯示播放按鈕', async ({ page }) => {
+  await page.goto('/#/level/01');
+  await expect(page.getByTestId('veil')).toHaveCount(0);
+  await expect(page.getByRole('button', { name: /逐格播放|看全圖/ })).toHaveCount(0);
 });

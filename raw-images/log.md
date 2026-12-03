@@ -249,3 +249,45 @@
 - 驗證指令：Get-FileHash -LiteralPath <原始路徑或複製檔> -Algorithm SHA256；6 項通過、0 項失敗，退出碼 0。讀取 PNG 標頭尺寸皆為 1254x1254。
 - 待審查觀察：45-a.png、45-b.png 背景為完整院落而非白底；48-b.png 僕人頭頂出現問號狀符號，未完全符合無文字與符號的要求。保留原始輸出，不重試。
 - 狀態：待審查。僅新增指定 6 張圖片並在本檔末尾追加本節；未覆寫既有圖片，未操作 Git、未執行 npm，未修改 selection.json、tests、題庫或 retired。
+
+
+## 抽象成語四張試圖（待審查）
+
+- 工具：Codex 內建生圖工具；前檢 codex features list 顯示 image_generation stable true，退出碼 0。
+- 提示詞版本：prompts/trial-abstract.md 本次原文；檔案 SHA256：98F067977BB17526EA3205ED3F400BEA97160794DF746B4C8CB2055C17B5F887。a、b 各獨立呼叫一次。
+- 時間為工具回傳後複製紀錄時間；工具未提供精確產生時間。
+
+| 檔名 | 原始路徑 | 複製紀錄時間 | SHA256（來源與目的相同） | 結果 |
+|---|---|---|---|---|
+| trial-poj-a.png | C:\Users\user\.codex\generated_images\01a23c64-722f-7d52-ae68-d2a2e573ae83\exec-008438e7-bfb0-452c-98ed-272af994d461.png | 2026-12-03T22:54:00.0331973+08:00 | F8021F7C86E99B51745129CB525E96F3AEC9CC2C622DF4320E5A9B607170238C | 成功；嘗試 1 次；待審查 |
+| trial-poj-b.png | C:\Users\user\.codex\generated_images\01a23c64-722f-7d52-ae68-d2a2e573ae83\exec-4c8b35ee-201e-4d37-bb20-ea619e9eb1f4.png | 2026-12-03T22:54:59.5099092+08:00 | ABC53A619FAB9FB77B9EE21B9414544504B79E0164E8B6ED80DD1D28D5DC3A9B | 成功；嘗試 1 次；待審查 |
+| trial-yen-a.png | C:\Users\user\.codex\generated_images\01a23c64-722f-7d52-ae68-d2a2e573ae83\exec-2c04af4e-bd00-4620-9892-ea43366402b9.png | 2026-12-03T22:55:56.6353908+08:00 | 672DED275FB134AA9D63181221A4C03DDFACE7410C5A7CEAA41ECA3B59124CBA | 成功；嘗試 1 次；待審查 |
+| trial-yen-b.png | C:\Users\user\.codex\generated_images\01a23c64-722f-7d52-ae68-d2a2e573ae83\exec-7a8291cf-fc43-4558-b67a-1cd31dd08da4.png | 2026-12-03T22:57:05.6448876+08:00 | CC8DBA72E341E79569209631270EDBAED1A864F9FFD8A3E0C4BCF465240529E0 | 成功；嘗試 1 次；待審查 |
+
+- 本批內建生圖：4 張成功、0 張失敗；每張嘗試 1 次。HTTP 429：0；額度不足：0；安全拒絕：0；重試：0。
+- 驗證指令：Copy-Item -LiteralPath <來源> -Destination <目的> -ErrorAction Stop；Get-FileHash -LiteralPath <來源與目的> -Algorithm SHA256。逐張比對共 4 項通過、0 項失敗；四次指令退出碼皆為 0。
+- 目視觀察：四張均未見可辨識文字。破鏡重圓 a、b 均採三段連續構圖並含花木背景與強調線；b 的銅鏡帶裝飾花紋，未完全符合鏡面無記號的要求。因噎廢食 a、b 均為三段連續構圖，含箭頭與動作線；未完全符合單一場景與無標記要求，噎住的食物亦未明確呈現。保留原始輸出，不重試，供使用者判斷是否適用。
+- 狀態：待審查。僅新增四張指定試圖並追加本節；未覆寫既有圖片，未執行 Git 寫入操作、npm、轉檔或挑圖，未修改提示詞、selection.json、測試、題庫或 retired。
+
+## 第 6 階段第 53 題一丘之貉候選圖（待審查）
+
+- 工具：Codex 內建 image_generation 生圖功能；codex features list 確認 image_generation stable true，退出碼 0。
+- 提示詞版本：prompts/image-prompts.md「第 6 階段新增／53 一丘之貉」英文提示詞原文；a、b 各獨立呼叫一次，未修改提示詞。
+- 提示詞檔案 SHA256：346BE5344C517BE097B0E921390620BD96055D5BA22D4052F0AAD18A9ADF31A1
+- 實際使用提示詞（兩張相同）：
+
+```text
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A small grassy mound on which four raccoon dogs with dark eye masks sit pressed close together, all wearing the same sly grins and tilting their heads the same way, tails touching. Make the single mound and the matching group of animals unmistakable. No people. No written marks on any surface. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+```
+
+- 下列時間為目的檔建立時間（複製紀錄時間）；工具未提供精確產生時間。
+
+| 檔名 | 原始路徑 | 複製紀錄時間 | SHA256（來源與目的相同） | PNG 尺寸 | 結果 |
+|---|---|---|---|---|---|
+| 53-a.png | C:\Users\user\.codex\generated_images\01a23c73-b30f-7350-a0b8-1de98398bc9f\exec-80cd4eaf-aab0-4637-bf19-653b39be1de7.png | 2026-12-03T23:10:18.3473207+08:00 | 3180394196178279F522151CAFD2B186945B4FF3B15CC58C2E66EC47B214FAC3 | 1254x1254 | 成功；嘗試 1 次；待審查 |
+| 53-b.png | C:\Users\user\.codex\generated_images\01a23c73-b30f-7350-a0b8-1de98398bc9f\exec-33b421f1-9a52-458e-9a1e-16479122556f.png | 2026-12-03T23:11:35.5498086+08:00 | 5DC1FBBFAD44A5294347B1C50C440E4981BD2B13C13DE426BC1D68E9167B3B81 | 1254x1254 | 成功；嘗試 1 次；待審查 |
+
+- 本批生圖：2 張成功、0 張失敗；每張嘗試 1 次。HTTP 429：0；額度不足：0；安全拒絕：0；重試：0。
+- 實際驗證指令：Copy-Item -LiteralPath <來源> -Destination <目的>；Get-FileHash -LiteralPath <來源與目的> -Algorithm SHA256；[System.IO.File]::ReadAllBytes(<目的>) 讀取 PNG 簽章與尺寸。SHA256 比對 2 項通過、0 項失敗；PNG 簽章檢查 2 項通過、0 項失敗；兩張皆 1254x1254。複製與驗證指令退出碼皆為 0。
+- 目視觀察：兩張均有四隻黑色眼罩紋動物，表情與歪頭方向一致，尾巴相接，白底，未見文字或人物。但尾巴帶明顯環紋，外觀較像浣熊，與貉的辨識特徵有落差；綠色地面偏平，土丘隆起不明顯。a 額外含小花。保留原始輸出，不重試，供使用者審查。
+- 狀態：待審查。僅新增 raw-images/53-a.png、raw-images/53-b.png 並追加本節；未覆寫既有圖片，未執行 Git 寫入操作、npm、轉檔或挑圖，未修改提示詞、selection.json、測試或題庫。

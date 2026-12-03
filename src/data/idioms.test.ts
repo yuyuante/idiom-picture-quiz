@@ -14,9 +14,9 @@ let source: SourceIdiom[];
 beforeAll(() => { source = readSourceIdioms(); }, 30_000);
 
 describe('正式題庫', () => {
-  it('手寫異體字表涵蓋 50 題的 200 個答案字及保留的舊題回歸用字', () => {
+  it('手寫異體字表涵蓋 53 題的 212 個答案字及保留的舊題回歸用字', () => {
     const answer = idioms.flatMap(idiom => [...idiom.text]);
-    expect(answer).toHaveLength(200);
+    expect(answer).toHaveLength(212);
     expect(Object.keys(variantChars).sort()).toEqual([...new Set([...answer, ...baseline.idioms.flatMap(item => [...item.text])])].sort());
     for (const [char, variants] of Object.entries(variantChars)) {
       expect(new Set(variants).size).toBe(variants.length);
@@ -79,12 +79,14 @@ describe('正式題庫', () => {
     expect(tiles.find(tile => tile.char === '斧')?.isAnswer).toBe(false);
   });
 
-  it('50 題編號連續，詞目與正文 ID 唯一，51 筆現行紀錄及 22 筆授權替換齊全', () => {
-    expect(idioms).toHaveLength(50);
-    expect(idioms.map(item => item.id)).toEqual(Array.from({ length: 50 }, (_, index) => String(index + 1).padStart(2, '0')));
-    expect(new Set(idioms.map(item => item.text)).size).toBe(50);
-    expect(new Set(idioms.map(item => item.entryId)).size).toBe(50);
-    expect(candidates.candidates).toHaveLength(51);
+  it('53 題編號連續，詞目與正文 ID 唯一，53 筆現行紀錄、22 筆授權替換及 3 筆新增齊全', () => {
+    expect(idioms).toHaveLength(53);
+    expect(idioms.map(item => item.id)).toEqual(Array.from({ length: 53 }, (_, index) => String(index + 1).padStart(2, '0')));
+    expect(new Set(idioms.map(item => item.text)).size).toBe(53);
+    expect(new Set(idioms.map(item => item.entryId)).size).toBe(53);
+    expect(candidates.candidates).toHaveLength(53);
+    expect(candidates.additions.map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉']);
+    expect(candidates.additions.every(item => item.approved)).toBe(true);
     expect(candidates.replacements).toHaveLength(22);
     expect(candidates.replacements.every(item => item.approved)).toBe(true);
     expect(candidates.replacementApproval).toBeTruthy();

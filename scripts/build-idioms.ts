@@ -8,6 +8,11 @@ try {
       (manifest.replacements.length > 0 && !manifest.replacementApproval)) {
     throw new Error('名單有未確認的替換，不產生題庫。');
   }
+  const additions: { id: string; text: string; approved?: boolean }[] = manifest.additions ?? [];
+  const extra = manifest.selected.slice(50) as { id: string; text: string }[];
+  if (extra.length !== additions.length || extra.some((item, index) => additions[index]?.id !== item.id || additions[index]?.text !== item.text || additions[index]?.approved !== true)) {
+    throw new Error('第 50 題以後的新增題目須逐題有核可紀錄，且編號與詞目一致。');
+  }
   if (manifest.version !== 'dict_idioms_2020_20260929') throw new Error('核對名單的資料版本不符。');
   const source = readSourceIdioms();
   const errors: string[] = [];
@@ -20,9 +25,9 @@ try {
     }
     return { id: item.id, entryId: item.entryId, text: raw?.text ?? '', zhuyin: raw?.zhuyin ?? '', definition: raw?.definition ?? '', sourceUrl: `https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=${item.entryId}`, image: `images/${item.id}.webp` };
   });
-  if (idioms.length !== 50) errors.push('題數不是 50');
+  if (idioms.length < 50) errors.push('題數少於 50');
   for (const field of ['id', 'text', 'entryId'] as const) {
-    if (new Set(idioms.map((item: Record<string, string>) => item[field])).size !== 50) errors.push(`${field} 重複或筆數不符`);
+    if (new Set(idioms.map((item: Record<string, string>) => item[field])).size !== idioms.length) errors.push(`${field} 重複或筆數不符`);
   }
   idioms.forEach((item: Record<string, string>, index: number) => {
     if (item.id !== String(index + 1).padStart(2, '0')) errors.push(`${item.id}：關卡編號不符`);
@@ -42,7 +47,7 @@ try {
   }
   mkdirSync('src/data', { recursive: true });
   writeFileSync(output, JSON.stringify(idioms, null, 2) + '\n', 'utf8');
-  console.log('產生 50 題；正文、編號、唯一性、四字、原文、來源網址與非空欄位檢查全部通過。');
+  console.log(`產生 ${idioms.length} 題；正文、編號、唯一性、四字、原文、來源網址與非空欄位檢查全部通過。`);
 } catch (error) {
   console.error(error instanceof Error ? error.message : error);
   process.exitCode = 1;

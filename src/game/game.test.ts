@@ -70,11 +70,11 @@ describe('作答狀態與獎勵', () => {
     const beforeSolve = createGame(catalog[0], catalog, state.progress);
     expect(transition(beforeSolve, { type: 'reveal' })).toBe(beforeSolve);
   });
-  it('第五十關不解鎖第五十一關', () => {
-    const last = { ...catalog[0], id: '50' };
+  it('最後一關不解鎖下一關', () => {
+    const last = { ...catalog[0], id: '53' };
     const state = solve(createGame(last, [...catalog, last], initialProgress()));
-    expect(state.progress.unlockedLevel).toBe(50);
-    expect(rewardSolve(state.progress, '50')).toBe(state.progress);
+    expect(state.progress.unlockedLevel).toBe(53);
+    expect(rewardSolve(state.progress, '53')).toBe(state.progress);
   });
 });
 
@@ -153,7 +153,7 @@ describe('進度逐項驗證與儲存例外', () => {
   const badCases: [string, unknown][] = [
     ['根值為空', null], ['根值為陣列', []], ['缺欄位', {}], ['版本錯誤', { ...initialProgress(), version: 2 }],
     ['關卡為字串', { ...initialProgress(), unlockedLevel: '1' }], ['關卡為零', { ...initialProgress(), unlockedLevel: 0 }],
-    ['關卡超界', { ...initialProgress(), unlockedLevel: 51 }], ['關卡非整數', { ...initialProgress(), unlockedLevel: 1.5 }],
+    ['關卡超界', { ...initialProgress(), unlockedLevel: 54 }], ['關卡非整數', { ...initialProgress(), unlockedLevel: 1.5 }],
     ['金幣為負', { ...initialProgress(), coins: -1 }], ['金幣非整數', { ...initialProgress(), coins: 0.5 }],
     ['金幣型別錯誤', { ...initialProgress(), coins: '30' }], ['答對清單非陣列', { ...initialProgress(), solved: {} }],
     ['答對編號無效', { ...initialProgress(), solved: ['04'] }], ['答對編號型別錯誤', { ...initialProgress(), solved: [1] }],
@@ -182,8 +182,8 @@ describe('進度逐項驗證與儲存例外', () => {
   it('一致性修正保留較高關卡並限制上限', () => {
     expect(validateProgress({ ...initialProgress(), solved: ['03'] }, catalog)?.unlockedLevel).toBe(4);
     expect(validateProgress({ ...initialProgress(), unlockedLevel: 20, solved: ['01'] }, catalog)?.unlockedLevel).toBe(20);
-    const last = { ...catalog[0], id: '50' };
-    expect(validateProgress({ ...initialProgress(), solved: ['50'] }, [...catalog, last])?.unlockedLevel).toBe(50);
+    const last = { ...catalog[0], id: '53' };
+    expect(validateProgress({ ...initialProgress(), solved: ['53'] }, [...catalog, last])?.unlockedLevel).toBe(53);
   });
   it('驗證時拋出例外也視為不合格', () => {
     const value = Object.defineProperty({}, 'version', { get() { throw new Error('驗證失敗'); } });

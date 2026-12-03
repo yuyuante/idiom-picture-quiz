@@ -467,3 +467,13 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Two women walk side by side on a village path. The left woman presses a hand to her chest with a gentle natural frown. The right woman glances sideways at her and stiffly copies the exact same chest-clutching pose with an exaggerated forced frown. Two villagers nearby look at the right woman with puzzled faces and step back. Both women are equally attractive. Avoid demeaning facial caricatures. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+## 第 6 階段新增
+
+### 53 一丘之貉
+
+構圖說明：一座小土丘上擠著四隻臉有黑色眼罩紋的貉，同樣狡黠的笑容、同一方向歪頭、尾巴互相碰觸。關鍵是同一座丘、同一類動物，不畫人物或文字。來源：原遞補名單第 1 順位，2026-12-03 使用者指定加回。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A small grassy mound on which four raccoon dogs with dark eye masks sit pressed close together, all wearing the same sly grins and tilting their heads the same way, tails touching. Make the single mound and the matching group of animals unmistakable. No people. No written marks on any surface. No written marks, signage, calligraphy, seals, or watermarks on any surface.

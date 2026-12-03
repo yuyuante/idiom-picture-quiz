@@ -620,8 +620,8 @@
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9D%B1%E6%96%BD%E6%95%88%E9%A1%B0&qTp=1"
     },
     {
-      "list": "reserve",
-      "order": 1,
+      "list": "primary",
+      "order": 53,
       "text": "一丘之貉",
       "isMainText": true,
       "entryId": "3",
@@ -629,6 +629,28 @@
       "sourceRow": 4,
       "sourceCategory": "主條成語",
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B8%80%E4%B8%98%E4%B9%8B%E8%B2%89&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 51,
+      "text": "破鏡重圓",
+      "isMainText": true,
+      "entryId": "51",
+      "sourceNumber": "51",
+      "sourceRow": 52,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%A0%B4%E9%8F%A1%E9%87%8D%E5%9C%93&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 52,
+      "text": "因噎廢食",
+      "isMainText": true,
+      "entryId": "182",
+      "sourceNumber": "182",
+      "sourceRow": 183,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%9B%A0%E5%99%8E%E5%BB%A2%E9%A3%9F&qTp=1"
     }
   ],
   "replacements": [
@@ -1037,7 +1059,42 @@
       "id": "50",
       "text": "東施效顰",
       "entryId": "176"
+    },
+    {
+      "id": "51",
+      "text": "破鏡重圓",
+      "entryId": "51"
+    },
+    {
+      "id": "52",
+      "text": "因噎廢食",
+      "entryId": "182"
+    },
+    {
+      "id": "53",
+      "text": "一丘之貉",
+      "entryId": "3"
     }
   ],
-  "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變"
+  "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變",
+  "additions": [
+    {
+      "id": "51",
+      "text": "破鏡重圓",
+      "approved": true,
+      "reason": "使用者 2026-12-03 核可新增（抽象成語第 1 批），採用 b 圖"
+    },
+    {
+      "id": "52",
+      "text": "因噎廢食",
+      "approved": true,
+      "reason": "使用者 2026-12-03 核可新增（抽象成語第 1 批），採用 b 圖"
+    },
+    {
+      "id": "53",
+      "text": "一丘之貉",
+      "approved": true,
+      "reason": "使用者 2026-12-03 指定加回原遞補名單第 1 順位"
+    }
+  ]
 }
