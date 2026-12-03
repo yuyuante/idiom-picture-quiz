@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { readFileSync, existsSync } from 'node:fs';
+import sharp from 'sharp';
 import { describe, expect, it } from 'vitest';
 import baseline from '../../data/stage-5-baseline.json';
 import candidates from '../../data/candidates.json';
@@ -54,11 +55,16 @@ describe('第 5 階段變更邊界', () => {
     expect(prompts).toContain('### 50 東施效顰（v2）');
   });
 
-  const replaced = ['03', '05', '06', '10', '11', '13', '16', '18', '19', '21', '25', '28', '31', '34', '35', '36', '39', '40', '43', '45', '47', '48'];
+  const replaced = Object.keys(replacements);
+  const allIds = Array.from({ length: 50 }, (_, index) => String(index + 1).padStart(2, '0'));
+  const selection = JSON.parse(readFileSync('raw-images/selection.json', 'utf8')) as Record<string, string>;
   const sha = (path: string) => createHash('sha256').update(readFileSync(path)).digest('hex');
 
   it('未替換的 28 題 public 圖片與階段前逐位元組相同', () => {
-    for (const [path, hash] of Object.entries(baseline.hashes).filter(([p]) => p.startsWith('public/images/'))) {
+    const publicEntries = Object.entries(baseline.hashes).filter(([p]) => p.startsWith('public/images/'));
+    expect(publicEntries.map(([p]) => p).sort()).toEqual(allIds.map(id => `public/images/${id}.webp`));
+    expect(publicEntries.filter(([p]) => !replaced.includes(p.slice('public/images/'.length, -'.webp'.length)))).toHaveLength(28);
+    for (const [path, hash] of publicEntries) {
       const id = path.slice('public/images/'.length, -'.webp'.length);
       if (replaced.includes(id)) continue;
       expect(sha(path), path).toBe(hash);
@@ -71,14 +77,39 @@ describe('第 5 階段變更邊界', () => {
   });
 
   it('未替換題的 raw 圖片與階段前逐位元組相同；替換題的新 a、b 原圖都存在', () => {
-    for (const [path, hash] of Object.entries(baseline.hashes).filter(([p]) => p.startsWith('raw-images/') && p.endsWith('.png'))) {
-      const id = path.slice('raw-images/'.length, 'raw-images/'.length + 2);
-      if (replaced.includes(id)) continue;
+    const rawEntries = Object.entries(baseline.hashes).filter(([p]) => p.startsWith('raw-images/') && p.endsWith('.png'));
+    const protectedRaw = rawEntries.filter(([p]) => !replaced.includes(p.slice('raw-images/'.length, 'raw-images/'.length + 2)));
+    expect(protectedRaw).toHaveLength(57);
+    for (const [path, hash] of protectedRaw) {
       expect(existsSync(path), `原圖缺少：${path}`).toBe(true);
       expect(sha(path), path).toBe(hash);
     }
-    for (const id of replaced) for (const side of ['a', 'b']) if (!(id === '46' && side === 'b')) expect(existsSync(`raw-images/${id}-${side}.png`), `${id}-${side}`).toBe(true);
+    for (const id of replaced) for (const side of ['a', 'b']) expect(existsSync(`raw-images/${id}-${side}.png`), `${id}-${side}`).toBe(true);
   });
+
+  it('selection 恰有 01 至 50 的鍵，未替換題選的圖在受保護的基準內，替換題選新圖', () => {
+    expect(Object.keys(selection).sort()).toEqual(allIds);
+    for (const id of allIds) {
+      const letter = selection[id];
+      expect(letter, id).toMatch(/^[ab]$/);
+      expect(existsSync(`raw-images/${id}-${letter}.png`), `${id}-${letter}`).toBe(true);
+      const key = `raw-images/${id}-${letter}.png`;
+      if (replaced.includes(id)) expect(sha(key), id).not.toBe((baseline.hashes as Record<string, string>)[key]);
+      else expect(sha(key), id).toBe((baseline.hashes as Record<string, string>)[key]);
+    }
+  });
+
+  it('50 張 public 圖片都是所選原圖的轉檔結果（512 見方，品質 80 至 50 之一）', async () => {
+    for (const id of allIds) {
+      const actual = sha(`public/images/${id}.webp`);
+      let matched = false;
+      for (let quality = 80; quality >= 50 && !matched; quality -= 10) {
+        const data = await sharp(`raw-images/${id}-${selection[id]}.png`).resize(512, 512).webp({ quality }).toBuffer();
+        matched = createHash('sha256').update(data).digest('hex') === actual;
+      }
+      expect(matched, id).toBe(true);
+    }
+  }, 60_000);
 
   it('審查回歸：第 03 題不出現「栘」，第 21 題不出現「摩」', async () => {
     const { buildTiles } = await import('../game/tiles');
