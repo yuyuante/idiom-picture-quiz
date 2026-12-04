@@ -556,8 +556,8 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 ### 63 疊床架屋
 
-構圖說明：一座屋頂上又蓋了一間同樣的小屋；院中一張床上又疊了一張同樣的床。
+構圖說明（第 2 版，2026-12-05 使用者核可）：單格。左側平房屋頂正中央放著另一間完整小屋，下層瓦面在四周露出，旁靠梯子；右側三張同樣的木床垂直疊成高塔，不用護欄與爬梯；路人抬頭疑惑。第 1 版畫成二層樓與上下鋪，已淘汰（檔案保留為 raw-images/63-v1-a.png、63-v1-b.png）。
 
 英文提示詞：
 
-Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An absurd scene in an ancient Chinese courtyard. A traditional tiled-roof house has a second identical small house built on top of its roof. In the yard in front, a wooden bed has a second identical wooden bed stacked on top of it. A bystander looks up, puzzled. Both stacked pairs must be easy to recognize. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An absurd scene in an ancient Chinese courtyard. On the left, a single-story traditional house with a tiled roof has a second, smaller, complete house with its own walls, door, and tiled roof placed on the very top of its roof ridge; the lower roof tiles are clearly visible all around the small house, and a wooden ladder leans against the lower house. On the right, three identical plain wooden beds without guard rails or ladders are stacked straight up into a tall tower taller than a person. One bystander looks up with a puzzled face. It must not look like a two-story building and must not look like bunk beds; every layer is an independent complete object stacked on another. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
