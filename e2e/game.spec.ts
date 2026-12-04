@@ -84,23 +84,23 @@ test('6. 讀取失敗仍可玩、寫入成功清除警告', async ({ page }) => 
 
 test('7. 阻擋未解鎖關卡與直接網址', async ({ page }) => {
   await page.goto('/#/');
-  await expect(page.locator('.levels button')).toHaveCount(53);
+  await expect(page.locator('.levels button')).toHaveCount(63);
   await expect(page.getByRole('button', { name: '第 2 關，未解鎖' })).toBeDisabled();
   await page.goto('/#/level/02');
   await expect(page).toHaveURL(/#\/$/);
   await expect(page.locator('.levels')).toBeVisible();
 });
 
-test('8. 第 53 關全部通關', async ({ page }) => {
-  await seed(page, { unlockedLevel: 53 });
-  await page.goto('/#/level/53');
-  await solve(page, '53');
+test('8. 第 63 關全部通關', async ({ page }) => {
+  await seed(page, { unlockedLevel: 63 });
+  await page.goto('/#/level/63');
+  await solve(page, '63');
   await expect(page.getByRole('heading', { name: '全部通關' })).toBeVisible();
   await expect(page.getByRole('link', { name: '下一關' })).toHaveCount(0);
   await expect(page.getByRole('link', { name: '回到關卡選擇' })).toBeVisible();
 });
 
-test('9. 離線作答、53 張圖與授權檔快取', async ({ page, context }) => {
+test('9. 離線作答、63 張圖與授權檔快取', async ({ page, context }) => {
   await page.goto('/#/');
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
@@ -120,9 +120,9 @@ test('9. 離線作答、53 張圖與授權檔快取', async ({ page, context }) 
   await expect(page.getByRole('heading', { name: '關於看圖猜成語' })).toBeVisible();
 });
 
-test('10. 53 題字庫字型檢查與逐頁截圖', async ({ page }, testInfo) => {
+test('10. 63 題字庫字型檢查與逐頁截圖', async ({ page }, testInfo) => {
   test.setTimeout(180_000);
-  await seed(page, { unlockedLevel: 53 });
+  await seed(page, { unlockedLevel: 63 });
   for (const idiom of idioms) {
     await page.goto(`/#/level/${idiom.id}`);
     await expect(page.locator('.tiles button')).toHaveCount(24);
@@ -155,7 +155,7 @@ test('資料損毀訊息與寫入失敗訊息分開', async ({ page }) => {
 });
 
 test('注音與釋義保留逐字原文和標記', async ({ page }) => {
-  await seed(page, { unlockedLevel: 53 });
+  await seed(page, { unlockedLevel: 63 });
   const marked = idioms.filter(item => /[＃△]|（變）|[\r\n]/.test(item.definition + item.zhuyin));
   expect(marked.length).toBeGreaterThan(0);
   for (const idiom of marked) {

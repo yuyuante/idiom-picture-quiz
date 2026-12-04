@@ -475,5 +475,95 @@
     "definition": "貉，音ㄏㄜˊ，一種形似狐狸的野獸。「一丘之貉」指出自同一山丘上的貉。比喻彼此同樣低劣，並無差異。語出《漢書．卷六六．公孫劉田王楊蔡陳鄭傳．楊敞》。",
     "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=3",
     "image": "images/53.webp"
+  },
+  {
+    "id": "54",
+    "entryId": "7",
+    "text": "水落石出",
+    "zhuyin": "ㄕㄨㄟˇ　ㄌㄨㄛˋ　ㄕˊ　ㄔㄨ",
+    "definition": "冬季水位下降，使石頭顯露出來。形容水枯季節的自然景色。※語或出宋．歐陽修〈醉翁亭記〉。後用「水落石出」比喻事情經過澄清而後真相大白。\r\n△「水清石見」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=7",
+    "image": "images/54.webp"
+  },
+  {
+    "id": "55",
+    "entryId": "92",
+    "text": "閉門造車",
+    "zhuyin": "ㄅㄧˋ　ㄇㄣˊ　ㄗㄠˋ　ㄐㄩ",
+    "definition": "關起門來，按照一定的規格在家裡造車。比喻依循著一定的原則行事。＃語出《祖堂集．卷二〇．五冠山瑞雲寺和尚》。後用「閉門造車」比喻凡事只憑主觀辦事，不問是否切合實際。\r\n△「閉門造車，出門合轍」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=92",
+    "image": "images/55.webp"
+  },
+  {
+    "id": "56",
+    "entryId": "139",
+    "text": "過河拆橋",
+    "zhuyin": "ㄍㄨㄛˋ　ㄏㄜˊ　ㄔㄞ　ㄑㄧㄠˊ",
+    "definition": "渡過了河就把橋拆掉。比喻不念舊情，忘恩負義。語出《元史．卷一四二．徹里帖木兒列傳》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=139",
+    "image": "images/56.webp"
+  },
+  {
+    "id": "57",
+    "entryId": "170",
+    "text": "開門見山",
+    "zhuyin": "ㄎㄞ　ㄇㄣˊ　ㄐㄧㄢˋ　ㄕㄢ",
+    "definition": "一開門就見到對門的山巒。比喻說話或寫文章直接了當，一開始就進入正題。※語或出宋．嚴羽《滄浪詩話．詩評》。\r\n△「開宗明義」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=170",
+    "image": "images/57.webp"
+  },
+  {
+    "id": "58",
+    "entryId": "403",
+    "text": "杯盤狼藉",
+    "zhuyin": "ㄅㄟ　ㄆㄢˊ　ㄌㄤˊ　ㄐㄧˊ",
+    "definition": "狼藉，凌亂的樣子。「杯盤狼藉」形容宴飲進行或結束時，杯盤散亂的情形。語出《史記．卷一二六．滑稽列傳．淳于髡》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=403",
+    "image": "images/58.webp"
+  },
+  {
+    "id": "59",
+    "entryId": "647",
+    "text": "呆若木雞",
+    "zhuyin": "ㄉㄞ　ㄖㄨㄛˋ　ㄇㄨˋ　ㄐㄧ",
+    "definition": "木雞，木頭製成的雞，任何情況下皆紋風不動，比喻修養深厚、態度沈穩。語本《莊子．達生》。後用「呆若木雞」形容愚笨或受驚嚇而發愣的樣子。\r\r\n△「木雞養到」、「目瞪口呆」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=647",
+    "image": "images/59.webp"
+  },
+  {
+    "id": "60",
+    "entryId": "699",
+    "text": "斬草除根",
+    "zhuyin": "ㄓㄢˇ　ㄘㄠˇ　ㄔㄨˊ　ㄍㄣ",
+    "definition": "將雜草連根拔除。比喻除去禍根，不留後患。語本《左傳．隱公六年》。\r\n△「除惡務盡」、「趕盡殺絕」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=699",
+    "image": "images/60.webp"
+  },
+  {
+    "id": "61",
+    "entryId": "854",
+    "text": "木已成舟",
+    "zhuyin": "ㄇㄨˋ　ㄧˇ　ㄔㄥˊ　ㄓㄡ",
+    "definition": "木材已經做成船隻。比喻已成事實，無法改變。※語或出《野叟曝言》第九回。\r\n△「生米煮成熟飯」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=854",
+    "image": "images/61.webp"
+  },
+  {
+    "id": "62",
+    "entryId": "1022",
+    "text": "漏網之魚",
+    "zhuyin": "ㄌㄡˋ　ㄨㄤˇ　ㄓ　ㄩˊ",
+    "definition": "從網眼中逃出去的魚，比喻僥倖逃脫法網的人。語本《史記．卷一二二．酷吏列傳．序》。後亦用「漏網之魚」比喻驚慌逃竄的人。\r\n△「破觚為圜」、「斲雕為樸」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1022",
+    "image": "images/62.webp"
+  },
+  {
+    "id": "63",
+    "entryId": "1042",
+    "text": "疊床架屋",
+    "zhuyin": "ㄉㄧㄝˊ　ㄔㄨㄤˊ　ㄐㄧㄚˋ　ㄨ",
+    "definition": "床上疊床，屋下架屋。比喻重複模仿，無所創新。語本北齊．顏之推《顏氏家訓．序致》。後多用「疊床架屋」比喻重複累贅。\r\n△「床上安床」、「屋下架屋」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1042",
+    "image": "images/63.webp"
   }
 ]

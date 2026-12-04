@@ -477,3 +477,87 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A small grassy mound on which four raccoon dogs with dark eye masks sit pressed close together, all wearing the same sly grins and tilting their heads the same way, tails touching. Make the single mound and the matching group of animals unmistakable. No people. No written marks on any surface. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+## 第 7 階段新增（具象第 1 批，2026-12-04 使用者核可收 10 題）
+
+狀態：待使用者確認構圖後交 Codex 生圖。題號 54 至 63 為暫定，加入題庫時依實際順序確認。2 格題標在構圖說明（54、56、60、61 為 2 格）。
+
+### 54 水落石出
+
+構圖說明：2 格。左格：同一段河與同一棵岸邊樹，河水漲滿，只見水面，石頭隱約在水下；右格：水退到低處，石頭全部露出，岸邊留下一圈水痕。動作由兩格差異表現，不畫人物。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story of the same ancient Chinese riverbed and the same lone tree on the bank. Left panel: the river is full, the water surface is high and calm, and the stones are only faint dark shapes under the water. Right panel: the water has dropped low, many round gray stones stand clearly exposed above the shallow water, and a pale wet band on the muddy bank shows where the water used to reach. Preserve the river bend, tree, and bank shape across both panels. No people, no boats. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 55 閉門造車
+
+構圖說明：木門緊閉，剖開的牆面內可見工匠造一輛半成車輪的車，門外道路空無一人，也沒有車痕。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese wooden house with its front door tightly shut. A cutaway wall shows a lone craftsman inside building a wooden cart, one wheel still unfinished, tools on the floor. Outside the shut door the dirt road is completely empty with no people, no cart, and no wheel tracks, so the work is clearly done in isolation. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 56 過河拆橋
+
+構圖說明：2 格。左格：旅人踏過木板橋；右格：他已在對岸，回頭拆起木板，橋中間出現缺口。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story with the same traveler in plain ancient robes carrying a small bundle. Left panel: he walks across a simple wooden plank bridge over a river. Right panel: he stands on the far bank, turns back, and lifts a plank off the bridge; a clear gap now splits the bridge in the middle. Preserve the traveler's face, robe color, and the bridge shape across both panels. No violence. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 57 開門見山
+
+構圖說明：人從屋內推開木門，門框正中央是一座高大的青山。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Seen from behind, a person in ancient Chinese robes pushes open a pair of wooden doors from inside a simple house. Framed exactly by the open doorway is one huge green mountain filling the view, with a few clouds near its peak. The mountain is the largest element in the picture and sits at the center of the doorway. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 58 杯盤狼藉
+
+構圖說明：宴席後的矮桌，杯盤散亂，酒壺倒地，食物灑落，人已離席。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A low banquet table in an ancient Chinese hall just after the feast. Cups and plates are scattered in disorder, a wine jug lies tipped over with a small spill, food bits are spilled on the table and floor, cushions are pushed askew. Everyone has left; no people. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 59 呆若木雞
+
+構圖說明：1 格。古裝男子僵立不動，嘴微張、眼睛發直；旁邊木架上的木雕公雞姿勢與他完全相同；朋友在他眼前揮手，他沒有反應。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese man in plain robes stands completely frozen, mouth slightly open, eyes wide and fixed forward, arms stiff. Right beside him on a small wooden stand is a carved wooden rooster with visible wood grain, standing in the exact same stiff, upright pose. A friend in the foreground waves a hand in front of the frozen man's face, but he does not react at all. The man and the wooden rooster must clearly mirror each other. No fighting, no injuries. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 60 斬草除根
+
+構圖說明：2 格，土壤剖面。左格：農夫揮鐮刀斬向一叢草的莖部，草葉飛起，剖面顯示地下的根完整，旁邊冒出新芽；右格：同一農夫改揮鋤頭，鋤刃斬進土裡砍斷草的主根，剖面顯示根已斷成兩截，整叢草倒下，沒有新芽。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story with the same ancient Chinese farmer, each panel a side view with a soil cross-section showing roots underground. Left panel: he swings a sickle and slashes through the stems of a clump of weeds; cut leaves fly, but the roots underground are still whole and a fresh green sprout grows beside them. Right panel: he swings a hoe whose blade chops down into the soil and cuts the weed's main root in two; the cross-section shows the severed root, the whole clump of weeds toppling over, and no new sprouts. Preserve the farmer's face, clothing color, and the weed shape across both panels. No people hurt, no blood. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 61 木已成舟
+
+構圖說明：2 格。左格：一堆原木與木板；右格：同樣的木料已成一艘完整小船，木匠擦汗。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story beside a river in ancient China. Left panel: a pile of raw logs and rough planks next to a carpenter's workbench. Right panel: the same lumber has become one complete small wooden boat resting on the bank, and the same carpenter wipes his brow with a cloth, satisfied. Preserve the carpenter's face, clothing color, and workshop background across both panels. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 62 漏網之魚
+
+構圖說明：魚網中央破洞，一條醒目的魚從破洞游出，其餘魚仍在網內。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A fisherman in simple ancient clothing lifts a fishing net out of the water. The net has one clear torn hole at its center. One brightly colored fish swims out through the hole back into the water, while the other fish stay trapped inside the net. Make the escaping fish and the hole unmistakable. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 63 疊床架屋
+
+構圖說明：一座屋頂上又蓋了一間同樣的小屋；院中一張床上又疊了一張同樣的床。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An absurd scene in an ancient Chinese courtyard. A traditional tiled-roof house has a second identical small house built on top of its roof. In the yard in front, a wooden bed has a second identical wooden bed stacked on top of it. A bystander looks up, puzzled. Both stacked pairs must be easy to recognize. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.

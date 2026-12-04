@@ -651,6 +651,126 @@
       "sourceRow": 183,
       "sourceCategory": "主條成語",
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%9B%A0%E5%99%8E%E5%BB%A2%E9%A3%9F&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 54,
+      "text": "水落石出",
+      "isMainText": true,
+      "entryId": "7",
+      "sourceNumber": "7",
+      "sourceRow": 8,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%B0%B4%E8%90%BD%E7%9F%B3%E5%87%BA&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=7"
+    },
+    {
+      "list": "primary",
+      "order": 55,
+      "text": "閉門造車",
+      "isMainText": true,
+      "entryId": "92",
+      "sourceNumber": "92",
+      "sourceRow": 93,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%96%89%E9%96%80%E9%80%A0%E8%BB%8A&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=92"
+    },
+    {
+      "list": "primary",
+      "order": 56,
+      "text": "過河拆橋",
+      "isMainText": true,
+      "entryId": "139",
+      "sourceNumber": "139",
+      "sourceRow": 140,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%81%8E%E6%B2%B3%E6%8B%86%E6%A9%8B&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=139"
+    },
+    {
+      "list": "primary",
+      "order": 57,
+      "text": "開門見山",
+      "isMainText": true,
+      "entryId": "170",
+      "sourceNumber": "170",
+      "sourceRow": 171,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%96%8B%E9%96%80%E8%A6%8B%E5%B1%B1&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=170"
+    },
+    {
+      "list": "primary",
+      "order": 58,
+      "text": "杯盤狼藉",
+      "isMainText": true,
+      "entryId": "403",
+      "sourceNumber": "403",
+      "sourceRow": 404,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9D%AF%E7%9B%A4%E7%8B%BC%E8%97%89&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=403"
+    },
+    {
+      "list": "primary",
+      "order": 59,
+      "text": "呆若木雞",
+      "isMainText": true,
+      "entryId": "647",
+      "sourceNumber": "647",
+      "sourceRow": 648,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%91%86%E8%8B%A5%E6%9C%A8%E9%9B%9E&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=647"
+    },
+    {
+      "list": "primary",
+      "order": 60,
+      "text": "斬草除根",
+      "isMainText": true,
+      "entryId": "699",
+      "sourceNumber": "699",
+      "sourceRow": 700,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%96%AC%E8%8D%89%E9%99%A4%E6%A0%B9&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=699"
+    },
+    {
+      "list": "primary",
+      "order": 61,
+      "text": "木已成舟",
+      "isMainText": true,
+      "entryId": "854",
+      "sourceNumber": "854",
+      "sourceRow": 855,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9C%A8%E5%B7%B2%E6%88%90%E8%88%9F&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=854"
+    },
+    {
+      "list": "primary",
+      "order": 62,
+      "text": "漏網之魚",
+      "isMainText": true,
+      "entryId": "1022",
+      "sourceNumber": "1022",
+      "sourceRow": 1023,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%BC%8F%E7%B6%B2%E4%B9%8B%E9%AD%9A&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1022"
+    },
+    {
+      "list": "primary",
+      "order": 63,
+      "text": "疊床架屋",
+      "isMainText": true,
+      "entryId": "1042",
+      "sourceNumber": "1042",
+      "sourceRow": 1043,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%96%8A%E5%BA%8A%E6%9E%B6%E5%B1%8B&qTp=1",
+      "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1042"
     }
   ],
   "replacements": [
@@ -1074,6 +1194,56 @@
       "id": "53",
       "text": "一丘之貉",
       "entryId": "3"
+    },
+    {
+      "id": "54",
+      "text": "水落石出",
+      "entryId": "7"
+    },
+    {
+      "id": "55",
+      "text": "閉門造車",
+      "entryId": "92"
+    },
+    {
+      "id": "56",
+      "text": "過河拆橋",
+      "entryId": "139"
+    },
+    {
+      "id": "57",
+      "text": "開門見山",
+      "entryId": "170"
+    },
+    {
+      "id": "58",
+      "text": "杯盤狼藉",
+      "entryId": "403"
+    },
+    {
+      "id": "59",
+      "text": "呆若木雞",
+      "entryId": "647"
+    },
+    {
+      "id": "60",
+      "text": "斬草除根",
+      "entryId": "699"
+    },
+    {
+      "id": "61",
+      "text": "木已成舟",
+      "entryId": "854"
+    },
+    {
+      "id": "62",
+      "text": "漏網之魚",
+      "entryId": "1022"
+    },
+    {
+      "id": "63",
+      "text": "疊床架屋",
+      "entryId": "1042"
     }
   ],
   "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變",
@@ -1095,6 +1265,66 @@
       "text": "一丘之貉",
       "approved": true,
       "reason": "使用者 2026-12-03 指定加回原遞補名單第 1 順位"
+    },
+    {
+      "id": "54",
+      "text": "水落石出",
+      "approved": true,
+      "reason": "使用者 2026-12-04 核可新增（具象第 1 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "55",
+      "text": "閉門造車",
+      "approved": true,
+      "reason": "使用者 2026-12-04 核可新增（具象第 1 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "56",
+      "text": "過河拆橋",
+      "approved": true,
+      "reason": "使用者 2026-12-04 核可新增（具象第 1 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "57",
+      "text": "開門見山",
+      "approved": true,
+      "reason": "使用者 2026-12-04 核可新增（具象第 1 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "58",
+      "text": "杯盤狼藉",
+      "approved": true,
+      "reason": "使用者 2026-12-04 核可新增（具象第 1 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "59",
+      "text": "呆若木雞",
+      "approved": true,
+      "reason": "使用者 2026-12-04 核可新增（具象第 1 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "60",
+      "text": "斬草除根",
+      "approved": true,
+      "reason": "使用者 2026-12-04 核可新增（具象第 1 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "61",
+      "text": "木已成舟",
+      "approved": true,
+      "reason": "使用者 2026-12-04 核可新增（具象第 1 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "62",
+      "text": "漏網之魚",
+      "approved": true,
+      "reason": "使用者 2026-12-04 核可新增（具象第 1 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "63",
+      "text": "疊床架屋",
+      "approved": true,
+      "reason": "使用者 2026-12-04 核可新增（具象第 1 批），構圖與選圖見 raw-images/log.md"
     }
   ]
 }

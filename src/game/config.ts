@@ -1,5 +1,5 @@
 export const CONFIG = {
-  levelCount: 53,
+  levelCount: 63,
   answerLength: 4,
   tileCount: 24,
   removeCount: 5,
