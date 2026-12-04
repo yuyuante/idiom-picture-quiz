@@ -80,3 +80,7 @@
 - 分鏡輪播原型僅用於 51（src/panel-clue.tsx、src/data/panels.json）；52 排版不規則，顯示全圖。圖寬桌面 480px，手機取消 280px 上限，轉檔仍為 512。
 - Codex 複核（第 6 階段）：Blocker 0、Major 1、Minor 1。Major 為 build-idioms.ts 未檢查新增題核可，已修正並驗證竄改時會失敗。
 - 抽象成語流程：每 5 題列構圖說明，由使用者確認後才生圖。
+
+## 更新（2026-12-04）
+
+- 使用者決定：51 改回整張顯示，移除分鏡輪播原型（panel-clue.tsx、panels.json、panels.test.ts、3 項輪播 e2e）。51、52 皆顯示全圖。圖寬維持桌面 480px、手機不設上限。

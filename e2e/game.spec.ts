@@ -167,34 +167,3 @@ test('注音與釋義保留逐字原文和標記', async ({ page }) => {
     await expect(page.getByTestId('zhuyin')).toHaveCSS('white-space', 'pre-line');
   }
 });
-
-test('分鏡輪播：依序聚焦各格，結束後顯示全圖，可重播', async ({ page }) => {
-  await seed(page, { unlockedLevel: 53 });
-  await page.goto('/#/level/51');
-  const veils = page.getByTestId('veil');
-  await expect(veils).toHaveCount(3);
-  await expect(veils.nth(0)).not.toHaveClass(/on/);
-  await expect(veils.nth(1)).toHaveClass(/on/);
-  await expect(veils.nth(1)).not.toHaveClass(/on/, { timeout: 5000 });
-  await expect(page.getByRole('button', { name: '逐格播放' })).toBeVisible({ timeout: 8000 });
-  for (let i = 0; i < 3; i++) await expect(veils.nth(i)).not.toHaveClass(/on/);
-  await page.getByRole('button', { name: '逐格播放' }).click();
-  await expect(veils.nth(0)).not.toHaveClass(/on/);
-  await expect(veils.nth(2)).toHaveClass(/on/);
-  await page.getByRole('button', { name: '看全圖' }).click();
-  for (let i = 0; i < 3; i++) await expect(veils.nth(i)).not.toHaveClass(/on/);
-});
-
-test('分鏡輪播：減少動態效果時不自動播放', async ({ page }) => {
-  await page.emulateMedia({ reducedMotion: 'reduce' });
-  await seed(page, { unlockedLevel: 53 });
-  await page.goto('/#/level/51');
-  await expect(page.getByRole('button', { name: '逐格播放' })).toBeVisible();
-  for (let i = 0; i < 3; i++) await expect(page.getByTestId('veil').nth(i)).not.toHaveClass(/on/);
-});
-
-test('沒有分鏡資料的關卡不顯示播放按鈕', async ({ page }) => {
-  await page.goto('/#/level/01');
-  await expect(page.getByTestId('veil')).toHaveCount(0);
-  await expect(page.getByRole('button', { name: /逐格播放|看全圖/ })).toHaveCount(0);
-});

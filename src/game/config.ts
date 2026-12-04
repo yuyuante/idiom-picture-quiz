@@ -7,6 +7,5 @@ export const CONFIG = {
   revealCost: 30,
   removeCost: 20,
   shakeMs: 400,
-  panelMs: 1600,
   storageKey: 'idiom-picture-quiz:progress:v1',
 } as const;

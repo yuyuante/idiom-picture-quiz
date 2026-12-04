@@ -6,7 +6,6 @@ import { CONFIG } from './game/config';
 import idioms from './data/idioms.json';
 import attribution from '../public/license/attribution.txt?raw';
 import { loadProgressDetailed, saveProgress } from './game/progress';
-import { Clue } from './panel-clue';
 import './style.css';
 
 const home = '#/';
@@ -82,7 +81,7 @@ function App() {
       {Number(game.idiom.id) < CONFIG.levelCount ? <a className="primary" href={levelUrl(String(Number(game.idiom.id) + 1).padStart(2, '0'))}>下一關</a> : <h2>全部通關</h2>}<p><a href={home}>回到關卡選擇</a></p>
     </article> : <>
       <h1>第 {Number(game.idiom.id)} 關 <small>看圖，選出四個字</small></h1>
-      <Clue key={game.idiom.id} id={game.idiom.id} image={game.idiom.image} />
+      <div className="clue"><img src={game.idiom.image} alt={`第 ${Number(game.idiom.id)} 關線索圖`} width="512" height="512" /></div>
       <div className={`slots ${busy ? 'shake' : ''}`} aria-label="作答格">{game.slots.map((slot, index) => <button key={index} aria-label={`第 ${index + 1} 格${slot.locked ? '，已鎖定' : ''}`} disabled={slot.locked || game.status !== 'playing'} onClick={() => act({ type: 'return', index })}>{slot.tileIndex === null ? '' : game.tiles[slot.tileIndex].char}{slot.locked && <small>鎖定</small>}</button>)}</div>
       <p className="feedback" role="status">{busy ? '再想想！點格子可退回重選。' : '點選字庫填入；點作答格可退回。'}</p>
       <div className="tiles" aria-label="字庫">{game.tiles.filter(tile => !game.progress.hints[game.idiom.id]?.removedTiles.includes(tile.index)).map(tile => <button key={tile.index} disabled={game.status !== 'playing' || game.slots.some(slot => slot.tileIndex === tile.index)} onClick={() => act({ type: 'select', index: tile.index })}>{tile.char}</button>)}</div>
