@@ -107,11 +107,11 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 ## 07 盲人摸象
 
-構圖說明：一頭完整大象居中，四名閉眼、持白手杖的人分別摸象鼻、象耳、象腿與象尾，各自以手勢比劃所摸形狀。關鍵是同一頭象的不同部位與各人只接觸局部，不畫對話框。
+構圖說明（第 2 版（2026-12-05）：第 1 版為現代服裝與白手杖，已淘汰。改為古裝、蒙眼布巾與竹杖，構圖不變。）：一頭完整大象居中，四名閉眼、持白手杖的人分別摸象鼻、象耳、象腿與象尾，各自以手勢比劃所摸形狀。關鍵是同一頭象的不同部位與各人只接觸局部，不畫對話框。
 
 英文提示詞：
 
-Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A whole elephant centered in the scene. Four blind adults with closed eyes and white canes each touch a different part: trunk, ear, leg, and tail. Each gestures about the local shape with the free hand. Show limited separate contact with one shared elephant. No speech bubbles. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A whole elephant centered in the scene. Four ancient Chinese men in plain traditional robes with topknots, each wearing a cloth blindfold over the eyes and holding a bamboo staff, each touch a different part: trunk, ear, leg, and tail. Each gestures about the local shape with the free hand. Show limited separate contact with one shared elephant. No modern clothing or Western elements. No white canes, no sunglasses, no speech bubbles. No written marks, signage, calligraphy, seals, or watermarks on any surface.
 
 ## 08 掩耳盜鈴
 
@@ -243,11 +243,11 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 ## 24 抱薪救火
 
-構圖說明：男子神情急切，雙手把懷中一大捆乾木柴送進火堆，接觸處火焰明顯竄高；旁人伸手阻止。關鍵是想救火卻加入燃料，不出現水杯或載柴車，以免與第 30 題混淆。
+構圖說明（第 2 版（2026-12-05）：第 1 版為現代服裝，已淘汰。改為古裝，構圖不變。）：男子神情急切，雙手把懷中一大捆乾木柴送進火堆，接觸處火焰明顯竄高；旁人伸手阻止。關鍵是想救火卻加入燃料，不出現水杯或載柴車，以免與第 30 題混淆。
 
 英文提示詞：
 
-Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An alarmed man attempts to stop a fire by pushing a large bundle of dry firewood from his arms directly into it. Flames flare higher at the point of contact while a bystander reaches out to stop him. Focus on adding fuel as a mistaken remedy. No cart or cup. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An alarmed ancient Chinese man in a plain traditional robe with a topknot attempts to stop a fire by pushing a large bundle of dry firewood from his arms directly into it. Flames flare higher at the point of contact while a bystander in a traditional robe reaches out to stop him. Focus on adding fuel as a mistaken remedy. No cart or cup. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
 
 ## 25 作繭自縛
 
@@ -355,11 +355,11 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 ## 38 囫圇吞棗
 
-構圖說明：桌上有一碗完整紅棗，男子仰頭張嘴把整顆棗直接吞入口中；以簡化側面示意讓完整棗形在口腔通往喉部處可見，牙齒未咬下。關鍵是整顆未咀嚼，無解剖細節或文字。
+構圖說明（第 2 版（2026-12-05）：第 1 版為現代人物並加喉嚨剖面插圖，已淘汰。改為古裝，移除剖面，改以整顆棗從指間落向張大的嘴表現未咀嚼。）：桌上有一碗完整紅棗，男子仰頭張嘴把整顆棗直接吞入口中；以簡化側面示意讓完整棗形在口腔通往喉部處可見，牙齒未咬下。關鍵是整顆未咀嚼，無解剖細節或文字。
 
 英文提示詞：
 
-Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A man tilts his head back and swallows a whole red jujube directly from his fingers. A bowl of intact jujubes sits nearby. A simple stylized side cutaway shows the fruit still whole as it passes from mouth toward throat, with teeth not biting. Avoid detailed anatomy or labels. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese man in a plain traditional robe with a topknot tilts his head back with his mouth wide open, dropping one whole red jujube from his fingertips straight toward his mouth, his teeth not biting. A bowl of intact red jujubes sits on a low table beside him, and a second man in a traditional robe watches with a surprised face. Show the whole, unchewed jujube clearly. No anatomy cutaway or inset. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
 
 ## 39 毛遂自薦
 

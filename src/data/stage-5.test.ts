@@ -61,36 +61,39 @@ describe('第 5 階段變更邊界', () => {
   });
 
   const replaced = Object.keys(replacements);
+  // 07、24、38 文字未變，但圖片因現代或西式元素於 2026-12-05 重生；基準圖片比對改為排除這 3 題。
+  const regenerated = ['07', '24', '38'];
+  const rebuilt = [...replaced, ...regenerated];
   const baseIds = Array.from({ length: 50 }, (_, index) => String(index + 1).padStart(2, '0'));
   const allIds = [...baseIds, ...Array.from({ length: 21 }, (_, index) => String(index + 51))];
   const selection = JSON.parse(readFileSync('raw-images/selection.json', 'utf8')) as Record<string, string>;
   const sha = (path: string) => createHash('sha256').update(readFileSync(path)).digest('hex');
 
-  it('未替換的 28 題 public 圖片與階段前逐位元組相同', () => {
+  it('未替換也未重生的 25 題 public 圖片與階段前逐位元組相同', () => {
     const publicEntries = Object.entries(baseline.hashes).filter(([p]) => p.startsWith('public/images/'));
     expect(publicEntries.map(([p]) => p).sort()).toEqual(baseIds.map(id => `public/images/${id}.webp`));
-    expect(publicEntries.filter(([p]) => !replaced.includes(p.slice('public/images/'.length, -'.webp'.length)))).toHaveLength(28);
+    expect(publicEntries.filter(([p]) => !rebuilt.includes(p.slice('public/images/'.length, -'.webp'.length)))).toHaveLength(25);
     for (const [path, hash] of publicEntries) {
       const id = path.slice('public/images/'.length, -'.webp'.length);
-      if (replaced.includes(id)) continue;
+      if (rebuilt.includes(id)) continue;
       expect(sha(path), path).toBe(hash);
     }
   });
 
   it('替換的 22 題 public 圖片已更換為新圖', () => {
     expect(replaced).toHaveLength(22);
-    for (const id of replaced) expect(sha(`public/images/${id}.webp`), id).not.toBe((baseline.hashes as Record<string, string>)[`public/images/${id}.webp`]);
+    for (const id of rebuilt) expect(sha(`public/images/${id}.webp`), id).not.toBe((baseline.hashes as Record<string, string>)[`public/images/${id}.webp`]);
   });
 
   it('未替換題的 raw 圖片與階段前逐位元組相同；替換題的新 a、b 原圖都存在', () => {
     const rawEntries = Object.entries(baseline.hashes).filter(([p]) => p.startsWith('raw-images/') && p.endsWith('.png'));
-    const protectedRaw = rawEntries.filter(([p]) => !replaced.includes(p.slice('raw-images/'.length, 'raw-images/'.length + 2)));
-    expect(protectedRaw).toHaveLength(57);
+    const protectedRaw = rawEntries.filter(([p]) => !rebuilt.includes(p.slice('raw-images/'.length, 'raw-images/'.length + 2)));
+    expect(protectedRaw).toHaveLength(51);
     for (const [path, hash] of protectedRaw) {
       expect(existsSync(path), `原圖缺少：${path}`).toBe(true);
       expect(sha(path), path).toBe(hash);
     }
-    for (const id of replaced) for (const side of ['a', 'b']) expect(existsSync(`raw-images/${id}-${side}.png`), `${id}-${side}`).toBe(true);
+    for (const id of rebuilt) for (const side of ['a', 'b']) expect(existsSync(`raw-images/${id}-${side}.png`), `${id}-${side}`).toBe(true);
   });
 
   it('selection 恰有 01 至 71 的鍵，未替換題選的圖在受保護的基準內，替換題選新圖', () => {
@@ -102,7 +105,7 @@ describe('第 5 階段變更邊界', () => {
       expect(letter, id).toMatch(/^[ab]$/);
       expect(existsSync(`raw-images/${id}-${letter}.png`), `${id}-${letter}`).toBe(true);
       const key = `raw-images/${id}-${letter}.png`;
-      if (replaced.includes(id)) expect(sha(key), id).not.toBe((baseline.hashes as Record<string, string>)[key]);
+      if (rebuilt.includes(id)) expect(sha(key), id).not.toBe((baseline.hashes as Record<string, string>)[key]);
       else expect(sha(key), id).toBe((baseline.hashes as Record<string, string>)[key]);
     }
   });
