@@ -360,3 +360,9 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 - 選圖（Claude）：55-a（兩格清楚呈現關門與窗外街景，b 的兩格被裁切）、64-a（背景乾淨）、65-b（剖面墨色滲透更明顯）、66-b（麻雀較多）、67-b（落單的羊與羊群分開較清楚）、69-b（網面因鳥衝撞而鼓起）、70-a（b 的枝上另有黃綠葉易混淆）、71-a（人物較大）。
 - 狀態：待審查。selection.json 暫未新增 64 以後的鍵（stage-5 測試要求鍵數與題庫一致），加入題庫時一併處理。
+
+## 55 閉門造車改用 b 右格裁切圖（2026-12-05）
+
+- 使用者指定採用 55-b 的右格（木匠在落閂的工坊內造車，窗外見街景）。以 sharp 從 55-b.png（1774x887）裁切 left 902、top 8、寬高 868x868，存為 raw-images/55-c.png，SHA256：c622f59fdae6c0e04fbd42d00cfdb753dbcd4e130edb54456330613ffab2b629。
+- selection.json 的 55 改為 c；55-a、55-b 原圖保留。
+- 狀態：待審查。

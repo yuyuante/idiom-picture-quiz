@@ -96,7 +96,8 @@ describe('第 5 階段變更邊界', () => {
   it('selection 恰有 01 至 71 的鍵，未替換題選的圖在受保護的基準內，替換題選新圖', () => {
     expect(Object.keys(selection).sort()).toEqual(allIds);
     for (const id of allIds) {
-      if (id > '50') { expect(selection[id], id).toMatch(/^[ab]$/); continue; }
+      // 55 閉門造車選用 55-b 右格裁切出的 55-c（使用者 2026-12-05 指定）；其餘新題只能選 a 或 b。
+      if (id > '50') { expect(selection[id], id).toMatch(id === '55' ? /^c$/ : /^[ab]$/); expect(existsSync(`raw-images/${id}-${selection[id]}.png`), id).toBe(true); continue; }
       const letter = selection[id];
       expect(letter, id).toMatch(/^[ab]$/);
       expect(existsSync(`raw-images/${id}-${letter}.png`), `${id}-${letter}`).toBe(true);
