@@ -14,7 +14,7 @@ beforeEach(() => {
   root = mkdtempSync(join(tmpdir(), 'idiom-images-'));
   raw = join(root, 'raw-images');
   mkdirSync(raw);
-  selection = Object.fromEntries(Array.from({ length: 63 }, (_, index) => {
+  selection = Object.fromEntries(Array.from({ length: 71 }, (_, index) => {
     const id = String(index + 1).padStart(2, '0');
     // 選圖檢查只確認一般檔案存在，不解析圖片內容。
     writeFileSync(join(raw, `${id}-a.png`), '');
@@ -25,18 +25,18 @@ beforeEach(() => {
 afterEach(() => rmSync(root, { recursive: true, force: true }));
 
 describe('選圖檢查', () => {
-  it('接受齊全的 63 個鍵及已存在的後續候選字母', () => {
-    selection['63'] = 'c';
-    writeFileSync(join(raw, '63-c.png'), '');
+  it('接受齊全的 71 個鍵及已存在的後續候選字母', () => {
+    selection['71'] = 'c';
+    writeFileSync(join(raw, '71-c.png'), '');
     const selected = validateSelection(selection, raw);
-    expect(selected).toHaveLength(63);
-    expect(selected[62]).toEqual({ id: '63', input: join(raw, '63-c.png') });
+    expect(selected).toHaveLength(71);
+    expect(selected[70]).toEqual({ id: '71', input: join(raw, '71-c.png') });
   });
 
   it('列出所有缺少的鍵', () => {
     delete selection['01'];
-    delete selection['63'];
-    expect(() => validateSelection(selection, raw)).toThrow('01：缺少選圖鍵\n63：缺少選圖鍵');
+    delete selection['71'];
+    expect(() => validateSelection(selection, raw)).toThrow('01：缺少選圖鍵\n71：缺少選圖鍵');
   });
 
   it('拒絕 redo 並列出題號', () => {
@@ -65,22 +65,22 @@ describe('選圖檢查', () => {
   });
 
   it('拒絕多餘的題號', () => {
-    selection['64'] = 'a';
-    expect(() => validateSelection(selection, raw)).toThrow('64：多餘的題號');
+    selection['72'] = 'a';
+    expect(() => validateSelection(selection, raw)).toThrow('72：多餘的題號');
   });
 
   it('檢查失敗時不建立輸出目錄', async () => {
-    delete selection['63'];
+    delete selection['71'];
     writeFileSync(join(raw, 'selection.json'), JSON.stringify(selection));
-    await expect(buildImages(root)).rejects.toThrow('63：缺少選圖鍵');
+    await expect(buildImages(root)).rejects.toThrow('71：缺少選圖鍵');
     expect(existsSync(join(root, 'public'))).toBe(false);
   });
 
   it.each(['缺鍵', 'redo', '無效字母', '候選檔不存在'])('%s 的命令列退出碼非零，且不改動既有輸出', problem => {
-    if (problem === '缺鍵') delete selection['63'];
-    if (problem === 'redo') selection['63'] = 'redo';
-    if (problem === '無效字母') selection['63'] = '../a';
-    if (problem === '候選檔不存在') selection['63'] = 'b';
+    if (problem === '缺鍵') delete selection['71'];
+    if (problem === 'redo') selection['71'] = 'redo';
+    if (problem === '無效字母') selection['71'] = '../a';
+    if (problem === '候選檔不存在') selection['71'] = 'b';
     writeFileSync(join(raw, 'selection.json'), JSON.stringify(selection));
     const output = join(root, 'public/images');
     mkdirSync(output, { recursive: true });
@@ -90,7 +90,7 @@ describe('選圖檢查', () => {
     });
     expect(result.error).toBeUndefined();
     expect(result.status).toBe(1);
-    expect(result.stderr).toContain('63：');
+    expect(result.stderr).toContain('71：');
     expect(result.stdout).toBe('');
     expect(readFileSync(join(output, '01.webp'), 'utf8')).toBe('既有輸出');
     expect(existsSync(join(output, '02.webp'))).toBe(false);

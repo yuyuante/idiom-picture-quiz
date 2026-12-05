@@ -600,11 +600,11 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 ### 68 愛屋及烏
 
-構圖說明：單格。男子慈愛地望著一間小屋，把穀粒撒給屋頂上的烏鴉，烏鴉低頭啄食。
+構圖說明（第 2 版，2026-12-05 使用者核可）：2 格。左格：男子欣喜地望著心愛的女子走進一間小屋；右格：同一男子站在那間屋前，笑著把一碟穀子放在屋簷下，給屋頂上的烏鴉。連起來是因愛那個人，連帶愛她屋上的烏鴉。第 1 版（單格撒穀給烏鴉）使用者要求換構圖，尚未生圖。
 
 英文提示詞：
 
-Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A man in ancient Chinese robes looks warmly and fondly at a small tiled-roof house, then tenderly scatters grain up toward a black crow standing on the roof ridge. The crow bends down to peck. The man's affectionate smile is directed at the house and the crow equally. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story with the same ancient Chinese young man in plain robes. Left panel: he looks delighted as a young woman he loves, wearing a pink robe, walks into a small tiled-roof house; hearts are not needed, only his joyful gaze at her. Right panel: the same man stands in front of that same small house, smiling warmly, and sets a small dish of grain on the ledge under the eaves for a black crow standing on the roof edge, which bends down to eat. Preserve the man's face and clothing color, the woman's pink robe, and the house shape across both panels. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
 
 ### 69 自投羅網
 

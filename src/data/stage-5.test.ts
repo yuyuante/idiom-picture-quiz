@@ -22,7 +22,7 @@ const strip = ({ level: _level, ...rest }: (typeof idioms)[number]) => rest;
 describe('第 5 階段變更邊界', () => {
   it('恰有指定的 22 題原位替換，其餘 28 題所有欄位逐字不變', () => {
     expect(baseline.idioms).toHaveLength(50);
-    expect(byId.slice(50).map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉', '水落石出', '閉門造車', '過河拆橋', '開門見山', '杯盤狼藉', '呆若木雞', '斬草除根', '木已成舟', '漏網之魚', '疊床架屋']);
+    expect(byId.slice(50).map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉', '水落石出', '閉門造車', '過河拆橋', '開門見山', '杯盤狼藉', '呆若木雞', '斬草除根', '木已成舟', '漏網之魚', '疊床架屋', '勢如破竹', '入木三分', '門可羅雀', '歧路亡羊', '愛屋及烏', '自投羅網', '一葉知秋', '同舟共濟']);
     expect(Object.keys(replacements)).toHaveLength(22);
     expect(candidates.replacements.map(row => row.id)).toEqual(Object.keys(replacements).sort());
     const changed = byId.slice(0, 50).filter((item, index) => JSON.stringify(strip(item)) !== JSON.stringify(baseline.idioms[index]));
@@ -62,7 +62,7 @@ describe('第 5 階段變更邊界', () => {
 
   const replaced = Object.keys(replacements);
   const baseIds = Array.from({ length: 50 }, (_, index) => String(index + 1).padStart(2, '0'));
-  const allIds = [...baseIds, ...Array.from({ length: 13 }, (_, index) => String(index + 51))];
+  const allIds = [...baseIds, ...Array.from({ length: 21 }, (_, index) => String(index + 51))];
   const selection = JSON.parse(readFileSync('raw-images/selection.json', 'utf8')) as Record<string, string>;
   const sha = (path: string) => createHash('sha256').update(readFileSync(path)).digest('hex');
 
@@ -93,7 +93,7 @@ describe('第 5 階段變更邊界', () => {
     for (const id of replaced) for (const side of ['a', 'b']) expect(existsSync(`raw-images/${id}-${side}.png`), `${id}-${side}`).toBe(true);
   });
 
-  it('selection 恰有 01 至 63 的鍵，未替換題選的圖在受保護的基準內，替換題選新圖', () => {
+  it('selection 恰有 01 至 71 的鍵，未替換題選的圖在受保護的基準內，替換題選新圖', () => {
     expect(Object.keys(selection).sort()).toEqual(allIds);
     for (const id of allIds) {
       if (id > '50') { expect(selection[id], id).toMatch(/^[ab]$/); continue; }
@@ -106,7 +106,7 @@ describe('第 5 階段變更邊界', () => {
     }
   });
 
-  it('63 張 public 圖片都是所選原圖的轉檔結果（512 見方，品質 80 至 50 之一）', async () => {
+  it('71 張 public 圖片都是所選原圖的轉檔結果（512 見方，品質 80 至 50 之一）', async () => {
     for (const id of allIds) {
       const actual = sha(`public/images/${id}.webp`);
       let matched = false;

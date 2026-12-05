@@ -771,6 +771,94 @@
       "sourceCategory": "主條成語",
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%96%8A%E5%BA%8A%E6%9E%B6%E5%B1%8B&qTp=1",
       "verifiedUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1042"
+    },
+    {
+      "list": "primary",
+      "order": 64,
+      "text": "勢如破竹",
+      "isMainText": true,
+      "entryId": "24",
+      "sourceNumber": "24",
+      "sourceRow": 25,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%8B%A2%E5%A6%82%E7%A0%B4%E7%AB%B9&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 65,
+      "text": "入木三分",
+      "isMainText": true,
+      "entryId": "58",
+      "sourceNumber": "58",
+      "sourceRow": 59,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%85%A5%E6%9C%A8%E4%B8%89%E5%88%86&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 66,
+      "text": "門可羅雀",
+      "isMainText": true,
+      "entryId": "75",
+      "sourceNumber": "75",
+      "sourceRow": 76,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%96%80%E5%8F%AF%E7%BE%85%E9%9B%80&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 67,
+      "text": "歧路亡羊",
+      "isMainText": true,
+      "entryId": "93",
+      "sourceNumber": "93",
+      "sourceRow": 94,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%AD%A7%E8%B7%AF%E4%BA%A1%E7%BE%8A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 68,
+      "text": "愛屋及烏",
+      "isMainText": true,
+      "entryId": "173",
+      "sourceNumber": "173",
+      "sourceRow": 174,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%84%9B%E5%B1%8B%E5%8F%8A%E7%83%8F&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 69,
+      "text": "自投羅網",
+      "isMainText": true,
+      "entryId": "428",
+      "sourceNumber": "428",
+      "sourceRow": 429,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%87%AA%E6%8A%95%E7%BE%85%E7%B6%B2&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 70,
+      "text": "一葉知秋",
+      "isMainText": true,
+      "entryId": "1068",
+      "sourceNumber": "1068",
+      "sourceRow": 1069,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B8%80%E8%91%89%E7%9F%A5%E7%A7%8B&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 71,
+      "text": "同舟共濟",
+      "isMainText": true,
+      "entryId": "214",
+      "sourceNumber": "214",
+      "sourceRow": 215,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%90%8C%E8%88%9F%E5%85%B1%E6%BF%9F&qTp=1"
     }
   ],
   "replacements": [
@@ -1244,6 +1332,46 @@
       "id": "63",
       "text": "疊床架屋",
       "entryId": "1042"
+    },
+    {
+      "id": "64",
+      "text": "勢如破竹",
+      "entryId": "24"
+    },
+    {
+      "id": "65",
+      "text": "入木三分",
+      "entryId": "58"
+    },
+    {
+      "id": "66",
+      "text": "門可羅雀",
+      "entryId": "75"
+    },
+    {
+      "id": "67",
+      "text": "歧路亡羊",
+      "entryId": "93"
+    },
+    {
+      "id": "68",
+      "text": "愛屋及烏",
+      "entryId": "173"
+    },
+    {
+      "id": "69",
+      "text": "自投羅網",
+      "entryId": "428"
+    },
+    {
+      "id": "70",
+      "text": "一葉知秋",
+      "entryId": "1068"
+    },
+    {
+      "id": "71",
+      "text": "同舟共濟",
+      "entryId": "214"
     }
   ],
   "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變",
@@ -1325,6 +1453,54 @@
       "text": "疊床架屋",
       "approved": true,
       "reason": "使用者 2026-12-04 核可新增（具象第 1 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "64",
+      "text": "勢如破竹",
+      "approved": true,
+      "reason": "使用者 2026-12-05 核可新增（具象第 2 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "65",
+      "text": "入木三分",
+      "approved": true,
+      "reason": "使用者 2026-12-05 核可新增（具象第 2 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "66",
+      "text": "門可羅雀",
+      "approved": true,
+      "reason": "使用者 2026-12-05 核可新增（具象第 2 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "67",
+      "text": "歧路亡羊",
+      "approved": true,
+      "reason": "使用者 2026-12-05 核可新增（具象第 2 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "68",
+      "text": "愛屋及烏",
+      "approved": true,
+      "reason": "使用者 2026-12-05 核可新增（具象第 2 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "69",
+      "text": "自投羅網",
+      "approved": true,
+      "reason": "使用者 2026-12-05 核可新增（具象第 2 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "70",
+      "text": "一葉知秋",
+      "approved": true,
+      "reason": "使用者 2026-12-05 核可新增（具象第 2 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "71",
+      "text": "同舟共濟",
+      "approved": true,
+      "reason": "使用者 2026-12-05 核可新增（具象第 2 批），構圖與選圖見 raw-images/log.md"
     }
   ],
   "levelOrder": [
@@ -1339,24 +1515,31 @@
     "22",
     "19",
     "61",
+    "71",
     "12",
     "23",
+    "69",
     "03",
     "08",
     "09",
     "14",
     "36",
     "30",
+    "68",
     "34",
     "43",
+    "64",
     "56",
     "41",
     "27",
+    "70",
     "40",
     "51",
     "24",
     "21",
+    "65",
     "55",
+    "66",
     "60",
     "62",
     "63",
@@ -1365,6 +1548,7 @@
     "45",
     "42",
     "39",
+    "67",
     "37",
     "07",
     "31",
@@ -1392,5 +1576,5 @@
     "38",
     "28"
   ],
-  "levelOrderApproval": "2026-12-05 使用者核可由易至難順序（成語常見度、答案字難度、單格先於多格）；id 為題目永久編號，關卡編號由此清單位置決定"
+  "levelOrderApproval": "2026-12-05 使用者核可由易至難順序（成語常見度、答案字難度、單格先於多格）；id 為題目永久編號，關卡編號由此清單位置決定；2026-12-05 新增 64 至 71 共 8 題，依同一標準由 Claude 插入適當位置，使用者另行確認"
 }
