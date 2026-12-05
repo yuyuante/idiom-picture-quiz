@@ -94,6 +94,11 @@ describe('第 5 階段變更邊界', () => {
       expect(sha(path), path).toBe(hash);
     }
     for (const id of rebuilt) for (const side of ['a', 'b']) expect(existsSync(`raw-images/${id}-${side}.png`), `${id}-${side}`).toBe(true);
+    // 重生題的 a、b 兩張都必須與階段前不同，不能把舊圖換回其中一張。
+    for (const id of regenerated) for (const side of ['a', 'b']) {
+      const key = `raw-images/${id}-${side}.png`;
+      expect(sha(key), key).not.toBe((baseline.hashes as Record<string, string>)[key]);
+    }
   });
 
   it('selection 恰有 01 至 71 的鍵，未替換題選的圖在受保護的基準內，替換題選新圖', () => {
