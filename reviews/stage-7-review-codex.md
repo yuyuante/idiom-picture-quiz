@@ -28,3 +28,24 @@ Blocker 0、Major 0、Minor 0
 實跑唯讀 `node` 新舊版比較：63 題通過、0 失敗，退出碼 0；`git diff --check 0f5eaa9..b92f4e8` 無輸出，退出碼 0。未重跑 npm 測試。
 
 Blocker 0、Major 0、Minor 0
+
+## 第 4 次（第 8 階段：71 題，範圍 668060d..a4a7125）
+
+Major：[idioms.json:115](/D:/code/idiom-picture-quiz/src/data/idioms.json:115)：71 字庫能拼出[《成語典》合法替代說法「同船濟水」](https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=4646)，卻判錯。應排除造成歧義的干擾字並補回歸測試。唯讀 `node` 重現：1 通過、0 失敗，退出碼 0。
+
+Minor：[log.md:340](/D:/code/idiom-picture-quiz/raw-images/log.md:340)：68 已選 b 並轉檔，仍記未生圖，缺生成與選圖紀錄。
+Minor：[image-prompts.md:567](/D:/code/idiom-picture-quiz/prompts/image-prompts.md:567)：仍列構圖及排除題待決，未同步使用者決定。
+
+Blocker 0、Major 1、Minor 2
+
+處理：新增 src/game/alternative-forms.ts 依題排除替代說法所需字（6 題），並新增全庫掃描回歸測試；更新 68 紀錄與提示詞狀態。
+
+## 第 5 次（只複核上述修正，9bb5a08）
+
+未發現 Blocker 或 Major。掃描涵蓋與答案共用字的詞目；字磚不可重複使用，故略過重複字詞目合理。逐題排除僅改動六題，井底之蛙等含「之」答案不受影響。
+
+執行 `git show 9bb5a08` 及唯讀 `node` 比對：六題舊移除提示驗證皆通過，0 失敗，退出碼 0；揭字提示依格位重建亦不受影響。
+
+Minor：68 紀錄與提示詞狀態均已修正；待審查。
+
+Blocker 0、Major 0、Minor 0
