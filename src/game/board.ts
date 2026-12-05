@@ -37,7 +37,7 @@ function judge(game: GameState): GameState {
   if (game.slots.some(slot => slot.tileIndex === null)) return game;
   const answer = game.slots.map(slot => game.tiles[slot.tileIndex!].char).join('');
   return answer === game.idiom.text
-    ? { ...game, status: 'correct', progress: rewardSolve(game.progress, game.idiom.id) }
+    ? { ...game, status: 'correct', progress: rewardSolve(game.progress, game.idiom) }
     : { ...game, status: 'wrong' };
 }
 

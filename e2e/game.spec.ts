@@ -91,10 +91,10 @@ test('7. 阻擋未解鎖關卡與直接網址', async ({ page }) => {
   await expect(page.locator('.levels')).toBeVisible();
 });
 
-test('8. 第 63 關全部通關', async ({ page }) => {
+test('8. 最後一關（第 63 關，題目編號 28）全部通關', async ({ page }) => {
   await seed(page, { unlockedLevel: 63 });
-  await page.goto('/#/level/63');
-  await solve(page, '63');
+  await page.goto('/#/level/28');
+  await solve(page, '28');
   await expect(page.getByRole('heading', { name: '全部通關' })).toBeVisible();
   await expect(page.getByRole('link', { name: '下一關' })).toHaveCount(0);
   await expect(page.getByRole('link', { name: '回到關卡選擇' })).toBeVisible();
@@ -166,4 +166,17 @@ test('注音與釋義保留逐字原文和標記', async ({ page }) => {
     await expect(page.getByTestId('definition')).toHaveCSS('white-space', 'pre-line');
     await expect(page.getByTestId('zhuyin')).toHaveCSS('white-space', 'pre-line');
   }
+});
+
+test('關卡依核可順序排列：第 7 關依清單位置顯示，答對後下一關連到第 8 關', async ({ page }) => {
+  await seed(page, { unlockedLevel: 63 });
+  const levels = page.locator('.levels button');
+  await page.goto('/#/');
+  await expect(levels.nth(6)).toHaveAttribute('aria-label', '第 7 關');
+  await page.goto('/#/level/' + idioms[6].id);
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('第 7 關');
+  await solve(page, idioms[6].id);
+  await page.getByRole('link', { name: '下一關' }).click();
+  await expect(page).toHaveURL(new RegExp('#/level/' + idioms[7].id + '$'));
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('第 8 關');
 });

@@ -16,7 +16,7 @@ export function buildTiles(idiom: Idiom, catalog: readonly Idiom[]): Tile[] {
   });
   const pool = [...new Set([
     ...shuffle(nearby, idiom.id),
-    ...shuffle(catalog.filter(item => item.id !== idiom.id).flatMap(item => [...item.text]), idiom.id),
+    ...shuffle(catalog.filter(item => item.id !== idiom.id).sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0)).flatMap(item => [...item.text]), idiom.id),
   ])].filter(char => !excluded.has(char));
   const needed = CONFIG.tileCount - CONFIG.answerLength;
   if (pool.length < needed) throw new Error('干擾字不足二十個');

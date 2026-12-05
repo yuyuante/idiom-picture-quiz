@@ -71,10 +71,15 @@ describe('作答狀態與獎勵', () => {
     expect(transition(beforeSolve, { type: 'reveal' })).toBe(beforeSolve);
   });
   it('最後一關不解鎖下一關', () => {
-    const last = { ...catalog[0], id: '63' };
+    const last = { ...catalog[0], id: '28', level: 63 };
     const state = solve(createGame(last, [...catalog, last], initialProgress()));
     expect(state.progress.unlockedLevel).toBe(63);
-    expect(rewardSolve(state.progress, '63')).toBe(state.progress);
+    expect(rewardSolve(state.progress, last)).toBe(state.progress);
+  });
+  it('解鎖依關卡編號而非題目編號：編號 02 排在第 5 關，答對後解鎖第 6 關', () => {
+    const moved = { ...catalog[1], id: '02', level: 5 };
+    const state = solve(createGame(moved, [...catalog, moved], initialProgress()));
+    expect(state.progress.unlockedLevel).toBe(6);
   });
 });
 
@@ -182,8 +187,10 @@ describe('進度逐項驗證與儲存例外', () => {
   it('一致性修正保留較高關卡並限制上限', () => {
     expect(validateProgress({ ...initialProgress(), solved: ['03'] }, catalog)?.unlockedLevel).toBe(4);
     expect(validateProgress({ ...initialProgress(), unlockedLevel: 20, solved: ['01'] }, catalog)?.unlockedLevel).toBe(20);
-    const last = { ...catalog[0], id: '63' };
-    expect(validateProgress({ ...initialProgress(), solved: ['63'] }, [...catalog, last])?.unlockedLevel).toBe(63);
+    const last = { ...catalog[0], id: '28', level: 63 };
+    expect(validateProgress({ ...initialProgress(), solved: ['28'] }, [...catalog, last])?.unlockedLevel).toBe(63);
+    const moved = { ...catalog[1], id: '02', level: 5 };
+    expect(validateProgress({ ...initialProgress(), solved: ['02'] }, [catalog[0], moved])?.unlockedLevel).toBe(6);
   });
   it('驗證時拋出例外也視為不合格', () => {
     const value = Object.defineProperty({}, 'version', { get() { throw new Error('驗證失敗'); } });

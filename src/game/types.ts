@@ -1,5 +1,8 @@
 export interface Idiom {
+  /** 題目的永久編號，也是圖檔與進度紀錄的鍵。 */
   id: string;
+  /** 關卡編號，由 candidates.json 的核可順序決定，從 1 起。 */
+  level: number;
   entryId: string;
   text: string;
   zhuyin: string;

@@ -15,17 +15,21 @@ const replacements = {
   '47': '臨渴掘井', '48': '張冠李戴',
 };
 
+// 題目依關卡順序排列，id 才是永久編號；基準比較一律用 id，並略過階段後才新增的 level 欄位。
+const byId = [...idioms].sort((a, b) => (a.id < b.id ? -1 : 1));
+const strip = ({ level: _level, ...rest }: (typeof idioms)[number]) => rest;
+
 describe('第 5 階段變更邊界', () => {
   it('恰有指定的 22 題原位替換，其餘 28 題所有欄位逐字不變', () => {
     expect(baseline.idioms).toHaveLength(50);
-    expect(idioms.slice(50).map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉', '水落石出', '閉門造車', '過河拆橋', '開門見山', '杯盤狼藉', '呆若木雞', '斬草除根', '木已成舟', '漏網之魚', '疊床架屋']);
+    expect(byId.slice(50).map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉', '水落石出', '閉門造車', '過河拆橋', '開門見山', '杯盤狼藉', '呆若木雞', '斬草除根', '木已成舟', '漏網之魚', '疊床架屋']);
     expect(Object.keys(replacements)).toHaveLength(22);
     expect(candidates.replacements.map(row => row.id)).toEqual(Object.keys(replacements).sort());
-    const changed = idioms.slice(0, 50).filter((item, index) => JSON.stringify(item) !== JSON.stringify(baseline.idioms[index]));
+    const changed = byId.slice(0, 50).filter((item, index) => JSON.stringify(strip(item)) !== JSON.stringify(baseline.idioms[index]));
     expect(changed.map(item => item.id)).toEqual(Object.keys(replacements).sort());
-    const unchanged = idioms.slice(0, 50).filter(item => !(item.id in replacements));
+    const unchanged = byId.slice(0, 50).filter(item => !(item.id in replacements));
     expect(unchanged).toHaveLength(28);
-    for (const item of unchanged) expect(item).toEqual(baseline.idioms.find(old => old.id === item.id));
+    for (const item of unchanged) expect(strip(item)).toEqual(baseline.idioms.find(old => old.id === item.id));
     for (const [id, text] of Object.entries(replacements)) {
       const item = idioms.find(row => row.id === id)!;
       expect(item.text).toBe(text);

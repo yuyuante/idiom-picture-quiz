@@ -40,7 +40,7 @@ function App() {
       return;
     }
     const idiom = idioms.find(item => item.id === match?.[1]);
-    if (!idiom || Number(idiom.id) > progressRef.current.unlockedLevel) {
+    if (!idiom || idiom.level > progressRef.current.unlockedLevel) {
       location.replace(home);
       return;
     }
@@ -71,17 +71,17 @@ function App() {
     {route === home && <>
       <h1>一張圖，四個字。</h1><p className="intro">慢慢看，想一想。從熟悉的成語開始。</p>
       <p>已答對 {progress.solved.length} / {CONFIG.levelCount} 關</p>
-      <div className="levels" aria-label="關卡選擇">{idioms.map(item => <button key={item.id} disabled={Number(item.id) > progress.unlockedLevel} onClick={() => { location.hash = levelUrl(item.id); }} aria-label={`第 ${Number(item.id)} 關${Number(item.id) > progress.unlockedLevel ? '，未解鎖' : ''}`}><span>{item.id}</span><small>{Number(item.id) > progress.unlockedLevel ? '🔒' : progress.solved.includes(item.id) ? '已答對' : '挑戰'}</small></button>)}</div>
+      <div className="levels" aria-label="關卡選擇">{idioms.map(item => <button key={item.id} disabled={item.level > progress.unlockedLevel} onClick={() => { location.hash = levelUrl(item.id); }} aria-label={`第 ${item.level} 關${item.level > progress.unlockedLevel ? '，未解鎖' : ''}`}><span>{item.level}</span><small>{item.level > progress.unlockedLevel ? '🔒' : progress.solved.includes(item.id) ? '已答對' : '挑戰'}</small></button>)}</div>
     </>}
     {route === '#/about' && <article><h1>關於看圖猜成語</h1><p>{CONFIG.levelCount} 道看圖猜成語關卡，可離線遊玩。進度儲存在目前瀏覽器，清除網站資料會移除進度。</p><h2>題庫與授權</h2><p className="original">{attribution}</p><p><a href="http://creativecommons.org/licenses/by-nd/3.0/tw/legalcode" target="_blank" rel="noreferrer">CC BY-ND 臺灣 3.0 授權條款</a></p><p><a href="license/idioms-usage.pdf">官方公眾授權使用說明</a></p><p><a href="license/attribution.txt">姓名標示文字檔</a></p><h2>圖片來源</h2><p>題目圖片由 AI 產生，作為成語的聯想線索。圖片不代表典故的史實重現。</p></article>}
     {game && route === levelUrl(game.idiom.id) && (game.status === 'correct' ? <article className="success" role="status">
-      <p className="eyebrow">第 {Number(game.idiom.id)} 關 · 答對了！</p><h1>{game.idiom.text}</h1>
+      <p className="eyebrow">第 {game.idiom.level} 關 · 答對了！</p><h1>{game.idiom.text}</h1>
       <p className="original zhuyin" data-testid="zhuyin">{game.idiom.zhuyin}</p><h2>成語釋義</h2><p className="original" data-testid="definition">{game.idiom.definition}</p>
       <p><a href={game.idiom.sourceUrl} target="_blank" rel="noreferrer">查看《成語典》原文</a></p><p className="original attribution">{attribution}</p>
-      {Number(game.idiom.id) < CONFIG.levelCount ? <a className="primary" href={levelUrl(String(Number(game.idiom.id) + 1).padStart(2, '0'))}>下一關</a> : <h2>全部通關</h2>}<p><a href={home}>回到關卡選擇</a></p>
+      {game.idiom.level < CONFIG.levelCount ? <a className="primary" href={levelUrl(idioms[game.idiom.level]!.id)}>下一關</a> : <h2>全部通關</h2>}<p><a href={home}>回到關卡選擇</a></p>
     </article> : <>
-      <h1>第 {Number(game.idiom.id)} 關 <small>看圖，選出四個字</small></h1>
-      <div className="clue"><img src={game.idiom.image} alt={`第 ${Number(game.idiom.id)} 關線索圖`} width="512" height="512" /></div>
+      <h1>第 {game.idiom.level} 關 <small>看圖，選出四個字</small></h1>
+      <div className="clue"><img src={game.idiom.image} alt={`第 ${game.idiom.level} 關線索圖`} width="512" height="512" /></div>
       <div className={`slots ${busy ? 'shake' : ''}`} aria-label="作答格">{game.slots.map((slot, index) => <button key={index} aria-label={`第 ${index + 1} 格${slot.locked ? '，已鎖定' : ''}`} disabled={slot.locked || game.status !== 'playing'} onClick={() => act({ type: 'return', index })}>{slot.tileIndex === null ? '' : game.tiles[slot.tileIndex].char}{slot.locked && <small>鎖定</small>}</button>)}</div>
       <p className="feedback" role="status">{busy ? '再想想！點格子可退回重選。' : '點選字庫填入；點作答格可退回。'}</p>
       <div className="tiles" aria-label="字庫">{game.tiles.filter(tile => !game.progress.hints[game.idiom.id]?.removedTiles.includes(tile.index)).map(tile => <button key={tile.index} disabled={game.status !== 'playing' || game.slots.some(slot => slot.tileIndex === tile.index)} onClick={() => act({ type: 'select', index: tile.index })}>{tile.char}</button>)}</div>

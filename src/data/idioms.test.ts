@@ -10,6 +10,8 @@ import { buildTiles, removalIndices } from '../game/tiles';
 import { similarChars } from '../game/similar-chars';
 import { variantChars } from '../game/variant-chars';
 
+// 第 5 階段基準資料沒有關卡編號，回歸測試用 level 0 補齊型別。
+const legacy = <T extends object>(item: T) => ({ ...item, level: 0 });
 let source: SourceIdiom[];
 beforeAll(() => { source = readSourceIdioms(); }, 30_000);
 
@@ -45,7 +47,7 @@ describe('正式題庫', () => {
   ])('明確排除 %s／%s，所有含該答案字的正式或舊題回歸關卡均適用', (answer, variant) => {
     expect(variantChars[answer]).toContain(variant);
     expect(similarChars[answer]).not.toContain(variant);
-    const levels = [...idioms, ...baseline.idioms].filter(idiom => idiom.text.includes(answer));
+    const levels = [...idioms, ...baseline.idioms.map(legacy)].filter(idiom => idiom.text.includes(answer));
     expect(levels.length).toBeGreaterThan(0);
     for (const idiom of levels) {
       const chars = buildTiles(idiom, idioms).map(tile => tile.char);
@@ -56,7 +58,7 @@ describe('正式題庫', () => {
   });
 
   it('從其他成語補字也排除異體字，不能靠異體字湊足 24 字', () => {
-    const idiom = baseline.idioms.find(item => item.text === '杯弓蛇影')!;
+    const idiom = legacy(baseline.idioms.find(item => item.text === '杯弓蛇影')!);
     // 僅有 19 個合法干擾字。另提供盃、桮，仍須回報不足，不能把它們當候補。
     const catalog = [{ ...idiom, id: '候補', text: '盃桮甲乙丙丁戊己庚辛壬癸' }];
     expect(buildTiles(idiom, [...catalog, { ...idiom, id: '足額', text: '卯辰巳午未申酉戌亥' }]))
@@ -73,7 +75,7 @@ describe('正式題庫', () => {
     expect(variantChars['斧']).not.toContain('釜');
     expect(similarChars['釜']).toContain('斧');
     expect(similarChars['斧']).toContain('釜');
-    const idiom = baseline.idioms.find(item => item.text === '破釜沉舟')!;
+    const idiom = legacy(baseline.idioms.find(item => item.text === '破釜沉舟')!);
     const tiles = buildTiles(idiom, idioms);
     expect(tiles.find(tile => tile.char === '釜')?.isAnswer).toBe(true);
     expect(tiles.find(tile => tile.char === '斧')?.isAnswer).toBe(false);
@@ -81,7 +83,10 @@ describe('正式題庫', () => {
 
   it('63 題編號連續，詞目與正文 ID 唯一，63 筆現行紀錄、22 筆授權替換及 13 筆新增齊全', () => {
     expect(idioms).toHaveLength(63);
-    expect(idioms.map(item => item.id)).toEqual(Array.from({ length: 63 }, (_, index) => String(index + 1).padStart(2, '0')));
+    expect(idioms.map(item => item.id).sort()).toEqual(Array.from({ length: 63 }, (_, index) => String(index + 1).padStart(2, '0')));
+    expect(candidates.levelOrderApproval).toBeTruthy();
+    expect(idioms.map(item => item.id)).toEqual(candidates.levelOrder);
+    expect(idioms.map(item => item.level)).toEqual(Array.from({ length: 63 }, (_, index) => index + 1));
     expect(new Set(idioms.map(item => item.text)).size).toBe(63);
     expect(new Set(idioms.map(item => item.entryId)).size).toBe(63);
     expect(candidates.candidates).toHaveLength(63);
@@ -91,6 +96,15 @@ describe('正式題庫', () => {
     expect(candidates.replacements.every(item => item.approved)).toBe(true);
     expect(candidates.replacementApproval).toBeTruthy();
     expect(candidates.candidates.every(item => item.isMainText)).toBe(true);
+  });
+
+  it('關卡順序清單是 63 個題目編號的排列，且每題只出現一次', () => {
+    expect([...candidates.levelOrder].sort()).toEqual(candidates.selected.map(item => item.id).sort());
+    expect(new Set(candidates.levelOrder).size).toBe(63);
+  });
+
+  it('字庫不受題庫排列影響：把題庫反轉後每題的 24 字完全相同', () => {
+    for (const idiom of idioms) expect(buildTiles(idiom, [...idioms].reverse())).toEqual(buildTiles(idiom, idioms));
   });
 
   it.each(idioms)('$id $text 保留原始欄位，正文與網址 ID 對應正確', idiom => {
@@ -105,7 +119,10 @@ describe('正式題庫', () => {
     expect(idiom.zhuyin).toBe(raw.zhuyin);
     expect(idiom.definition).toBe(raw.definition);
     expect([...idiom.text]).toHaveLength(4);
-    for (const value of Object.values(idiom)) expect(value.trim().length).toBeGreaterThan(0);
+    expect(Number.isInteger(idiom.level) && idiom.level >= 1 && idiom.level <= 63).toBe(true);
+    for (const [field, value] of Object.entries(idiom)) {
+      if (field !== 'level') expect(String(value).trim().length, field).toBeGreaterThan(0);
+    }
     const url = new URL(idiom.sourceUrl);
     expect(url.protocol).toBe('https:');
     expect(url.hostname).toBe('dict.idioms.moe.edu.tw');

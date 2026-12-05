@@ -24,7 +24,7 @@ export function validateProgress(value: unknown, catalog: readonly Idiom[]): Pro
       }
     }
     const progress = structuredClone(value) as unknown as Progress;
-    progress.unlockedLevel = Math.min(CONFIG.levelCount, Math.max(progress.unlockedLevel, ...progress.solved.map(id => Number(id) + 1)));
+    progress.unlockedLevel = Math.min(CONFIG.levelCount, Math.max(progress.unlockedLevel, ...progress.solved.map(id => catalog.find(item => item.id === id)!.level + 1)));
     return progress;
   } catch { return null; }
 }

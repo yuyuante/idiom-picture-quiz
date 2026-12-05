@@ -6,7 +6,8 @@
     "zhuyin": "ㄏㄨㄚˋ　ㄕㄜˊ　ㄊㄧㄢ　ㄗㄨˊ",
     "definition": "畫好蛇後，多事為它添上蛇足，結果反而失去本已贏得的酒。比喻多此一舉，反將事情弄糟。典出《戰國策．齊策二》。",
     "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=23",
-    "image": "images/01.webp"
+    "image": "images/01.webp",
+    "level": 1
   },
   {
     "id": "02",
@@ -15,16 +16,8 @@
     "zhuyin": "ㄉㄨㄟˋ　ㄋㄧㄡˊ　ㄊㄢˊ　ㄑㄧㄣˊ",
     "definition": "為牛彈琴，但牛依然低頭而食，聽而不聞。比喻講話、做事不看對象。典出《弘明集．卷一．漢．牟融．理惑論》。後用「對牛彈琴」比喻對不懂道理的人講道理。",
     "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=47",
-    "image": "images/02.webp"
-  },
-  {
-    "id": "03",
-    "entryId": "267",
-    "text": "愚公移山",
-    "zhuyin": "ㄩˊ　ㄍㄨㄥ　ㄧˊ　ㄕㄢ",
-    "definition": "傳說北山愚公苦於家門前有太形、王屋二山阻攔出路，因而率領子孫挖掘土石，決心鏟平二山。典出《列子．湯問》。後用「愚公移山」比喻努力不懈，終能達成目標。或比喻效率不佳。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=267",
-    "image": "images/03.webp"
+    "image": "images/02.webp",
+    "level": 2
   },
   {
     "id": "04",
@@ -33,97 +26,8 @@
     "zhuyin": "ㄐㄧㄥˇ　ㄉㄧˇ　ㄓ　ㄨㄚ",
     "definition": "住在井底的青蛙。比喻見識淺薄的人。語本《莊子．秋水》。\r\n△「一孔之見」、「一隅之見」",
     "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=380",
-    "image": "images/04.webp"
-  },
-  {
-    "id": "05",
-    "entryId": "29",
-    "text": "夜郎自大",
-    "zhuyin": "ㄧㄝˋ　ㄌㄤˊ　ㄗˋ　ㄉㄚˋ",
-    "definition": "夜郎，漢代西南邊境的一個小國。「夜郎自大」指夜郎國王妄自尊大。＃典出《史記．卷一一六．西南夷列傳》。後用「夜郎自大」比喻人見識短淺，狂妄自大。\r\n△「妄自尊大」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=29",
-    "image": "images/05.webp"
-  },
-  {
-    "id": "06",
-    "entryId": "350",
-    "text": "魚目混珠",
-    "zhuyin": "ㄩˊ　ㄇㄨˋ　ㄏㄨㄣˋ　ㄓㄨ",
-    "definition": "以魚的眼珠混充珍珠。比喻以假亂真。＃語本《韓詩外傳》。\r\n△「濫竽充數」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=350",
-    "image": "images/06.webp"
-  },
-  {
-    "id": "07",
-    "entryId": "320",
-    "text": "盲人摸象",
-    "zhuyin": "ㄇㄤˊ　ㄖㄣˊ　ㄇㄛ　ㄒㄧㄤˋ",
-    "definition": "佛經故事中，以盲者各自所摸大象身體的不同部位來形容象，比喻以偏概全，未能洞明真相。典出《大般涅槃經》卷三〇。\r\r\n△「眾盲模象」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=320",
-    "image": "images/07.webp"
-  },
-  {
-    "id": "08",
-    "entryId": "2",
-    "text": "掩耳盜鈴",
-    "zhuyin": "ㄧㄢˇ　ㄦˇ　ㄉㄠˋ　ㄌㄧㄥˊ",
-    "definition": "「掩耳盜鈴」之「鈴」，典源作「鍾」。「鍾」同「鐘」。小偷盜鐘時，怕鐘所發出的聲音會引他人前來搶奪，因而急忙掩住自己的耳朵。典出《呂氏春秋．不苟論．自知》。後用「掩耳盜鈴」比喻妄想瞞騙他人，結果卻只是欺騙自己而已。\r\r\n△「自欺欺人」。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=2",
-    "image": "images/08.webp"
-  },
-  {
-    "id": "09",
-    "entryId": "382",
-    "text": "畫龍點睛",
-    "zhuyin": "ㄏㄨㄚˋ　ㄌㄨㄥˊ　ㄉㄧㄢˇ　ㄐㄧㄥ",
-    "definition": "畫了龍後，為其點上眼睛，龍便乘雲飛去。比喻繪畫、作文時在最重要之處加上一筆，使全體更加生動傳神。＃典出晉．王嘉《拾遺記．卷四．秦始皇》。後亦用「畫龍點睛」比喻做事能握要點，讓整件事更加圓滿。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=382",
-    "image": "images/09.webp"
-  },
-  {
-    "id": "10",
-    "entryId": "71",
-    "text": "投鼠忌器",
-    "zhuyin": "ㄊㄡˊ　ㄕㄨˇ　ㄐㄧˋ　ㄑㄧˋ",
-    "definition": "想投擊老鼠，卻怕擊中老鼠身旁的器物而不敢下手。比喻想要除害，但因有所顧忌而不敢下手。語出《漢書．卷四八．賈誼傳》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=71",
-    "image": "images/10.webp"
-  },
-  {
-    "id": "11",
-    "entryId": "56",
-    "text": "揠苗助長",
-    "zhuyin": "ㄧㄚˋ　ㄇㄧㄠˊ　ㄓㄨˋ　ㄓㄤˇ",
-    "definition": "揠，拔起。「揠苗助長」指拔苗以助其成長，反而讓苗枯死了。比喻使用不當的手段以求速成，結果不但無益，反而有害。典出《孟子．公孫丑上》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=56",
-    "image": "images/11.webp"
-  },
-  {
-    "id": "12",
-    "entryId": "89",
-    "text": "自相矛盾",
-    "zhuyin": "ㄗˋ　ㄒㄧㄤ　ㄇㄠˊ　ㄉㄨㄣˋ",
-    "definition": "比喻言語或行事前後無法呼應，互相牴觸。◎典出《韓非子．難一》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=89",
-    "image": "images/12.webp"
-  },
-  {
-    "id": "13",
-    "entryId": "54",
-    "text": "濫竽充數",
-    "zhuyin": "ㄌㄢˋ　ㄩˊ　ㄔㄨㄥ　ㄕㄨˋ",
-    "definition": "竽，古代一種吹奏樂器。「濫竽充數」意謂不會吹竽的人，混雜於眾多樂工中湊數。典出《韓非子．內儲說上》。後用「濫竽充數」比喻沒有真才實學的人，混在行家中充數。亦用於比喻拿不好的東西充場面。亦用於自謙，比喻自己才德不足。\r\r\n△「魚目混珠」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=54",
-    "image": "images/13.webp"
-  },
-  {
-    "id": "14",
-    "entryId": "9",
-    "text": "胸有成竹",
-    "zhuyin": "ㄒㄩㄥ　ㄧㄡˇ　ㄔㄥˊ　ㄓㄨˊ",
-    "definition": "指畫竹之前，心中早已有了竹子的完整形象。＃語本宋．蘇軾〈文與可畫篔簹（ㄩㄣˊ　ㄉㄤ）谷偃竹記〉。後用「胸有成竹」比喻處事有定見。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=9",
-    "image": "images/14.webp"
+    "image": "images/04.webp",
+    "level": 3
   },
   {
     "id": "15",
@@ -132,16 +36,8 @@
     "zhuyin": "ㄖㄨˊ　ㄩˊ　ㄉㄜˊ　ㄕㄨㄟˇ",
     "definition": "（一）像魚得游於水。如魚游水之姿，比喻筆法的靈活。語本秦．李斯〈用筆法〉。\r\r\n（二）像魚得游於水。如魚得水之樂，比喻得到志同道合的人或適合於自己發展的環境。語本《三國志．卷三五．蜀書．諸葛亮傳》。\r\r\n（三）像魚得游於水。如魚和水之親密，比喻兩人間情愛親密。※語或出《喻世明言．卷三．新橋市韓五賣春情》。",
     "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=187",
-    "image": "images/15.webp"
-  },
-  {
-    "id": "16",
-    "entryId": "1195",
-    "text": "精衛填海",
-    "zhuyin": "ㄐㄧㄥ　ㄨㄟˋ　ㄊㄧㄢˊ　ㄏㄞˇ",
-    "definition": "本指炎帝幼女女娃溺死東海，化為精衛鳥，憤而銜木石以填東海的故事。典出《山海經．北山經》。後用「精衛填海」比喻心懷冤憤，立志報仇。亦比喻意志堅定，不懼艱苦。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1195",
-    "image": "images/16.webp"
+    "image": "images/15.webp",
+    "level": 4
   },
   {
     "id": "17",
@@ -150,25 +46,8 @@
     "zhuyin": "ㄒㄩㄝˇ　ㄓㄨㄥ　ㄙㄨㄥˋ　ㄊㄢˋ",
     "definition": "在下雪天送炭給人取暖。比喻在人艱困危急之時，給予適時的援助。※語或本唐．釋德行《四字經．甲乙》。",
     "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=135",
-    "image": "images/17.webp"
-  },
-  {
-    "id": "18",
-    "entryId": "158",
-    "text": "按圖索驥",
-    "zhuyin": "ㄢˋ　ㄊㄨˊ　ㄙㄨㄛˇ　ㄐㄧˋ",
-    "definition": "按照前人所畫的圖象，去尋求當代的良馬。比喻做事拘泥成規，呆板不知變通。語本《漢書．卷六七．楊胡米梅云傳．梅福》。後亦用「按圖索驥」比喻按照所掌握的線索辦事。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=158",
-    "image": "images/18.webp"
-  },
-  {
-    "id": "19",
-    "entryId": "683",
-    "text": "三人成虎",
-    "zhuyin": "ㄙㄢ　ㄖㄣˊ　ㄔㄥˊ　ㄏㄨˇ",
-    "definition": "連續三人說街上出現老虎，就使人相信街上真有老虎。比喻謠言再三重複，亦能使人信以為真。＃典出《戰國策．魏策二》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=683",
-    "image": "images/19.webp"
+    "image": "images/17.webp",
+    "level": 5
   },
   {
     "id": "20",
@@ -177,331 +56,8 @@
     "zhuyin": "ㄐㄧㄡˇ　ㄋㄧㄡˊ　ㄧ　ㄇㄠˊ　（變）　ㄐㄧㄡˇ　ㄋㄧㄡˊ　ㄧˋ　ㄇㄠˊ",
     "definition": "九頭牛身上的一根毫毛。比喻極大數量中的一小部分。語本《漢書．卷六二．司馬遷傳》。\r\n△「滄海一粟」",
     "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=343",
-    "image": "images/20.webp"
-  },
-  {
-    "id": "21",
-    "entryId": "1008",
-    "text": "磨杵成針",
-    "zhuyin": "ㄇㄛˊ　ㄔㄨˇ　ㄔㄥˊ　ㄓㄣ",
-    "definition": "杵，舂米、擣藥時用的棒槌。「磨杵成針」指把鐵棒磨成針。典出宋．祝穆《方輿勝覽．卷五三．磨鍼溪》。後用「磨杵成針」比喻只要有恆心，努力去做，無論多麼困難的事，都可以成功。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1008",
-    "image": "images/21.webp"
-  },
-  {
-    "id": "22",
-    "entryId": "1555",
-    "text": "一箭雙鵰",
-    "zhuyin": "ㄧ　ㄐㄧㄢˋ　ㄕㄨㄤ　ㄉㄧㄠ　（變）　ㄧˊ　ㄐㄧㄢˋ　ㄕㄨㄤ　ㄉㄧㄠ",
-    "definition": "一箭射中兩鵰。指射箭技術高超。＃典出《北史．卷二二．長孫道生列傳》。後用「一箭雙鵰」比喻一次舉動，可以同時達成兩個目標。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1555",
-    "image": "images/22.webp"
-  },
-  {
-    "id": "23",
-    "entryId": "70",
-    "text": "騎虎難下",
-    "zhuyin": "ㄑㄧˊ　ㄏㄨˇ　ㄋㄢˊ　ㄒㄧㄚˋ",
-    "definition": "騎著老虎，害怕被咬而不敢下來。比喻事情迫於情勢，無法中止，只好繼續做下去。＃語本南朝宋．何法盛〈晉中興書〉。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=70",
-    "image": "images/23.webp"
-  },
-  {
-    "id": "24",
-    "entryId": "154",
-    "text": "抱薪救火",
-    "zhuyin": "ㄅㄠˋ　ㄒㄧㄣ　ㄐㄧㄡˋ　ㄏㄨㄛˇ",
-    "definition": "抱著木柴去救火，比喻處理事情的方法錯誤，既無法達成目的，反而情勢更為惡劣。比喻用錯方法，而致禍害加深。＃語出《戰國策．魏策三》。\r\r\n△「潑油救火」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=154",
-    "image": "images/24.webp"
-  },
-  {
-    "id": "25",
-    "entryId": "642",
-    "text": "作繭自縛",
-    "zhuyin": "ㄗㄨㄛˋ　ㄐㄧㄢˇ　ㄗˋ　ㄈㄨˊ",
-    "definition": "蠶吐絲結繭，將自己包裹於內。語本《景德傳燈錄．卷二九．誌公和尚．十四科頌．善惡不二》。後用「作繭自縛」比喻人做某事，反而使自己陷入困境。\r\n△「作法自斃」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=642",
-    "image": "images/25.webp"
-  },
-  {
-    "id": "26",
-    "entryId": "486",
-    "text": "葉公好龍",
-    "zhuyin": "ㄕㄜˋ　ㄍㄨㄥ　ㄏㄠˋ　ㄌㄨㄥˊ",
-    "definition": "指古人葉公以喜歡龍聞名，但真龍下凡到他家，他卻被嚇得面無人色。比喻所好似是而非，以致表裡不一，有名無實。＃典出《莊子》逸文。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=486",
-    "image": "images/26.webp"
-  },
-  {
-    "id": "27",
-    "entryId": "277",
-    "text": "對症下藥",
-    "zhuyin": "ㄉㄨㄟˋ　ㄓㄥˋ　ㄒㄧㄚˋ　ㄧㄠˋ",
-    "definition": "指針對病症開方用藥。比喻針對癥結所在，做有效的處理。※語或本《朱子語類．卷四一．論語．顏淵篇上》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=277",
-    "image": "images/27.webp"
-  },
-  {
-    "id": "28",
-    "entryId": "365",
-    "text": "請君入甕",
-    "zhuyin": "ㄑㄧㄥˇ　ㄐㄩㄣ　ㄖㄨˋ　ㄨㄥˋ",
-    "definition": "指唐代酷吏來俊臣用周興自己想的方法刑求他，要周興進到以火燒熱的大甕裡。＃典出唐．張鷟《朝野僉載》。後用「請君入甕」比喻以其人之法，還治其人之身。亦用於比喻使人陷入已設計好的圈套。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=365",
-    "image": "images/28.webp"
-  },
-  {
-    "id": "29",
-    "entryId": "17",
-    "text": "驚弓之鳥",
-    "zhuyin": "ㄐㄧㄥ　ㄍㄨㄥ　ㄓ　ㄋㄧㄠˇ",
-    "definition": "曾受過箭傷，一聽到弓弦聲就會驚懼的鳥。比喻曾受打擊或驚嚇，心有餘悸，稍有動靜就害怕的人。典出《戰國策．楚策四》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=17",
-    "image": "images/29.webp"
-  },
-  {
-    "id": "30",
-    "entryId": "119",
-    "text": "杯水車薪",
-    "zhuyin": "ㄅㄟ　ㄕㄨㄟˇ　ㄐㄩ　ㄒㄧㄣ",
-    "definition": "以一杯水去撲滅一車木柴所燃起的火。比喻力量太小，無濟於事。＃語本《孟子．告子上》。\r\n△「無濟於事」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=119",
-    "image": "images/30.webp"
-  },
-  {
-    "id": "31",
-    "entryId": "1096",
-    "text": "螳螂捕蟬",
-    "zhuyin": "ㄊㄤˊ　ㄌㄤˊ　ㄅㄨˇ　ㄔㄢˊ",
-    "definition": "螳螂只顧著捕蟬，不知有大鳥在身後正要啄食牠。＃典出《莊子．山木》。後用「螳螂捕蟬」比喻眼光短淺，只貪圖眼前的利益而忽略背後隱藏的危險。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1096",
-    "image": "images/31.webp"
-  },
-  {
-    "id": "32",
-    "entryId": "37",
-    "text": "杞人憂天",
-    "zhuyin": "ㄑㄧˇ　ㄖㄣˊ　ㄧㄡ　ㄊㄧㄢ",
-    "definition": "古時杞國有個人，因為擔心天會塌下來而憂慮不安。典出《列子．天瑞》。後用「杞人憂天」比喻缺乏根據且不必要的憂慮。\r\n△「庸人自擾」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=37",
-    "image": "images/32.webp"
-  },
-  {
-    "id": "33",
-    "entryId": "1471",
-    "text": "鷸蚌相爭",
-    "zhuyin": "ㄩˋ　ㄅㄤˋ　ㄒㄧㄤ　ㄓㄥ",
-    "definition": "比喻雙方爭執不相讓，必會造成兩敗俱傷，讓第三者獲得利益。典出《戰國策．燕策二》。\r\n△「漁人得利」、「鷸蚌相持，漁人得利」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1471",
-    "image": "images/33.webp"
-  },
-  {
-    "id": "34",
-    "entryId": "129",
-    "text": "虎頭蛇尾",
-    "zhuyin": "ㄏㄨˇ　ㄊㄡˊ　ㄕㄜˊ　ㄨㄟˇ",
-    "definition": "虎頭形大，蛇尾體小。做事起初聲勢浩大，後來卻無聲息。比喻做事有始無終。※語或出元．康進之《李逵負荊》第二折。\r\n△「有始無終」、「龍頭蛇尾」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=129",
-    "image": "images/34.webp"
-  },
-  {
-    "id": "35",
-    "entryId": "68",
-    "text": "吹毛求疵",
-    "zhuyin": "ㄔㄨㄟ　ㄇㄠˊ　ㄑㄧㄡˊ　ㄘ",
-    "definition": "吹開細毛，仔細尋找皮上的小毛病。比喻刻意挑剔過失或缺點。＃語本《韓非子．大體》。\r\n△「求全責備」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=68",
-    "image": "images/35.webp"
-  },
-  {
-    "id": "36",
-    "entryId": "426",
-    "text": "守口如瓶",
-    "zhuyin": "ㄕㄡˇ　ㄎㄡˇ　ㄖㄨˊ　ㄆㄧㄥˊ",
-    "definition": "嘴像瓶口一樣封得嚴緊。語出《法苑珠林．卷四七．懲過篇．引證部》。後用「守口如瓶」比喻嚴守祕密。\r\n△「防意如城」、「諱莫如深」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=426",
-    "image": "images/36.webp"
-  },
-  {
-    "id": "37",
-    "entryId": "11",
-    "text": "指鹿為馬",
-    "zhuyin": "ㄓˇ　ㄌㄨˋ　ㄨㄟˊ　ㄇㄚˇ",
-    "definition": "將鹿指稱是馬，藉以展現自己的威權。比喻人刻意顛倒是非。＃典出漢．陸賈《新語．辨惑》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=11",
-    "image": "images/37.webp"
-  },
-  {
-    "id": "38",
-    "entryId": "4",
-    "text": "囫圇吞棗",
-    "zhuyin": "ㄏㄨˊ　ㄌㄨㄣˊ　ㄊㄨㄣ　ㄗㄠˇ",
-    "definition": "「囫圇吞棗」之「囫圇」，典源作「渾崙」。「渾崙」同「囫圇」。囫圇，整個。「囫圇吞棗」指吃棗子時不加咀嚼，把整個都吞下去。＃語本《佛果圜悟禪師碧巖錄．卷三．趙州大蘿蔔頭》。後用「囫圇吞棗」比喻理解事物籠統含糊，或為學不求甚解。\r\n△「生吞活剝」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=4",
-    "image": "images/38.webp"
-  },
-  {
-    "id": "39",
-    "entryId": "291",
-    "text": "毛遂自薦",
-    "zhuyin": "ㄇㄠˊ　ㄙㄨㄟˋ　ㄗˋ　ㄐㄧㄢˋ",
-    "definition": "戰國時，平原君之門下食客毛遂自薦跟隨前往楚國遊說。典出《史記．卷七六．平原君虞卿列傳．平原君》。後用「毛遂自薦」比喻自告奮勇，自我推薦。\r\n△「自告奮勇」、「脫穎而出」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=291",
-    "image": "images/39.webp"
-  },
-  {
-    "id": "40",
-    "entryId": "20",
-    "text": "草木皆兵",
-    "zhuyin": "ㄘㄠˇ　ㄇㄨˋ　ㄐㄧㄝ　ㄅㄧㄥ",
-    "definition": "見到風吹草動，都以為是敵兵。語本《晉書．卷一一四．苻堅載記下》。後用「草木皆兵」形容疑神疑鬼、驚恐不安。\r\r\n△「杯弓蛇影」、「風聲鶴唳」、「風聲鶴唳，草木皆兵」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=20",
-    "image": "images/40.webp"
-  },
-  {
-    "id": "41",
-    "entryId": "50",
-    "text": "紙上談兵",
-    "zhuyin": "ㄓˇ　ㄕㄤˋ　ㄊㄢˊ　ㄅㄧㄥ",
-    "definition": "在文字上談論用兵的策略。典出《史記．卷八一．廉頗藺相如列傳．趙奢》。後用「紙上談兵」比喻不切實際的議論。\r\r\n△「紙上空談」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=50",
-    "image": "images/41.webp"
-  },
-  {
-    "id": "42",
-    "entryId": "46",
-    "text": "負荊請罪",
-    "zhuyin": "ㄈㄨˋ　ㄐㄧㄥ　ㄑㄧㄥˇ　ㄗㄨㄟˋ",
-    "definition": "背著荊條，前往對方居所自請責罰。典出《史記．卷八一．廉頗藺相如列傳》。後用「負荊請罪」比喻主動向對方承認錯誤，請求責罰和原諒。\r\n△「刎頸之交」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=46",
-    "image": "images/42.webp"
-  },
-  {
-    "id": "43",
-    "entryId": "1211",
-    "text": "如虎添翼",
-    "zhuyin": "ㄖㄨˊ　ㄏㄨˇ　ㄊㄧㄢ　ㄧˋ",
-    "definition": "猛虎生出雙翅。比喻強有力者又增添生力軍，使之更強。語本三國蜀．諸葛亮《將苑．兵權》。\r\r\n△「為虎傅翼」、「錦上添花」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1211",
-    "image": "images/43.webp"
-  },
-  {
-    "id": "44",
-    "entryId": "806",
-    "text": "圖窮匕見",
-    "zhuyin": "ㄊㄨˊ　ㄑㄩㄥˊ　ㄅㄧˇ　ㄒㄧㄢˋ",
-    "definition": "見，音ㄒㄧㄢˋ，顯露。「圖窮匕見」指戰國時荊軻欲刺秦始皇，藏匕首於地圖中，地圖打開至盡頭時，露出匕首。＃典出《戰國策．燕策三》。後用「圖窮匕見」比喻事情發展到最後，形跡敗露，現出真相。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=806",
-    "image": "images/44.webp"
-  },
-  {
-    "id": "45",
-    "entryId": "366",
-    "text": "聞雞起舞",
-    "zhuyin": "ㄨㄣˊ　ㄐㄧ　ㄑㄧˇ　ㄨˇ",
-    "definition": "一聽到雞啼聲，立即起床操練武藝。典出《晉書．卷六二．祖逖列傳》。後用「聞雞起舞」比喻把握時機，及時奮起行動。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=366",
-    "image": "images/45.webp"
-  },
-  {
-    "id": "46",
-    "entryId": "873",
-    "text": "削足適履",
-    "zhuyin": "ㄒㄩㄝˋ　ㄗㄨˊ　ㄕˋ　ㄌㄩˇ",
-    "definition": "鞋小腳大，故將腳削小以適合鞋的尺寸。比喻拘泥成例，勉強遷就，而不知變通。語出《淮南子．說林》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=873",
-    "image": "images/46.webp"
-  },
-  {
-    "id": "47",
-    "entryId": "240",
-    "text": "臨渴掘井",
-    "zhuyin": "ㄌㄧㄣˊ　ㄎㄜˇ　ㄐㄩㄝˊ　ㄐㄧㄥˇ",
-    "definition": "等到口渴時才挖井取水。比喻事到臨頭才著手準備，為時已晚。＃語本《黃帝內經素問．卷一．四氣調神大論》。\r\n△「臨陣磨槍」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=240",
-    "image": "images/47.webp"
-  },
-  {
-    "id": "48",
-    "entryId": "388",
-    "text": "張冠李戴",
-    "zhuyin": "ㄓㄤ　ㄍㄨㄢ　ㄌㄧˇ　ㄉㄞˋ",
-    "definition": "把姓張的帽子誤戴到姓李的頭上。＃語本宋．錢希言《戲瑕．卷三．張公喫酒李公醉》。後用「張冠李戴」比喻認錯對象或弄錯事情。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=388",
-    "image": "images/48.webp"
-  },
-  {
-    "id": "49",
-    "entryId": "356",
-    "text": "黔驢技窮",
-    "zhuyin": "ㄑㄧㄢˊ　ㄌㄩˊ　ㄐㄧˋ　ㄑㄩㄥˊ",
-    "definition": "老虎了解驢子再無其他技能後，立刻撲上去吃了牠。比喻人拙劣的技能已經用完，再也無計可施了。典出唐．柳宗元〈三戒．黔之驢〉。\r\r\n△「龐然大物」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=356",
-    "image": "images/49.webp"
-  },
-  {
-    "id": "50",
-    "entryId": "176",
-    "text": "東施效顰",
-    "zhuyin": "ㄉㄨㄥ　ㄕ　ㄒㄧㄠˋ　ㄆㄧㄣˊ",
-    "definition": "春秋越國醜女東施模仿美女西施捧心皺眉，然卻更見其醜。比喻盲目胡亂地模仿他人，結果卻適得其反。典出《莊子．天運》。\r\r\n△「邯鄲學步」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=176",
-    "image": "images/50.webp"
-  },
-  {
-    "id": "51",
-    "entryId": "51",
-    "text": "破鏡重圓",
-    "zhuyin": "ㄆㄛˋ　ㄐㄧㄥˋ　ㄔㄨㄥˊ　ㄩㄢˊ",
-    "definition": "破成兩半的鏡子再次復合。指南朝陳徐德言與妻樂昌公主於戰亂離散時各執半鏡，作為他日相見的信物，後果因此得以相聚。典出唐．孟棨《本事詩．情感》。後用「破鏡重圓」比喻夫妻離散或感情決裂後重新團圓合好。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=51",
-    "image": "images/51.webp"
-  },
-  {
-    "id": "52",
-    "entryId": "182",
-    "text": "因噎廢食",
-    "zhuyin": "ㄧㄣ　ㄧㄝ　ㄈㄟˋ　ㄕˊ",
-    "definition": "「因噎廢食」之「噎」，典源作「饐」。「饐」同「噎」。因為怕噎死，而不再吃東西。比喻曾經出過差錯，唯恐再錯而不去做該做的事。語本《呂氏春秋．孟秋紀．蕩兵》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=182",
-    "image": "images/52.webp"
-  },
-  {
-    "id": "53",
-    "entryId": "3",
-    "text": "一丘之貉",
-    "zhuyin": "ㄧ　ㄑㄧㄡ　ㄓ　ㄏㄜˊ　（變）　ㄧˋ　ㄑㄧㄡ　ㄓ　ㄏㄜˊ",
-    "definition": "貉，音ㄏㄜˊ，一種形似狐狸的野獸。「一丘之貉」指出自同一山丘上的貉。比喻彼此同樣低劣，並無差異。語出《漢書．卷六六．公孫劉田王楊蔡陳鄭傳．楊敞》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=3",
-    "image": "images/53.webp"
-  },
-  {
-    "id": "54",
-    "entryId": "7",
-    "text": "水落石出",
-    "zhuyin": "ㄕㄨㄟˇ　ㄌㄨㄛˋ　ㄕˊ　ㄔㄨ",
-    "definition": "冬季水位下降，使石頭顯露出來。形容水枯季節的自然景色。※語或出宋．歐陽修〈醉翁亭記〉。後用「水落石出」比喻事情經過澄清而後真相大白。\r\n△「水清石見」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=7",
-    "image": "images/54.webp"
-  },
-  {
-    "id": "55",
-    "entryId": "92",
-    "text": "閉門造車",
-    "zhuyin": "ㄅㄧˋ　ㄇㄣˊ　ㄗㄠˋ　ㄐㄩ",
-    "definition": "關起門來，按照一定的規格在家裡造車。比喻依循著一定的原則行事。＃語出《祖堂集．卷二〇．五冠山瑞雲寺和尚》。後用「閉門造車」比喻凡事只憑主觀辦事，不問是否切合實際。\r\n△「閉門造車，出門合轍」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=92",
-    "image": "images/55.webp"
-  },
-  {
-    "id": "56",
-    "entryId": "139",
-    "text": "過河拆橋",
-    "zhuyin": "ㄍㄨㄛˋ　ㄏㄜˊ　ㄔㄞ　ㄑㄧㄠˊ",
-    "definition": "渡過了河就把橋拆掉。比喻不念舊情，忘恩負義。語出《元史．卷一四二．徹里帖木兒列傳》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=139",
-    "image": "images/56.webp"
+    "image": "images/20.webp",
+    "level": 6
   },
   {
     "id": "57",
@@ -510,34 +66,38 @@
     "zhuyin": "ㄎㄞ　ㄇㄣˊ　ㄐㄧㄢˋ　ㄕㄢ",
     "definition": "一開門就見到對門的山巒。比喻說話或寫文章直接了當，一開始就進入正題。※語或出宋．嚴羽《滄浪詩話．詩評》。\r\n△「開宗明義」",
     "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=170",
-    "image": "images/57.webp"
+    "image": "images/57.webp",
+    "level": 7
   },
   {
-    "id": "58",
-    "entryId": "403",
-    "text": "杯盤狼藉",
-    "zhuyin": "ㄅㄟ　ㄆㄢˊ　ㄌㄤˊ　ㄐㄧˊ",
-    "definition": "狼藉，凌亂的樣子。「杯盤狼藉」形容宴飲進行或結束時，杯盤散亂的情形。語出《史記．卷一二六．滑稽列傳．淳于髡》。",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=403",
-    "image": "images/58.webp"
+    "id": "54",
+    "entryId": "7",
+    "text": "水落石出",
+    "zhuyin": "ㄕㄨㄟˇ　ㄌㄨㄛˋ　ㄕˊ　ㄔㄨ",
+    "definition": "冬季水位下降，使石頭顯露出來。形容水枯季節的自然景色。※語或出宋．歐陽修〈醉翁亭記〉。後用「水落石出」比喻事情經過澄清而後真相大白。\r\n△「水清石見」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=7",
+    "image": "images/54.webp",
+    "level": 8
   },
   {
-    "id": "59",
-    "entryId": "647",
-    "text": "呆若木雞",
-    "zhuyin": "ㄉㄞ　ㄖㄨㄛˋ　ㄇㄨˋ　ㄐㄧ",
-    "definition": "木雞，木頭製成的雞，任何情況下皆紋風不動，比喻修養深厚、態度沈穩。語本《莊子．達生》。後用「呆若木雞」形容愚笨或受驚嚇而發愣的樣子。\r\r\n△「木雞養到」、「目瞪口呆」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=647",
-    "image": "images/59.webp"
+    "id": "22",
+    "entryId": "1555",
+    "text": "一箭雙鵰",
+    "zhuyin": "ㄧ　ㄐㄧㄢˋ　ㄕㄨㄤ　ㄉㄧㄠ　（變）　ㄧˊ　ㄐㄧㄢˋ　ㄕㄨㄤ　ㄉㄧㄠ",
+    "definition": "一箭射中兩鵰。指射箭技術高超。＃典出《北史．卷二二．長孫道生列傳》。後用「一箭雙鵰」比喻一次舉動，可以同時達成兩個目標。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1555",
+    "image": "images/22.webp",
+    "level": 9
   },
   {
-    "id": "60",
-    "entryId": "699",
-    "text": "斬草除根",
-    "zhuyin": "ㄓㄢˇ　ㄘㄠˇ　ㄔㄨˊ　ㄍㄣ",
-    "definition": "將雜草連根拔除。比喻除去禍根，不留後患。語本《左傳．隱公六年》。\r\n△「除惡務盡」、「趕盡殺絕」",
-    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=699",
-    "image": "images/60.webp"
+    "id": "19",
+    "entryId": "683",
+    "text": "三人成虎",
+    "zhuyin": "ㄙㄢ　ㄖㄣˊ　ㄔㄥˊ　ㄏㄨˇ",
+    "definition": "連續三人說街上出現老虎，就使人相信街上真有老虎。比喻謠言再三重複，亦能使人信以為真。＃典出《戰國策．魏策二》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=683",
+    "image": "images/19.webp",
+    "level": 10
   },
   {
     "id": "61",
@@ -546,7 +106,198 @@
     "zhuyin": "ㄇㄨˋ　ㄧˇ　ㄔㄥˊ　ㄓㄡ",
     "definition": "木材已經做成船隻。比喻已成事實，無法改變。※語或出《野叟曝言》第九回。\r\n△「生米煮成熟飯」",
     "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=854",
-    "image": "images/61.webp"
+    "image": "images/61.webp",
+    "level": 11
+  },
+  {
+    "id": "12",
+    "entryId": "89",
+    "text": "自相矛盾",
+    "zhuyin": "ㄗˋ　ㄒㄧㄤ　ㄇㄠˊ　ㄉㄨㄣˋ",
+    "definition": "比喻言語或行事前後無法呼應，互相牴觸。◎典出《韓非子．難一》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=89",
+    "image": "images/12.webp",
+    "level": 12
+  },
+  {
+    "id": "23",
+    "entryId": "70",
+    "text": "騎虎難下",
+    "zhuyin": "ㄑㄧˊ　ㄏㄨˇ　ㄋㄢˊ　ㄒㄧㄚˋ",
+    "definition": "騎著老虎，害怕被咬而不敢下來。比喻事情迫於情勢，無法中止，只好繼續做下去。＃語本南朝宋．何法盛〈晉中興書〉。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=70",
+    "image": "images/23.webp",
+    "level": 13
+  },
+  {
+    "id": "03",
+    "entryId": "267",
+    "text": "愚公移山",
+    "zhuyin": "ㄩˊ　ㄍㄨㄥ　ㄧˊ　ㄕㄢ",
+    "definition": "傳說北山愚公苦於家門前有太形、王屋二山阻攔出路，因而率領子孫挖掘土石，決心鏟平二山。典出《列子．湯問》。後用「愚公移山」比喻努力不懈，終能達成目標。或比喻效率不佳。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=267",
+    "image": "images/03.webp",
+    "level": 14
+  },
+  {
+    "id": "08",
+    "entryId": "2",
+    "text": "掩耳盜鈴",
+    "zhuyin": "ㄧㄢˇ　ㄦˇ　ㄉㄠˋ　ㄌㄧㄥˊ",
+    "definition": "「掩耳盜鈴」之「鈴」，典源作「鍾」。「鍾」同「鐘」。小偷盜鐘時，怕鐘所發出的聲音會引他人前來搶奪，因而急忙掩住自己的耳朵。典出《呂氏春秋．不苟論．自知》。後用「掩耳盜鈴」比喻妄想瞞騙他人，結果卻只是欺騙自己而已。\r\r\n△「自欺欺人」。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=2",
+    "image": "images/08.webp",
+    "level": 15
+  },
+  {
+    "id": "09",
+    "entryId": "382",
+    "text": "畫龍點睛",
+    "zhuyin": "ㄏㄨㄚˋ　ㄌㄨㄥˊ　ㄉㄧㄢˇ　ㄐㄧㄥ",
+    "definition": "畫了龍後，為其點上眼睛，龍便乘雲飛去。比喻繪畫、作文時在最重要之處加上一筆，使全體更加生動傳神。＃典出晉．王嘉《拾遺記．卷四．秦始皇》。後亦用「畫龍點睛」比喻做事能握要點，讓整件事更加圓滿。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=382",
+    "image": "images/09.webp",
+    "level": 16
+  },
+  {
+    "id": "14",
+    "entryId": "9",
+    "text": "胸有成竹",
+    "zhuyin": "ㄒㄩㄥ　ㄧㄡˇ　ㄔㄥˊ　ㄓㄨˊ",
+    "definition": "指畫竹之前，心中早已有了竹子的完整形象。＃語本宋．蘇軾〈文與可畫篔簹（ㄩㄣˊ　ㄉㄤ）谷偃竹記〉。後用「胸有成竹」比喻處事有定見。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=9",
+    "image": "images/14.webp",
+    "level": 17
+  },
+  {
+    "id": "36",
+    "entryId": "426",
+    "text": "守口如瓶",
+    "zhuyin": "ㄕㄡˇ　ㄎㄡˇ　ㄖㄨˊ　ㄆㄧㄥˊ",
+    "definition": "嘴像瓶口一樣封得嚴緊。語出《法苑珠林．卷四七．懲過篇．引證部》。後用「守口如瓶」比喻嚴守祕密。\r\n△「防意如城」、「諱莫如深」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=426",
+    "image": "images/36.webp",
+    "level": 18
+  },
+  {
+    "id": "30",
+    "entryId": "119",
+    "text": "杯水車薪",
+    "zhuyin": "ㄅㄟ　ㄕㄨㄟˇ　ㄐㄩ　ㄒㄧㄣ",
+    "definition": "以一杯水去撲滅一車木柴所燃起的火。比喻力量太小，無濟於事。＃語本《孟子．告子上》。\r\n△「無濟於事」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=119",
+    "image": "images/30.webp",
+    "level": 19
+  },
+  {
+    "id": "34",
+    "entryId": "129",
+    "text": "虎頭蛇尾",
+    "zhuyin": "ㄏㄨˇ　ㄊㄡˊ　ㄕㄜˊ　ㄨㄟˇ",
+    "definition": "虎頭形大，蛇尾體小。做事起初聲勢浩大，後來卻無聲息。比喻做事有始無終。※語或出元．康進之《李逵負荊》第二折。\r\n△「有始無終」、「龍頭蛇尾」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=129",
+    "image": "images/34.webp",
+    "level": 20
+  },
+  {
+    "id": "43",
+    "entryId": "1211",
+    "text": "如虎添翼",
+    "zhuyin": "ㄖㄨˊ　ㄏㄨˇ　ㄊㄧㄢ　ㄧˋ",
+    "definition": "猛虎生出雙翅。比喻強有力者又增添生力軍，使之更強。語本三國蜀．諸葛亮《將苑．兵權》。\r\r\n△「為虎傅翼」、「錦上添花」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1211",
+    "image": "images/43.webp",
+    "level": 21
+  },
+  {
+    "id": "56",
+    "entryId": "139",
+    "text": "過河拆橋",
+    "zhuyin": "ㄍㄨㄛˋ　ㄏㄜˊ　ㄔㄞ　ㄑㄧㄠˊ",
+    "definition": "渡過了河就把橋拆掉。比喻不念舊情，忘恩負義。語出《元史．卷一四二．徹里帖木兒列傳》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=139",
+    "image": "images/56.webp",
+    "level": 22
+  },
+  {
+    "id": "41",
+    "entryId": "50",
+    "text": "紙上談兵",
+    "zhuyin": "ㄓˇ　ㄕㄤˋ　ㄊㄢˊ　ㄅㄧㄥ",
+    "definition": "在文字上談論用兵的策略。典出《史記．卷八一．廉頗藺相如列傳．趙奢》。後用「紙上談兵」比喻不切實際的議論。\r\r\n△「紙上空談」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=50",
+    "image": "images/41.webp",
+    "level": 23
+  },
+  {
+    "id": "27",
+    "entryId": "277",
+    "text": "對症下藥",
+    "zhuyin": "ㄉㄨㄟˋ　ㄓㄥˋ　ㄒㄧㄚˋ　ㄧㄠˋ",
+    "definition": "指針對病症開方用藥。比喻針對癥結所在，做有效的處理。※語或本《朱子語類．卷四一．論語．顏淵篇上》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=277",
+    "image": "images/27.webp",
+    "level": 24
+  },
+  {
+    "id": "40",
+    "entryId": "20",
+    "text": "草木皆兵",
+    "zhuyin": "ㄘㄠˇ　ㄇㄨˋ　ㄐㄧㄝ　ㄅㄧㄥ",
+    "definition": "見到風吹草動，都以為是敵兵。語本《晉書．卷一一四．苻堅載記下》。後用「草木皆兵」形容疑神疑鬼、驚恐不安。\r\r\n△「杯弓蛇影」、「風聲鶴唳」、「風聲鶴唳，草木皆兵」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=20",
+    "image": "images/40.webp",
+    "level": 25
+  },
+  {
+    "id": "51",
+    "entryId": "51",
+    "text": "破鏡重圓",
+    "zhuyin": "ㄆㄛˋ　ㄐㄧㄥˋ　ㄔㄨㄥˊ　ㄩㄢˊ",
+    "definition": "破成兩半的鏡子再次復合。指南朝陳徐德言與妻樂昌公主於戰亂離散時各執半鏡，作為他日相見的信物，後果因此得以相聚。典出唐．孟棨《本事詩．情感》。後用「破鏡重圓」比喻夫妻離散或感情決裂後重新團圓合好。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=51",
+    "image": "images/51.webp",
+    "level": 26
+  },
+  {
+    "id": "24",
+    "entryId": "154",
+    "text": "抱薪救火",
+    "zhuyin": "ㄅㄠˋ　ㄒㄧㄣ　ㄐㄧㄡˋ　ㄏㄨㄛˇ",
+    "definition": "抱著木柴去救火，比喻處理事情的方法錯誤，既無法達成目的，反而情勢更為惡劣。比喻用錯方法，而致禍害加深。＃語出《戰國策．魏策三》。\r\r\n△「潑油救火」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=154",
+    "image": "images/24.webp",
+    "level": 27
+  },
+  {
+    "id": "21",
+    "entryId": "1008",
+    "text": "磨杵成針",
+    "zhuyin": "ㄇㄛˊ　ㄔㄨˇ　ㄔㄥˊ　ㄓㄣ",
+    "definition": "杵，舂米、擣藥時用的棒槌。「磨杵成針」指把鐵棒磨成針。典出宋．祝穆《方輿勝覽．卷五三．磨鍼溪》。後用「磨杵成針」比喻只要有恆心，努力去做，無論多麼困難的事，都可以成功。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1008",
+    "image": "images/21.webp",
+    "level": 28
+  },
+  {
+    "id": "55",
+    "entryId": "92",
+    "text": "閉門造車",
+    "zhuyin": "ㄅㄧˋ　ㄇㄣˊ　ㄗㄠˋ　ㄐㄩ",
+    "definition": "關起門來，按照一定的規格在家裡造車。比喻依循著一定的原則行事。＃語出《祖堂集．卷二〇．五冠山瑞雲寺和尚》。後用「閉門造車」比喻凡事只憑主觀辦事，不問是否切合實際。\r\n△「閉門造車，出門合轍」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=92",
+    "image": "images/55.webp",
+    "level": 29
+  },
+  {
+    "id": "60",
+    "entryId": "699",
+    "text": "斬草除根",
+    "zhuyin": "ㄓㄢˇ　ㄘㄠˇ　ㄔㄨˊ　ㄍㄣ",
+    "definition": "將雜草連根拔除。比喻除去禍根，不留後患。語本《左傳．隱公六年》。\r\n△「除惡務盡」、「趕盡殺絕」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=699",
+    "image": "images/60.webp",
+    "level": 30
   },
   {
     "id": "62",
@@ -555,7 +306,8 @@
     "zhuyin": "ㄌㄡˋ　ㄨㄤˇ　ㄓ　ㄩˊ",
     "definition": "從網眼中逃出去的魚，比喻僥倖逃脫法網的人。語本《史記．卷一二二．酷吏列傳．序》。後亦用「漏網之魚」比喻驚慌逃竄的人。\r\n△「破觚為圜」、「斲雕為樸」",
     "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1022",
-    "image": "images/62.webp"
+    "image": "images/62.webp",
+    "level": 31
   },
   {
     "id": "63",
@@ -564,6 +316,317 @@
     "zhuyin": "ㄉㄧㄝˊ　ㄔㄨㄤˊ　ㄐㄧㄚˋ　ㄨ",
     "definition": "床上疊床，屋下架屋。比喻重複模仿，無所創新。語本北齊．顏之推《顏氏家訓．序致》。後多用「疊床架屋」比喻重複累贅。\r\n△「床上安床」、「屋下架屋」",
     "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1042",
-    "image": "images/63.webp"
+    "image": "images/63.webp",
+    "level": 32
+  },
+  {
+    "id": "58",
+    "entryId": "403",
+    "text": "杯盤狼藉",
+    "zhuyin": "ㄅㄟ　ㄆㄢˊ　ㄌㄤˊ　ㄐㄧˊ",
+    "definition": "狼藉，凌亂的樣子。「杯盤狼藉」形容宴飲進行或結束時，杯盤散亂的情形。語出《史記．卷一二六．滑稽列傳．淳于髡》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=403",
+    "image": "images/58.webp",
+    "level": 33
+  },
+  {
+    "id": "59",
+    "entryId": "647",
+    "text": "呆若木雞",
+    "zhuyin": "ㄉㄞ　ㄖㄨㄛˋ　ㄇㄨˋ　ㄐㄧ",
+    "definition": "木雞，木頭製成的雞，任何情況下皆紋風不動，比喻修養深厚、態度沈穩。語本《莊子．達生》。後用「呆若木雞」形容愚笨或受驚嚇而發愣的樣子。\r\r\n△「木雞養到」、「目瞪口呆」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=647",
+    "image": "images/59.webp",
+    "level": 34
+  },
+  {
+    "id": "45",
+    "entryId": "366",
+    "text": "聞雞起舞",
+    "zhuyin": "ㄨㄣˊ　ㄐㄧ　ㄑㄧˇ　ㄨˇ",
+    "definition": "一聽到雞啼聲，立即起床操練武藝。典出《晉書．卷六二．祖逖列傳》。後用「聞雞起舞」比喻把握時機，及時奮起行動。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=366",
+    "image": "images/45.webp",
+    "level": 35
+  },
+  {
+    "id": "42",
+    "entryId": "46",
+    "text": "負荊請罪",
+    "zhuyin": "ㄈㄨˋ　ㄐㄧㄥ　ㄑㄧㄥˇ　ㄗㄨㄟˋ",
+    "definition": "背著荊條，前往對方居所自請責罰。典出《史記．卷八一．廉頗藺相如列傳》。後用「負荊請罪」比喻主動向對方承認錯誤，請求責罰和原諒。\r\n△「刎頸之交」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=46",
+    "image": "images/42.webp",
+    "level": 36
+  },
+  {
+    "id": "39",
+    "entryId": "291",
+    "text": "毛遂自薦",
+    "zhuyin": "ㄇㄠˊ　ㄙㄨㄟˋ　ㄗˋ　ㄐㄧㄢˋ",
+    "definition": "戰國時，平原君之門下食客毛遂自薦跟隨前往楚國遊說。典出《史記．卷七六．平原君虞卿列傳．平原君》。後用「毛遂自薦」比喻自告奮勇，自我推薦。\r\n△「自告奮勇」、「脫穎而出」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=291",
+    "image": "images/39.webp",
+    "level": 37
+  },
+  {
+    "id": "37",
+    "entryId": "11",
+    "text": "指鹿為馬",
+    "zhuyin": "ㄓˇ　ㄌㄨˋ　ㄨㄟˊ　ㄇㄚˇ",
+    "definition": "將鹿指稱是馬，藉以展現自己的威權。比喻人刻意顛倒是非。＃典出漢．陸賈《新語．辨惑》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=11",
+    "image": "images/37.webp",
+    "level": 38
+  },
+  {
+    "id": "07",
+    "entryId": "320",
+    "text": "盲人摸象",
+    "zhuyin": "ㄇㄤˊ　ㄖㄣˊ　ㄇㄛ　ㄒㄧㄤˋ",
+    "definition": "佛經故事中，以盲者各自所摸大象身體的不同部位來形容象，比喻以偏概全，未能洞明真相。典出《大般涅槃經》卷三〇。\r\r\n△「眾盲模象」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=320",
+    "image": "images/07.webp",
+    "level": 39
+  },
+  {
+    "id": "31",
+    "entryId": "1096",
+    "text": "螳螂捕蟬",
+    "zhuyin": "ㄊㄤˊ　ㄌㄤˊ　ㄅㄨˇ　ㄔㄢˊ",
+    "definition": "螳螂只顧著捕蟬，不知有大鳥在身後正要啄食牠。＃典出《莊子．山木》。後用「螳螂捕蟬」比喻眼光短淺，只貪圖眼前的利益而忽略背後隱藏的危險。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1096",
+    "image": "images/31.webp",
+    "level": 40
+  },
+  {
+    "id": "33",
+    "entryId": "1471",
+    "text": "鷸蚌相爭",
+    "zhuyin": "ㄩˋ　ㄅㄤˋ　ㄒㄧㄤ　ㄓㄥ",
+    "definition": "比喻雙方爭執不相讓，必會造成兩敗俱傷，讓第三者獲得利益。典出《戰國策．燕策二》。\r\n△「漁人得利」、「鷸蚌相持，漁人得利」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1471",
+    "image": "images/33.webp",
+    "level": 41
+  },
+  {
+    "id": "29",
+    "entryId": "17",
+    "text": "驚弓之鳥",
+    "zhuyin": "ㄐㄧㄥ　ㄍㄨㄥ　ㄓ　ㄋㄧㄠˇ",
+    "definition": "曾受過箭傷，一聽到弓弦聲就會驚懼的鳥。比喻曾受打擊或驚嚇，心有餘悸，稍有動靜就害怕的人。典出《戰國策．楚策四》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=17",
+    "image": "images/29.webp",
+    "level": 42
+  },
+  {
+    "id": "32",
+    "entryId": "37",
+    "text": "杞人憂天",
+    "zhuyin": "ㄑㄧˇ　ㄖㄣˊ　ㄧㄡ　ㄊㄧㄢ",
+    "definition": "古時杞國有個人，因為擔心天會塌下來而憂慮不安。典出《列子．天瑞》。後用「杞人憂天」比喻缺乏根據且不必要的憂慮。\r\n△「庸人自擾」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=37",
+    "image": "images/32.webp",
+    "level": 43
+  },
+  {
+    "id": "05",
+    "entryId": "29",
+    "text": "夜郎自大",
+    "zhuyin": "ㄧㄝˋ　ㄌㄤˊ　ㄗˋ　ㄉㄚˋ",
+    "definition": "夜郎，漢代西南邊境的一個小國。「夜郎自大」指夜郎國王妄自尊大。＃典出《史記．卷一一六．西南夷列傳》。後用「夜郎自大」比喻人見識短淺，狂妄自大。\r\n△「妄自尊大」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=29",
+    "image": "images/05.webp",
+    "level": 44
+  },
+  {
+    "id": "50",
+    "entryId": "176",
+    "text": "東施效顰",
+    "zhuyin": "ㄉㄨㄥ　ㄕ　ㄒㄧㄠˋ　ㄆㄧㄣˊ",
+    "definition": "春秋越國醜女東施模仿美女西施捧心皺眉，然卻更見其醜。比喻盲目胡亂地模仿他人，結果卻適得其反。典出《莊子．天運》。\r\r\n△「邯鄲學步」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=176",
+    "image": "images/50.webp",
+    "level": 45
+  },
+  {
+    "id": "35",
+    "entryId": "68",
+    "text": "吹毛求疵",
+    "zhuyin": "ㄔㄨㄟ　ㄇㄠˊ　ㄑㄧㄡˊ　ㄘ",
+    "definition": "吹開細毛，仔細尋找皮上的小毛病。比喻刻意挑剔過失或缺點。＃語本《韓非子．大體》。\r\n△「求全責備」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=68",
+    "image": "images/35.webp",
+    "level": 46
+  },
+  {
+    "id": "47",
+    "entryId": "240",
+    "text": "臨渴掘井",
+    "zhuyin": "ㄌㄧㄣˊ　ㄎㄜˇ　ㄐㄩㄝˊ　ㄐㄧㄥˇ",
+    "definition": "等到口渴時才挖井取水。比喻事到臨頭才著手準備，為時已晚。＃語本《黃帝內經素問．卷一．四氣調神大論》。\r\n△「臨陣磨槍」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=240",
+    "image": "images/47.webp",
+    "level": 47
+  },
+  {
+    "id": "48",
+    "entryId": "388",
+    "text": "張冠李戴",
+    "zhuyin": "ㄓㄤ　ㄍㄨㄢ　ㄌㄧˇ　ㄉㄞˋ",
+    "definition": "把姓張的帽子誤戴到姓李的頭上。＃語本宋．錢希言《戲瑕．卷三．張公喫酒李公醉》。後用「張冠李戴」比喻認錯對象或弄錯事情。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=388",
+    "image": "images/48.webp",
+    "level": 48
+  },
+  {
+    "id": "11",
+    "entryId": "56",
+    "text": "揠苗助長",
+    "zhuyin": "ㄧㄚˋ　ㄇㄧㄠˊ　ㄓㄨˋ　ㄓㄤˇ",
+    "definition": "揠，拔起。「揠苗助長」指拔苗以助其成長，反而讓苗枯死了。比喻使用不當的手段以求速成，結果不但無益，反而有害。典出《孟子．公孫丑上》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=56",
+    "image": "images/11.webp",
+    "level": 49
+  },
+  {
+    "id": "06",
+    "entryId": "350",
+    "text": "魚目混珠",
+    "zhuyin": "ㄩˊ　ㄇㄨˋ　ㄏㄨㄣˋ　ㄓㄨ",
+    "definition": "以魚的眼珠混充珍珠。比喻以假亂真。＃語本《韓詩外傳》。\r\n△「濫竽充數」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=350",
+    "image": "images/06.webp",
+    "level": 50
+  },
+  {
+    "id": "52",
+    "entryId": "182",
+    "text": "因噎廢食",
+    "zhuyin": "ㄧㄣ　ㄧㄝ　ㄈㄟˋ　ㄕˊ",
+    "definition": "「因噎廢食」之「噎」，典源作「饐」。「饐」同「噎」。因為怕噎死，而不再吃東西。比喻曾經出過差錯，唯恐再錯而不去做該做的事。語本《呂氏春秋．孟秋紀．蕩兵》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=182",
+    "image": "images/52.webp",
+    "level": 51
+  },
+  {
+    "id": "16",
+    "entryId": "1195",
+    "text": "精衛填海",
+    "zhuyin": "ㄐㄧㄥ　ㄨㄟˋ　ㄊㄧㄢˊ　ㄏㄞˇ",
+    "definition": "本指炎帝幼女女娃溺死東海，化為精衛鳥，憤而銜木石以填東海的故事。典出《山海經．北山經》。後用「精衛填海」比喻心懷冤憤，立志報仇。亦比喻意志堅定，不懼艱苦。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1195",
+    "image": "images/16.webp",
+    "level": 52
+  },
+  {
+    "id": "26",
+    "entryId": "486",
+    "text": "葉公好龍",
+    "zhuyin": "ㄕㄜˋ　ㄍㄨㄥ　ㄏㄠˋ　ㄌㄨㄥˊ",
+    "definition": "指古人葉公以喜歡龍聞名，但真龍下凡到他家，他卻被嚇得面無人色。比喻所好似是而非，以致表裡不一，有名無實。＃典出《莊子》逸文。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=486",
+    "image": "images/26.webp",
+    "level": 53
+  },
+  {
+    "id": "25",
+    "entryId": "642",
+    "text": "作繭自縛",
+    "zhuyin": "ㄗㄨㄛˋ　ㄐㄧㄢˇ　ㄗˋ　ㄈㄨˊ",
+    "definition": "蠶吐絲結繭，將自己包裹於內。語本《景德傳燈錄．卷二九．誌公和尚．十四科頌．善惡不二》。後用「作繭自縛」比喻人做某事，反而使自己陷入困境。\r\n△「作法自斃」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=642",
+    "image": "images/25.webp",
+    "level": 54
+  },
+  {
+    "id": "53",
+    "entryId": "3",
+    "text": "一丘之貉",
+    "zhuyin": "ㄧ　ㄑㄧㄡ　ㄓ　ㄏㄜˊ　（變）　ㄧˋ　ㄑㄧㄡ　ㄓ　ㄏㄜˊ",
+    "definition": "貉，音ㄏㄜˊ，一種形似狐狸的野獸。「一丘之貉」指出自同一山丘上的貉。比喻彼此同樣低劣，並無差異。語出《漢書．卷六六．公孫劉田王楊蔡陳鄭傳．楊敞》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=3",
+    "image": "images/53.webp",
+    "level": 55
+  },
+  {
+    "id": "44",
+    "entryId": "806",
+    "text": "圖窮匕見",
+    "zhuyin": "ㄊㄨˊ　ㄑㄩㄥˊ　ㄅㄧˇ　ㄒㄧㄢˋ",
+    "definition": "見，音ㄒㄧㄢˋ，顯露。「圖窮匕見」指戰國時荊軻欲刺秦始皇，藏匕首於地圖中，地圖打開至盡頭時，露出匕首。＃典出《戰國策．燕策三》。後用「圖窮匕見」比喻事情發展到最後，形跡敗露，現出真相。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=806",
+    "image": "images/44.webp",
+    "level": 56
+  },
+  {
+    "id": "49",
+    "entryId": "356",
+    "text": "黔驢技窮",
+    "zhuyin": "ㄑㄧㄢˊ　ㄌㄩˊ　ㄐㄧˋ　ㄑㄩㄥˊ",
+    "definition": "老虎了解驢子再無其他技能後，立刻撲上去吃了牠。比喻人拙劣的技能已經用完，再也無計可施了。典出唐．柳宗元〈三戒．黔之驢〉。\r\r\n△「龐然大物」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=356",
+    "image": "images/49.webp",
+    "level": 57
+  },
+  {
+    "id": "46",
+    "entryId": "873",
+    "text": "削足適履",
+    "zhuyin": "ㄒㄩㄝˋ　ㄗㄨˊ　ㄕˋ　ㄌㄩˇ",
+    "definition": "鞋小腳大，故將腳削小以適合鞋的尺寸。比喻拘泥成例，勉強遷就，而不知變通。語出《淮南子．說林》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=873",
+    "image": "images/46.webp",
+    "level": 58
+  },
+  {
+    "id": "10",
+    "entryId": "71",
+    "text": "投鼠忌器",
+    "zhuyin": "ㄊㄡˊ　ㄕㄨˇ　ㄐㄧˋ　ㄑㄧˋ",
+    "definition": "想投擊老鼠，卻怕擊中老鼠身旁的器物而不敢下手。比喻想要除害，但因有所顧忌而不敢下手。語出《漢書．卷四八．賈誼傳》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=71",
+    "image": "images/10.webp",
+    "level": 59
+  },
+  {
+    "id": "18",
+    "entryId": "158",
+    "text": "按圖索驥",
+    "zhuyin": "ㄢˋ　ㄊㄨˊ　ㄙㄨㄛˇ　ㄐㄧˋ",
+    "definition": "按照前人所畫的圖象，去尋求當代的良馬。比喻做事拘泥成規，呆板不知變通。語本《漢書．卷六七．楊胡米梅云傳．梅福》。後亦用「按圖索驥」比喻按照所掌握的線索辦事。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=158",
+    "image": "images/18.webp",
+    "level": 60
+  },
+  {
+    "id": "13",
+    "entryId": "54",
+    "text": "濫竽充數",
+    "zhuyin": "ㄌㄢˋ　ㄩˊ　ㄔㄨㄥ　ㄕㄨˋ",
+    "definition": "竽，古代一種吹奏樂器。「濫竽充數」意謂不會吹竽的人，混雜於眾多樂工中湊數。典出《韓非子．內儲說上》。後用「濫竽充數」比喻沒有真才實學的人，混在行家中充數。亦用於比喻拿不好的東西充場面。亦用於自謙，比喻自己才德不足。\r\r\n△「魚目混珠」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=54",
+    "image": "images/13.webp",
+    "level": 61
+  },
+  {
+    "id": "38",
+    "entryId": "4",
+    "text": "囫圇吞棗",
+    "zhuyin": "ㄏㄨˊ　ㄌㄨㄣˊ　ㄊㄨㄣ　ㄗㄠˇ",
+    "definition": "「囫圇吞棗」之「囫圇」，典源作「渾崙」。「渾崙」同「囫圇」。囫圇，整個。「囫圇吞棗」指吃棗子時不加咀嚼，把整個都吞下去。＃語本《佛果圜悟禪師碧巖錄．卷三．趙州大蘿蔔頭》。後用「囫圇吞棗」比喻理解事物籠統含糊，或為學不求甚解。\r\n△「生吞活剝」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=4",
+    "image": "images/38.webp",
+    "level": 62
+  },
+  {
+    "id": "28",
+    "entryId": "365",
+    "text": "請君入甕",
+    "zhuyin": "ㄑㄧㄥˇ　ㄐㄩㄣ　ㄖㄨˋ　ㄨㄥˋ",
+    "definition": "指唐代酷吏來俊臣用周興自己想的方法刑求他，要周興進到以火燒熱的大甕裡。＃典出唐．張鷟《朝野僉載》。後用「請君入甕」比喻以其人之法，還治其人之身。亦用於比喻使人陷入已設計好的圈套。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=365",
+    "image": "images/28.webp",
+    "level": 63
   }
 ]
