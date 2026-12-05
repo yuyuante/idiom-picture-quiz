@@ -2,6 +2,7 @@ import { CONFIG } from './config';
 import { shuffle } from './rng';
 import { similarChars } from './similar-chars';
 import { variantChars } from './variant-chars';
+import { alternativeFormChars } from './alternative-forms';
 import type { Idiom, Tile } from './types';
 
 export function buildTiles(idiom: Idiom, catalog: readonly Idiom[]): Tile[] {
@@ -9,7 +10,7 @@ export function buildTiles(idiom: Idiom, catalog: readonly Idiom[]): Tile[] {
   if (answer.length !== CONFIG.answerLength || new Set(answer).size !== CONFIG.answerLength) {
     throw new Error('答案必須包含四個不重複的字');
   }
-  const excluded = new Set([...answer, ...answer.flatMap(char => variantChars[char] ?? [])]);
+  const excluded = new Set([...answer, ...answer.flatMap(char => variantChars[char] ?? []), ...(alternativeFormChars[idiom.text] ?? [])]);
   const nearby = answer.flatMap(char => {
     if ((similarChars[char]?.length ?? 0) < 2) throw new Error(`尚未編寫「${char}」的形近字與義近字`);
     return similarChars[char];

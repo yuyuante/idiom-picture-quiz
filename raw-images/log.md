@@ -337,7 +337,7 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 - 工具：Codex 內建 image_generation（codex exec 逐張呼叫）；提示詞取自 prompts/image-prompts.md「第 8 階段新增」。a、b 各 1 次；67 因第 1 版牧羊人呈聖經風格（頭巾、長袍、彎杖），違反無西式元素，改提示詞後重生第 2 版，舊圖保留為 67-v1。55 第 1 版保留為 55-v1。
 - 結果：18 張成功（含 67 第 1 版 2 張），HTTP 429：0；額度不足：0；安全拒絕：0；重試：0。cp 後 sha256sum 比對皆相同。
-- 68 愛屋及烏尚待使用者確認新構圖，未生圖。
+- 68 愛屋及烏原待確認新構圖，使用者 2026-12-05 確認後已生圖，見下一節。
 
 | 檔名 | 複製時間（UTC） | SHA256 | 結果 |
 |---|---|---|---|
@@ -365,4 +365,10 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 - 使用者指定採用 55-b 的右格（木匠在落閂的工坊內造車，窗外見街景）。以 sharp 從 55-b.png（1774x887）裁切 left 902、top 8、寬高 868x868，存為 raw-images/55-c.png，SHA256：c622f59fdae6c0e04fbd42d00cfdb753dbcd4e130edb54456330613ffab2b629。
 - selection.json 的 55 改為 c；55-a、55-b 原圖保留。
+- 狀態：待審查。
+
+## 第 8 階段 68 愛屋及烏候選圖（待審查）
+
+- 工具與提示詞：Codex 內建 image_generation；提示詞為 prompts/image-prompts.md 68 第 2 版（2 格：男子愛女子，連帶愛屋上烏鴉）。a、b 各 1 次，皆成功，無 429、額度不足或安全拒絕；cp 後 sha256sum 比對相同。
+- 選圖（Claude）：68-b（色彩較清楚，烏鴉與穀碟明顯）。
 - 狀態：待審查。

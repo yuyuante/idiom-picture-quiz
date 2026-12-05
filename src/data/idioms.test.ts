@@ -9,6 +9,7 @@ import type { SourceIdiom } from '../../scripts/source-idioms';
 import { buildTiles, removalIndices } from '../game/tiles';
 import { similarChars } from '../game/similar-chars';
 import { variantChars } from '../game/variant-chars';
+import { alternativeFormChars } from '../game/alternative-forms';
 
 // 第 5 階段基準資料沒有關卡編號，回歸測試用 level 0 補齊型別。
 const legacy = <T extends object>(item: T) => ({ ...item, level: 0 });
@@ -55,6 +56,30 @@ describe('正式題庫', () => {
       expect(chars).toContain(answer);
       expect(chars).not.toContain(variant);
     }
+  });
+
+  it('替代說法排除表的題目都存在，且排除字不在該題字庫', () => {
+    expect(Object.keys(alternativeFormChars).length).toBeGreaterThan(0);
+    for (const [text, chars] of Object.entries(alternativeFormChars)) {
+      const idiom = idioms.find(item => item.text === text);
+      expect(idiom, text).toBeDefined();
+      const tiles = buildTiles(idiom!, idioms).map(tile => tile.char);
+      for (const char of chars) expect(tiles, `${text} 不得出現 ${char}`).not.toContain(char);
+    }
+  });
+
+  it('每題 24 字字庫都拼不出《成語典》任何其他四字詞目（含非主條）', () => {
+    const found: string[] = [];
+    for (const idiom of idioms) {
+      const chars = new Set(buildTiles(idiom, idioms).map(tile => tile.char));
+      for (const row of source) {
+        const letters = [...row.text];
+        if (letters.length === 4 && new Set(letters).size === 4 && row.text !== idiom.text && letters.every(char => chars.has(char))) {
+          found.push(`${idiom.text} => ${row.text}`);
+        }
+      }
+    }
+    expect(found).toEqual([]);
   });
 
   it('從其他成語補字也排除異體字，不能靠異體字湊足 24 字', () => {
