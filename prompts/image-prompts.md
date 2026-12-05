@@ -592,11 +592,11 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 ### 67 歧路亡羊
 
-構圖說明：單格。山坡上的路分成三條岔路，牧羊人持杖站在岔路口，困惑地張望；一隻羊的背影已走遠在其中一條岔路上。
+構圖說明（第 2 版，2026-12-05：第 1 版牧羊人像聖經風格，已淘汰，檔案保留為 67-v1）：單格。山坡上的路分成三條岔路，牧羊人持杖站在岔路口，困惑地張望；一隻羊的背影已走遠在其中一條岔路上。
 
 英文提示詞：
 
-Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A hillside path splits into three forks. A shepherd in simple ancient robes holding a staff stands at the fork, one hand shading his eyes and looking puzzled. Most of the flock stays near him, while one lone sheep is already far away walking down one of the three forks, clearly separated from the rest. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A hillside path splits into three forks. A Chinese shepherd in a woven straw hat and a plain short Han-style robe with his hair in a topknot, holding a plain wooden stick, stands at the fork, one hand shading his eyes and looking puzzled. Clearly East Asian ancient Chinese look: no turban, no head cloth, no biblical robe, no curved shepherd's crook. Most of the flock stays near him, while one lone sheep is already far away walking down one of the three forks, clearly separated from the rest. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
 
 ### 68 愛屋及烏
 
