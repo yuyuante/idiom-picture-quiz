@@ -65,3 +65,11 @@ Blocker 0、Major 1、Minor 1
 Minor：無。
 `git show 3a3d608` 退出碼 0；未重跑測試。
 Blocker 0、Major 0、Minor 0
+
+## 第 8 次（npm audit 以 overrides 修補，19baebb）
+
+無 Blocker／Major。[glob](https://github.com/advisories/GHSA-qxr8-q827-836c) 14.0.7、[minimatch](https://github.com/advisories/GHSA-c859-jr93-m5j4) 11.0.10 已修補，lock 無舊版。增1刪14改3合理；未見禁用來源，間接相依調整未違反直接相依清單。
+
+Minor：建置與離線測試涵蓋現行流程，未全面涵蓋跨版差異；唯讀 `node` 探測2項通過、0失敗，退出碼0。
+
+待審查。Blocker 0、Major 0、Minor 1
