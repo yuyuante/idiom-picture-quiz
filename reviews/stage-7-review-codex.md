@@ -20,3 +20,11 @@ HEAD：異體表藉含籍、形近表藉不含籍；依排除邏輯，第58題�
 Minor：狀態已更正。
 `git show --check HEAD`退出碼0。待審查。
 Blocker 0、Major 0、Minor 0
+
+## 第 3 次（題目排序：id 永久編號加 levelOrder，範圍 0f5eaa9..b92f4e8）
+
+待審查；未發現需列報問題。
+
+實跑唯讀 `node` 新舊版比較：63 題通過、0 失敗，退出碼 0；`git diff --check 0f5eaa9..b92f4e8` 無輸出，退出碼 0。未重跑 npm 測試。
+
+Blocker 0、Major 0、Minor 0
