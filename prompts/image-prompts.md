@@ -561,3 +561,79 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An absurd scene in an ancient Chinese courtyard. On the left, a single-story traditional house with a tiled roof has a second, smaller, complete house with its own walls, door, and tiled roof placed on the very top of its roof ridge; the lower roof tiles are clearly visible all around the small house, and a wooden ladder leans against the lower house. On the right, three identical plain wooden beds without guard rails or ladders are stacked straight up into a tall tower taller than a person. One bystander looks up with a puzzled face. It must not look like a two-story building and must not look like bunk beds; every layer is an independent complete object stacked on another. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+## 第 8 階段新增（具象第 2 批，2026-12-05 使用者核可「其餘依建議收」）
+
+狀態：待使用者確認構圖後交 Codex 生圖。題號 64 至 71 暫定。泰山壓卵與以卵投石是否收錄、閉門造車第 2 版構圖，待使用者決定。
+
+### 64 勢如破竹
+
+構圖說明：單格。工匠用厚刀劈向一根高竹的頂端，裂縫一路向下貫穿竹身，兩半向外彈開，竹葉飛散。不畫人受傷。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese craftsman in plain robes brings a broad cleaver down on the top of one tall green bamboo stalk. A clean split runs all the way down the whole stalk in one stroke, the two halves springing slightly apart, bamboo leaves flying. Make the long unbroken split the focus. No injuries. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 65 入木三分
+
+構圖說明：單格。大毛筆在厚木板上畫一道粗黑弧線，板邊剖面顯示墨汁深深滲入木紋。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A large calligraphy brush pulls one thick bold curved black stroke across a thick wooden board; the board's edge is shown as a clean cross-section where the black ink has soaked deep into the wood grain. The stroke is an abstract bold line, not a letter. No hands holding anything dangerous. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 66 門可羅雀
+
+構圖說明：單格。深宅大門緊閉，門前街道空蕩，幾隻麻雀在門階上啄食，一名僕人坐在門檻旁手持小網。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. The big closed red front gate of an ancient Chinese mansion, with a completely empty street in front. Several sparrows peck on the gate steps, and a bored servant sits at the threshold holding a small hand net, ready to throw it over the sparrows. No other visitors, no carts, no people. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 67 歧路亡羊
+
+構圖說明：單格。山坡上的路分成三條岔路，牧羊人持杖站在岔路口，困惑地張望；一隻羊的背影已走遠在其中一條岔路上。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A hillside path splits into three forks. A shepherd in simple ancient robes holding a staff stands at the fork, one hand shading his eyes and looking puzzled. Most of the flock stays near him, while one lone sheep is already far away walking down one of the three forks, clearly separated from the rest. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 68 愛屋及烏
+
+構圖說明：單格。男子慈愛地望著一間小屋，把穀粒撒給屋頂上的烏鴉，烏鴉低頭啄食。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A man in ancient Chinese robes looks warmly and fondly at a small tiled-roof house, then tenderly scatters grain up toward a black crow standing on the roof ridge. The crow bends down to peck. The man's affectionate smile is directed at the house and the crow equally. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 69 自投羅網
+
+構圖說明：單格。小鳥直直飛向攤開的大網，獵人坐在一旁，沒有追趕，神情放鬆。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A small bird flies straight and by itself into a wide hunting net stretched between two wooden poles. Nobody is chasing it. A hunter in ancient clothes sits relaxed to one side, calmly watching with a slight smile. Show the bird's own direct flight into the net. No harm shown. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 70 一葉知秋
+
+構圖說明：單格。綠意盎然的大樹上只有一片黃葉飄落，旁邊學者抬頭伸手接住，露出了然的微笑。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wide scene of a big tree full of fresh green summer leaves. Exactly one yellow leaf is falling from it. An ancient Chinese scholar looks up with a knowing smile and holds out a hand to catch that single leaf. Everything else in the scene stays summer-green so the single yellow leaf stands out. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 71 同舟共濟
+
+構圖說明：單格。湍急河面上，一艘船載著幾名穿不同顏色衣服的人，全員同向、同節奏划槳。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wooden boat on a rushing river carries four people in clothes of different colors, all paddling together in the same direction at the same moment, leaning the same way, while waves rise around the boat. The unity of the group is the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 55 閉門造車（第 2 版，待確認）
+
+構圖說明：2 格。左格：木匠走進工坊，親手關上厚重木門並落閂，門外街上有行人與車經過；右格：同一木匠獨自在關著門的工坊內造車（剖面），窗外可見熱鬧街景。強調「關起門來」與「外面世界」的對比。第 1 版（單格剖面圖）使用者認為不好理解，若採用第 2 版，舊圖保留為 55-v1。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story with the same ancient Chinese carpenter in plain robes. Left panel: the carpenter stands inside the doorway of his workshop and firmly closes the heavy wooden double doors, dropping a wooden bar across them; the street outside is busy with passers-by and a cart rolling past. Right panel: a cutaway view shows the same carpenter alone inside the shut workshop building a wooden cart, while through a window the busy street with passers-by and a cart is visible outside. Preserve the carpenter's face, clothing color, and the workshop door across both panels. No violence. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
