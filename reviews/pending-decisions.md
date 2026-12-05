@@ -100,3 +100,10 @@
 - 68 愛屋及烏改 2 格構圖（愛人，連帶愛屋上烏鴉），選 68-b。
 - 已加入題庫為 71 題（新增 64 至 71，55 換新圖），並依規定重排關卡由易至難（新題位置由 Claude 決定）。npm test 320 項、Playwright 26 項、build 通過。待 Codex 複核，尚未推送。
 - 使用者規定：每次簽入與推送前都要把關卡由易至難重新排序。
+
+## npm audit 處理（2026-12-05）
+
+- 原有 4 個中度弱點（glob、minimatch、workbox-build、vite-plugin-pwa，皆為建置時才用的間接相依，不進入網站成品）。
+- 不採用 npm audit fix --force：它會把 vite-plugin-pwa 降到 1.1.0，而該版不支援 vite 8。
+- 改用 package.json 的 overrides，把間接相依 glob 固定為 ^14.0.7、minimatch 固定為 ^11.0.8，兩者皆為已修補版本。
+- 結果：npm audit 0 個弱點；npm test 322 項、build（precache 83 項）、Playwright 26 項皆通過。
