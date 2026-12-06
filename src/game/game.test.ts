@@ -32,6 +32,54 @@ describe('字庫與可重現亂數', () => {
   });
 });
 
+describe('答案有重複字（虎視眈眈）', () => {
+  const twin = { ...catalog[2]!, text: '虎視眈眈', accepted: ['虎視眈眈'] };
+  const pool = [catalog[0]!, catalog[1]!, twin];
+  const start = (coins = 0, progress = initialProgress()) => createGame(twin, pool, { ...progress, coins });
+  const pickFree = (state: GameState, char: string) => {
+    const tile = state.tiles.find(item => item.char === char && !state.slots.some(slot => slot.tileIndex === item.index))!;
+    return transition(state, { type: 'select', index: tile.index });
+  };
+
+  it('重複的字各有一塊字磚，共 24 塊，答案字磚 4 塊', () => {
+    const tiles = buildTiles(twin, pool);
+    expect(tiles).toHaveLength(24);
+    expect(tiles.filter(tile => tile.char === '眈')).toHaveLength(2);
+    expect(tiles.filter(tile => tile.isAnswer).map(tile => tile.char).sort()).toEqual([...'虎視眈眈'].sort());
+    expect(new Set(tiles.filter(tile => !tile.isAnswer).map(tile => tile.char)).size).toBe(20);
+  });
+
+  it('依序選四塊字磚可答對，兩個眈用不同字磚', () => {
+    const done = [...'虎視眈眈'].reduce(pickFree, start());
+    expect(done.status).toBe('correct');
+    expect(new Set(done.slots.map(slot => slot.tileIndex)).size).toBe(4);
+  });
+
+  it('同一塊眈不能放進兩格', () => {
+    let state = pickFree(pickFree(start(), '虎'), '視');
+    const dup = state.tiles.find(tile => tile.char === '眈')!.index;
+    state = transition(transition(state, { type: 'select', index: dup }), { type: 'select', index: dup });
+    expect(state.slots.filter(slot => slot.tileIndex === dup)).toHaveLength(1);
+  });
+
+  it('連續揭開第 3、4 格時，兩格鎖定不同的眈字磚，前面鎖定的不被擠掉', () => {
+    let state = start(120);
+    for (let i = 0; i < 4; i++) state = transition(state, { type: 'reveal' });
+    expect(state.slots.every(slot => slot.locked)).toBe(true);
+    expect(new Set(state.slots.map(slot => slot.tileIndex)).size).toBe(4);
+    expect(state.status).toBe('correct');
+    expect(state.progress.coins).toBe(0);
+  });
+
+  it('重新載入後揭開的四格仍各自對應不同字磚', () => {
+    let state = start(120);
+    for (let i = 0; i < 4; i++) state = transition(state, { type: 'reveal' });
+    const again = createGame(twin, pool, { ...state.progress, solved: [] });
+    expect(new Set(again.slots.map(slot => slot.tileIndex)).size).toBe(4);
+    expect(again.slots.map(slot => again.tiles[slot.tileIndex!]!.char).join('')).toBe('虎視眈眈');
+  });
+});
+
 describe('作答狀態與獎勵', () => {
   it('填最左空格、連點不重複、退回後再填', () => {
     const start = game();

@@ -1225,3 +1225,87 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A winding path leads through a dark shady grove of willow trees, opening into a bright village full of blooming flowers ahead, with a traveler walking toward the light. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+## 第 12 階段新增（具象第 5 批，重複字成語，2026-12-06 使用者核可取消「四個不重複字」限制後由 Claude 擬定）
+
+狀態：構圖與提示詞由 Claude 擬定，使用者事後確認。題號 161 至 170。161 虎視眈眈沿用原 138 生成的 a、b（舊圖在 raw-images/retired/138-a-虎視眈眈.png、138-b-虎視眈眈.png）。
+
+### 161 虎視眈眈
+
+構圖說明：單格。老虎蹲在岩石上，目光專注地盯著遠處草地上吃草的鹿，鹿沒發現。不畫攻擊。（沿用原 138 已生成的圖）
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A tiger crouches on a rock with a fixed intense stare, looking at a deer grazing far away on a meadow, and the deer does not notice. The tiger focused stare must be the focus. No attack, no blood. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 162 人山人海
+
+構圖說明：單格。節慶廣場上擠滿了人，密密麻麻像海浪，遠處有山。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. From a high angle, a huge festival crowd of ancient Chinese people fills a wide town square, so dense that the sea of heads looks like waves, with lanterns and a tall green mountain rising behind the square. The packed crowd must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 163 威風凜凜
+
+構圖說明：單格。將軍身穿鎧甲騎在高大的馬上，挺胸昂首，旗幟隨風飄揚，士兵列隊在後。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A proud ancient Chinese general in shining armor sits tall on a large horse with his chest out and chin up, long banners flying in the wind behind him and soldiers standing in neat rows. A majestic, dignified pose. No fighting. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 164 蒸蒸日上
+
+構圖說明：單格。朝陽從山後升起，山谷裡白色蒸氣一層層向上升騰，一棵幼苗向上長高。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A big warm sun rises higher above green hills, white steam clouds rise layer upon layer from the valley below, and a young plant in the foreground grows tall toward the sun. Everything rises upward. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 165 搖搖欲墜
+
+構圖說明：單格。一座歪斜的老木塔在風中搖晃，柱子裂開、幾塊木板掉落，路人抬頭擔憂地看著。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A tall, crooked old wooden tower sways in the wind, its pillars cracked and a few planks falling, tilting dangerously as if about to collapse, while a worried passer-by looks up from a safe distance. No one is hurt. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 166 栩栩如生
+
+構圖說明：單格。畫家身旁的畫卷上，畫中的鯉魚像活的一樣躍出畫面，水珠飛濺，畫家驚訝。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese painter stands beside a hanging scroll painting of a pond, and the painted carp leaps lifelike out of the picture with water drops flying, while the painter looks amazed. The painted fish that looks alive must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 167 百發百中
+
+構圖說明：單格。弓箭手拉弓，遠處箭靶上許多支箭全都集中在紅心。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese archer in plain robes stands with a bow in hand and a calm confident face, while on a distant target many arrows are clustered tightly together in the red center bullseye. The cluster of arrows in the bullseye must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 168 面面相覷
+
+構圖說明：單格。四個人圍成一圈，互相看來看去，個個臉上一片茫然、雙手一攤。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Four ancient Chinese people stand in a circle looking at one another with blank, puzzled faces and open empty hands, no one knowing what to do. Their faces turned toward each other must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 169 欣欣向榮
+
+構圖說明：單格。春天的庭園裡，花草樹木茂盛生長，新芽、花苞與花朵都朝著陽光，生氣勃勃。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A lively spring garden where flowers, grass, bushes and a young tree are growing vigorously, with new sprouts, buds and open blossoms all leaning toward bright sunlight, full of life and abundance. No people. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 170 非驢非馬
+
+構圖說明：單格。一隻怪動物長著驢的長耳朵與頭、馬的身體與鬃毛尾巴，路人好奇又好笑地看著。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A strange animal with a donkey long ears and face but a horse tall body, flowing mane and tail, standing in a village road, while passers-by look at it curiously and with amusement. Both donkey features and horse features must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.

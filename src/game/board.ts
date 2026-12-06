@@ -13,13 +13,19 @@ export interface GameState {
 export type Action = { type: 'select'; index: number } | { type: 'return'; index: number }
   | { type: 'reveal' } | { type: 'remove' } | { type: 'finish-wrong' };
 
+// 答案有重複字時，同一個字有好幾塊字磚，要挑還沒被鎖定使用的那一塊。
+const freeTile = (tiles: readonly Tile[], char: string, taken: readonly number[]) => tiles.find(tile => tile.char === char && !taken.includes(tile.index))!;
+
 export function createGame(idiom: Idiom, catalog: readonly Idiom[], progress: Progress): GameState {
   const tiles = buildTiles(idiom, catalog);
   const revealed = progress.hints[idiom.id]?.revealed ?? [];
-  const slots = [...idiom.text].map((char, index) => ({
-    tileIndex: revealed.includes(index) ? tiles.find(tile => tile.char === char)!.index : null,
-    locked: revealed.includes(index),
-  }));
+  const taken: number[] = [];
+  const slots = [...idiom.text].map((char, index) => {
+    if (!revealed.includes(index)) return { tileIndex: null, locked: false };
+    const tileIndex = freeTile(tiles, char, taken).index;
+    taken.push(tileIndex);
+    return { tileIndex, locked: true };
+  });
   const game: GameState = { idiom, tiles, slots, progress, status: 'playing' };
   return judge(game);
 }
@@ -61,7 +67,8 @@ export function transition(game: GameState, action: Action): GameState {
     let hint = { revealed: [...oldHint.revealed], removedTiles: [...oldHint.removedTiles] };
     if (action.type === 'reveal') {
       const index = slots.findIndex(slot => !slot.locked);
-      const tileIndex = game.tiles.find(tile => tile.char === [...game.idiom.text][index])!.index;
+      const locked = slots.flatMap(slot => (slot.locked && slot.tileIndex !== null ? [slot.tileIndex] : []));
+      const tileIndex = freeTile(game.tiles, [...game.idiom.text][index]!, locked).index;
       for (const slot of slots) if (slot.tileIndex === tileIndex) slot.tileIndex = null;
       slots[index] = { tileIndex, locked: true };
       hint.revealed.push(index);

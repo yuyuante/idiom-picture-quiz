@@ -7,9 +7,8 @@ import type { Idiom, Tile } from './types';
 
 export function buildTiles(idiom: Idiom, catalog: readonly Idiom[]): Tile[] {
   const answer = [...idiom.text];
-  if (answer.length !== CONFIG.answerLength || new Set(answer).size !== CONFIG.answerLength) {
-    throw new Error('答案必須包含四個不重複的字');
-  }
+  // 答案可以有重複字（如虎視眈眈），重複的字各占一塊字磚。
+  if (answer.length !== CONFIG.answerLength) throw new Error('答案必須是四個字');
   const excluded = new Set([...answer, ...answer.flatMap(char => variantChars[char] ?? []), ...(alternativeFormChars[idiom.text] ?? [])]);
   const nearby = answer.flatMap(char => {
     if ((similarChars[char]?.length ?? 0) < 2) throw new Error(`尚未編寫「${char}」的形近字與義近字`);
