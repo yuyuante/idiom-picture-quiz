@@ -957,3 +957,271 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story in ancient China. Left panel: inside a palace storeroom at night, a man wearing a dog-skin costume crawls on all fours and quietly takes a white fur coat from a shelf. Right panel: at a city gate at night, another man cups his hands around his mouth to crow like a rooster, a sleepy gate guard yawns and opens the gate, and a small group of travelers walks out. The dog costume and the rooster crowing must be clear. No violence. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+## 第 11 階段新增（具象第 4 批，2026-12-06 使用者授權依本人意見加入，完成後再確認）
+
+狀態：構圖與提示詞由 Claude 擬定，使用者事後確認。題號 128 至 160 暫定，皆為同字異序說法已加回的成語（成語典另有同字異序詞目）。2 格題：131、137、153、155、159。
+
+### 128 車水馬龍
+
+構圖說明：單格。古代大街上車輛與馬匹首尾相連，像流水也像長龍，兩旁行人與攤販熱鬧。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A busy ancient Chinese main street seen from above at an angle. A long unbroken line of carts and horses flows along the road like a river or a dragon, with pedestrians and market stalls on both sides. The endless line of carts and horses must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 129 偃旗息鼓
+
+構圖說明：單格。軍營中，士兵放倒旗幟捲起，戰鼓用布蓋起，士兵坐地休息，一片安靜。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Inside an ancient Chinese army camp, soldiers lay down and roll up their banners, a large war drum is covered with a cloth, and the soldiers sit on the ground resting quietly. A fallen rolled flag and the covered drum must be clear. No fighting. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 130 乘風破浪
+
+構圖說明：單格。一艘張滿帆的帆船在大浪上前進，船頭劈開浪花，風線吹向帆。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A sailing boat with one big full white sail rides over large waves, its bow splitting a wave into white spray, with curved wind lines blowing into the sail. A bright sky behind. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 131 拋磚引玉
+
+構圖說明：2 格。左格：一人將一塊磚頭放在桌上遞出；右格：另一人回贈一塊閃亮的青玉。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story. Left panel: an ancient Chinese man hands over a plain clay brick, placing it on a table. Right panel: another man happily offers back a shining green jade piece in his hands. Same two men in both panels. The plain brick and the shining jade must contrast clearly. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 132 瓜田李下
+
+構圖說明：單格。一人在瓜田裡彎腰繫鞋，另一人在李樹下抬手整理帽子，遠處有路人露出懷疑的眼神。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A man bends down in a melon field to tie his shoe among ripe melons, while another man stands under a plum tree raising his arms to straighten his hat. A passer-by in the distance looks at them with a doubtful face. Melons and plums must be clear. No stealing shown. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 133 吳牛喘月
+
+構圖說明：單格。夜晚，一頭水牛張口吐舌喘氣，抬頭看著天上的圓月，像看到太陽。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. At night, a water buffalo stands panting with its mouth open and tongue out, looking up at a big round bright full moon in the sky as if it were the hot sun, with a few sweat drops on the buffalo. A simple rice paddy background. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 134 袖手旁觀
+
+構圖說明：單格。一人雙手縮在袖子裡站在一旁看，前方兩人正費力推一輛陷在泥裡的木車。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese man stands to the side with both hands tucked into his wide sleeves, watching calmly, while two other people in front struggle to push a wooden cart stuck in mud. The man with hands hidden in his sleeves must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 135 披星戴月
+
+構圖說明：單格。旅人在夜路上趕路，肩披繡著星星的斗篷，一輪大月亮正好在頭頂像戴在頭上。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A traveler walks quickly along a night road carrying a bundle on a stick, wearing a cloak patterned with stars on his shoulders, while a large crescent moon hangs right above his head as if worn like a hat. Stars fill the sky. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 136 海市蜃樓
+
+構圖說明：單格。海面遠方天空中浮現一座倒映般的城樓，岸邊旅人驚訝地望著。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Over a calm sea, a shimmering city of towers and palaces floats in the sky above the horizon like a mirage, with a faint wavy glow. A traveler and a small sailboat on the shore look up in amazement. The floating city above the water must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 137 投桃報李
+
+構圖說明：2 格。左格：一人把一顆桃子送給朋友；右格：朋友回贈一顆李子。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story. Left panel: an ancient Chinese man gives a ripe pink peach to his friend, who accepts it with a smile. Right panel: the same friend gives back a purple plum to the first man. Same two men in both panels. The peach and the plum must be clear and different. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 138 虎視眈眈
+
+構圖說明：單格。一隻老虎蹲在岩石上，目光專注地盯著遠處草地上吃草的鹿，鹿沒發現。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A tiger crouches on a rock with a fixed intense stare, looking at a deer grazing far away on a meadow, and the deer does not notice. The tiger focused stare must be the focus. No attack, no blood. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 139 懸崖勒馬
+
+構圖說明：單格。騎士用力拉緊韁繩，馬前蹄揚起，停在懸崖邊，前方是深谷。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese rider pulls the reins hard, and the horse rears up on its hind legs, stopping right at the edge of a cliff with a deep valley ahead and a few pebbles falling over the edge. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 140 狡兔三窟
+
+構圖說明：單格。一隻兔子從三個洞穴中間的洞探出頭，左右各有一個洞口，三個洞排成一列。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A clever rabbit peeks out of the middle one of three burrow holes in a grassy hill, with one more hole clearly visible on its left and one on its right, all three holes in a row. The three holes must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 141 金蟬脫殼
+
+構圖說明：單格。樹枝上留著一個空蟬殼，旁邊金黃色的蟬展翅飛離。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. On a tree branch, an empty brown cicada shell remains clinging to the bark, while a golden cicada with open wings flies away from it. The empty shell and the golden flying cicada must both be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 142 拖泥帶水
+
+構圖說明：單格。農夫從泥塘走上岸，褲腳滿是泥巴，身後拖著一道濕泥水痕。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A farmer climbs out of a muddy pond onto the bank, his legs and trouser hems thick with mud, and behind him a long wet muddy trail is dragged along the ground with drips of water. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 143 劍拔弩張
+
+構圖說明：單格。左邊一名武士把劍拔出一半，右邊一名武士拉滿弩弓，兩人面對面，氣氛緊張，不畫傷害。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Two ancient Chinese warriors face each other in a tense standoff: on the left one has pulled his sword halfway out of its scabbard, on the right the other holds a crossbow pulled taut and aimed. No attack, no injuries, no blood. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 144 移花接木
+
+構圖說明：單格。園丁把一枝開花的枝條接在另一棵樹的樹幹上，用布條綁緊。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese gardener grafts a branch with pink blossoms onto the trunk of a different leafy tree, tying the joint tightly with strips of cloth, with a small knife and basket beside him. The grafted blossoming branch must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 145 老蚌生珠
+
+構圖說明：單格。一只老蚌殼上長滿青苔與海草，殼張開露出一顆亮白的珍珠，旁邊有老人欣喜地看著。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A large old clam shell covered with moss and seaweed sits on a sandy shore, opened to reveal one big shining white pearl, while an elderly man with a white beard looks at it happily. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 146 羊質虎皮
+
+構圖說明：單格。一隻羊披著老虎皮，耳朵與蹄露在外面，正在吃草，旁邊的小鳥覺得好笑。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A sheep wearing a tiger skin draped over its back, with the sheep ears and hooves sticking out, calmly eating grass in a meadow. The tiger-striped skin on a sheep must be clear. No real tiger. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 147 葉落歸根
+
+構圖說明：單格。秋天大樹下，落葉隨風飄落、聚集在粗大的樹根旁。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An autumn tree with a thick trunk and exposed roots, where fallen golden and brown leaves drift down and gather around the base of the roots. No people. The leaves gathering at the roots must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 148 牛刀小試
+
+構圖說明：單格。廚師拿著一把超大的牛刀，小心地切一根小蘿蔔，旁人驚訝。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese cook holds an oversized heavy cleaver (an ox-butcher knife) and carefully slices a very small radish on a cutting board, while an onlooker stares in surprise. The huge knife compared to the tiny radish must be clear. No animals harmed. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 149 蛛絲馬跡
+
+構圖說明：單格。學者拿放大鏡蹲下看，地上有細細的蜘蛛絲和馬蹄印。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese scholar crouches and looks through a magnifying glass at the ground, where a thin spider thread glints across a leaf and a line of horse hoof prints crosses the dirt path. A horse tail is just visible far away. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 150 盤根錯節
+
+構圖說明：單格。一棵老樹的樹根盤繞糾結，樹幹有許多疙瘩，樵夫拿著鋸子望著發愁。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A giant old tree with thick twisted roots coiling and tangling above the ground and a trunk full of knots, while a small woodcutter holding a saw stands before it with a worried face. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 151 馬耳東風
+
+構圖說明：單格。春風吹著花瓣，一人對著馬的耳朵說話，馬若無其事地低頭吃草。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Spring wind blows pink petals across a meadow, and an ancient Chinese man speaks earnestly into the ear of a horse, while the horse calmly keeps eating grass without reacting. The horse ear and the man speaking to it must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 152 出水芙蓉
+
+構圖說明：單格。清澈池塘中一朵粉紅蓮花剛伸出水面，水珠滾落，旁邊有幾片蓮葉。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A single pink lotus flower rising just out of clear pond water on a tall stem, with water droplets rolling off its petals, and a few round green lotus leaves around it. Simple and clean. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 153 李代桃僵
+
+構圖說明：2 格。左格：蟲子啃咬桃樹根，桃樹旁站著一棵李樹；右格：桃樹仍站著，李樹卻倒下，蟲子轉到李樹。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story. Left panel: worms gnaw at the roots of a peach tree growing beside a plum tree. Right panel: the peach tree stands untouched while the plum tree has toppled over and lies on the ground. Same two trees in both panels. The peach and the plum trees must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 154 得魚忘筌
+
+構圖說明：單格。漁夫提著魚高興地走開，岸邊留下被遺忘的竹編捕魚筌。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A fisherman happily carries away a fish on a string and walks off, forgetting a bamboo fish trap that lies abandoned at the water edge on the bank. The abandoned bamboo trap must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 155 結草銜環
+
+構圖說明：2 格。左格：田野裡長草被打成結，絆倒追兵的馬；右格：黃雀把白玉環送到少年手中。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story. Left panel: in a field, long grass has been tied into knots and a pursuing soldier on a horse trips over it. Right panel: a small yellow bird flies down and places a white jade ring into a boy open hands. The knotted grass and the jade ring in a bird beak must be clear. No violence. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 156 牝雞司晨
+
+構圖說明：單格。黎明，一隻母雞站在籬笆上張嘴啼叫，太陽升起，後方公雞還在睡覺。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. At dawn, a hen stands on a fence post with its beak open crowing toward the rising sun, while a rooster sleeps with its head tucked behind it in the background. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 157 鳥語花香
+
+構圖說明：單格。春天花園，枝頭幾隻小鳥張嘴歌唱，滿樹開花，香氣化成淡淡的彩色飄帶。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A spring garden with a flowering tree full of blossoms, several small colorful birds on the branches singing with open beaks, and a faint soft ribbon of fragrance curling up from the flowers. No musical notes. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 158 一帆風順
+
+構圖說明：單格。一艘單帆小船在平靜的海面航行，風從後方吹來，帆微微鼓起。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A small boat with one white sail glides smoothly over a calm sea under a clear sky, gentle wind lines from behind filling the sail, with a tiny sailor relaxed at the stern. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 159 暮鼓晨鐘
+
+構圖說明：2 格。左格：黃昏，僧人在鼓樓敲鼓；右格：清晨，僧人在鐘樓敲鐘，旭日初升。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story. Left panel: at sunset, a monk beats a large drum in a drum tower. Right panel: at sunrise, a monk strikes a large hanging bronze bell in a bell tower. The drum with a dusk sky and the bell with a dawn sky must be clear and different. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 160 柳暗花明
+
+構圖說明：單格。小路穿過幽暗的柳樹林，前方豁然開朗，出現開滿鮮花的明亮村莊。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A winding path leads through a dark shady grove of willow trees, opening into a bright village full of blooming flowers ahead, with a traveler walking toward the light. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
