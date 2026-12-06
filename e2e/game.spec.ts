@@ -44,8 +44,13 @@ test('2. 答錯晃動、退回再答', async ({ page }) => {
   await seed(page);
   await page.goto('/#/level/01');
   const wrong = await page.locator('.tiles button').evaluateAll((buttons, answer) => buttons.map(b => b.textContent!).filter(c => !answer.includes(c)).slice(0, 4), idioms[0].text);
+  // 晃動只持續 shakeMs，輪詢可能在機器忙碌時錯過，所以先裝觀察器記錄 class 是否出現過。
+  await page.locator('.slots').evaluate(element => {
+    (window as unknown as { sawShake: boolean }).sawShake = false;
+    new MutationObserver(() => { if (element.classList.contains('shake')) (window as unknown as { sawShake: boolean }).sawShake = true; }).observe(element, { attributes: true, attributeFilter: ['class'] });
+  });
   for (const char of wrong) await tile(page, char).click();
-  await expect(page.locator('.slots')).toHaveClass(/shake/);
+  await expect.poll(() => page.evaluate(() => (window as unknown as { sawShake: boolean }).sawShake)).toBe(true);
   await expect(page.locator('.slots')).not.toHaveClass(/shake/);
   await expect(page.getByTestId('coins')).toHaveText('金幣 0');
   for (const button of await page.locator('.slots button').all()) await button.click();
