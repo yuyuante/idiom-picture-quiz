@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import idioms from './idioms.json';
 import candidates from '../../data/candidates.json';
 import difficultyScores from '../../data/difficulty-scores.json';
+import rareChars from '../../data/rare-chars.json';
 import baseline from '../../data/stage-5-baseline.json';
 import { readSourceIdioms } from '../../scripts/source-idioms';
 import type { SourceIdiom } from '../../scripts/source-idioms';
@@ -181,12 +182,22 @@ describe('正式題庫', () => {
     expect(idiom.accepted).toEqual(expected);
   });
 
-  it('每題難度分數等於評分表的公式值，且 127 題都有評分', () => {
+  it('生僻字表都出現在題庫答案中，且分數加成讓同分群縮小（最大同分不超過 5 題）', () => {
+    const answerChars = new Set(idioms.flatMap(idiom => [...idiom.text]));
+    for (const char of rareChars.chars) expect(answerChars.has(char), char).toBe(true);
+    const counts = new Map<number, number>();
+    for (const idiom of idioms) counts.set(idiom.difficulty, (counts.get(idiom.difficulty) ?? 0) + 1);
+    expect(Math.max(...counts.values())).toBeLessThanOrEqual(5);
+  });
+
+  it('每題難度分數等於評分表加生僻字數與釋義長度的公式值，且 127 題都有評分', () => {
     expect(Object.keys(difficultyScores)).toHaveLength(127);
     for (const idiom of idioms) {
       const s = difficultyScores[idiom.id as keyof typeof difficultyScores];
       expect(s.text).toBe(idiom.text);
-      expect(idiom.difficulty, idiom.text).toBe(2 * (4 - s.usage) + 2 * (4 - s.clarity) + s.trap + s.allusion);
+      const rare = Math.min(2, [...idiom.text].filter(char => rareChars.chars.includes(char)).length);
+      const length = Math.round(Math.min(1, [...idiom.definition].length / 150) * 100) / 100;
+      expect(idiom.difficulty, idiom.text).toBeCloseTo(2 * (4 - s.usage) + 2 * (4 - s.clarity) + s.trap + s.allusion + rare + length, 5);
     }
   });
 

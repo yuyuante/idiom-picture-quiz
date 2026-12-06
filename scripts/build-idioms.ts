@@ -18,9 +18,13 @@ try {
   const errors: string[] = [];
   // 2026-12-06 使用者改規則：同字異序說法不再排除，改為接受《成語典》內的所有說法。
   const scores: Record<string, { text: string; usage: number; clarity: number; trap: number; allusion: number }> = JSON.parse(readFileSync('data/difficulty-scores.json', 'utf8'));
-  const difficulty = (id: string) => {
+  const rareChars: string[] = JSON.parse(readFileSync('data/rare-chars.json', 'utf8')).chars;
+  // 難度 = 2×(4−使用率) + 2×(4−圖意) + 字磚陷阱 + 典故 + 生僻字數（最多 2） + 釋義長度/150（最多 1，取兩位小數），用來拆開同分群。
+  const difficulty = (id: string, text: string, definition: string) => {
     const s = scores[id]!;
-    return 2 * (4 - s.usage) + 2 * (4 - s.clarity) + s.trap + s.allusion;
+    const rare = Math.min(2, [...text].filter(char => rareChars.includes(char)).length);
+    const length = Math.round(Math.min(1, [...definition].length / 150) * 100) / 100;
+    return Math.round((2 * (4 - s.usage) + 2 * (4 - s.clarity) + s.trap + s.allusion + rare + length) * 100) / 100;
   };
   const idioms = manifest.selected.map((item: { id: string; text: string; entryId: string }) => {
     const candidate = manifest.candidates.find((row: { list: string; text: string }) => row.list === 'primary' && row.text === item.text);
@@ -28,7 +32,7 @@ try {
     if (!raw || raw.text !== item.text || raw.category !== '主條成語' || candidate?.isMainText !== true || candidate.entryId !== item.entryId || candidate.sourceRow !== raw.sourceRow) {
       errors.push(`${item.id}：正文、詞目或 ID 核對不符`);
     }
-    return { id: item.id, entryId: item.entryId, text: raw?.text ?? '', zhuyin: raw?.zhuyin ?? '', definition: raw?.definition ?? '', sourceUrl: `https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=${item.entryId}`, image: `images/${item.id}.webp`, accepted: acceptedOrders(raw?.text ?? '', source), difficulty: scores[item.id] ? difficulty(item.id) : 0 };
+    return { id: item.id, entryId: item.entryId, text: raw?.text ?? '', zhuyin: raw?.zhuyin ?? '', definition: raw?.definition ?? '', sourceUrl: `https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=${item.entryId}`, image: `images/${item.id}.webp`, accepted: acceptedOrders(raw?.text ?? '', source), difficulty: scores[item.id] ? difficulty(item.id, raw?.text ?? '', raw?.definition ?? '') : 0 };
   });
   if (idioms.length < 50) errors.push('題數少於 50');
   for (const item of idioms as { id: string; text: string }[]) {
@@ -47,7 +51,7 @@ try {
         const list = value as unknown as string[];
         if (!Array.isArray(list) || list[0] !== item.text || new Set(list).size !== list.length || list.some(entry => [...entry].length !== 4)) errors.push(`${item.id}：可接受說法清單不符`);
       } else if (field === 'difficulty') {
-        if (!Number.isInteger(value) || (value as unknown as number) < 4) errors.push(`${item.id}：難度分數不符`);
+        if (typeof value !== 'number' || !Number.isFinite(value) || value < 4) errors.push(`${item.id}：難度分數不符`);
       } else if (typeof value !== 'string' || value.trim().length === 0) errors.push(`${item.id}：${field} 為空`);
     }
     const url = new URL(item.sourceUrl!);
