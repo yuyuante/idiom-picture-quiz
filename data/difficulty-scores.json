@@ -825,6 +825,237 @@
     "trap": 2,
     "allusion": 2
   },
+  "128": {
+    "text": "車水馬龍",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "129": {
+    "text": "偃旗息鼓",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 1
+  },
+  "130": {
+    "text": "乘風破浪",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0,
+    "allusion": 0
+  },
+  "131": {
+    "text": "拋磚引玉",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 1
+  },
+  "132": {
+    "text": "瓜田李下",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 2
+  },
+  "133": {
+    "text": "吳牛喘月",
+    "usage": 1,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 2
+  },
+  "134": {
+    "text": "袖手旁觀",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0,
+    "allusion": 0
+  },
+  "135": {
+    "text": "披星戴月",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "136": {
+    "text": "海市蜃樓",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 2,
+    "allusion": 0
+  },
+  "137": {
+    "text": "投桃報李",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 1
+  },
+  "138": {
+    "text": "高山流水",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 1
+  },
+  "139": {
+    "text": "懸崖勒馬",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "140": {
+    "text": "狡兔三窟",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 1
+  },
+  "141": {
+    "text": "金蟬脫殼",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 1
+  },
+  "142": {
+    "text": "拖泥帶水",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "143": {
+    "text": "劍拔弩張",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 2,
+    "allusion": 0
+  },
+  "144": {
+    "text": "移花接木",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0,
+    "allusion": 1
+  },
+  "145": {
+    "text": "老蚌生珠",
+    "usage": 1,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 2
+  },
+  "146": {
+    "text": "羊質虎皮",
+    "usage": 1,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 1
+  },
+  "147": {
+    "text": "葉落歸根",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 0
+  },
+  "148": {
+    "text": "牛刀小試",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 1
+  },
+  "149": {
+    "text": "蛛絲馬跡",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 0
+  },
+  "150": {
+    "text": "盤根錯節",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "151": {
+    "text": "馬耳東風",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 1
+  },
+  "152": {
+    "text": "出水芙蓉",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 1
+  },
+  "153": {
+    "text": "李代桃僵",
+    "usage": 1,
+    "clarity": 1,
+    "trap": 1,
+    "allusion": 2
+  },
+  "154": {
+    "text": "得魚忘筌",
+    "usage": 1,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 2
+  },
+  "155": {
+    "text": "結草銜環",
+    "usage": 1,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 2
+  },
+  "156": {
+    "text": "牝雞司晨",
+    "usage": 1,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 2
+  },
+  "157": {
+    "text": "鳥語花香",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "158": {
+    "text": "一帆風順",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "159": {
+    "text": "暮鼓晨鐘",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 1
+  },
+  "160": {
+    "text": "柳暗花明",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 1
+  },
   "01": {
     "text": "畫蛇添足",
     "usage": 3,

@@ -960,7 +960,7 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 ## 第 11 階段新增（具象第 4 批，2026-12-06 使用者授權依本人意見加入，完成後再確認）
 
-狀態：構圖與提示詞由 Claude 擬定，使用者事後確認。題號 128 至 160 暫定，皆為同字異序說法已加回的成語（成語典另有同字異序詞目）。2 格題：131、137、153、155、159。
+狀態：構圖與提示詞由 Claude 擬定，使用者事後確認。題號 128 至 160 暫定（138 由虎視眈眈換為高山流水），皆為同字異序說法已加回的成語（成語典另有同字異序詞目）。2 格題：131、137、153、155、159。
 
 ### 128 車水馬龍
 
@@ -1042,13 +1042,13 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story. Left panel: an ancient Chinese man gives a ripe pink peach to his friend, who accepts it with a smile. Right panel: the same friend gives back a purple plum to the first man. Same two men in both panels. The peach and the plum must be clear and different. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
 
-### 138 虎視眈眈
+### 138 高山流水（換題：原 138 虎視眈眈含重複字，遊戲要求四個不重複的字，已換掉；舊圖移至 raw-images/retired/138-a、138-b-虎視眈眈.png）
 
-構圖說明：單格。一隻老虎蹲在岩石上，目光專注地盯著遠處草地上吃草的鹿，鹿沒發現。
+構圖說明：單格。樂師坐在山崖上彈古琴，背後高山聳立，腳下清澈溪水流過，旁邊聽者閉目微笑。
 
 英文提示詞：
 
-Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A tiger crouches on a rock with a fixed intense stare, looking at a deer grazing far away on a meadow, and the deer does not notice. The tiger focused stare must be the focus. No attack, no blood. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese musician sits on a mountain ledge playing a guqin (long zither) on his lap, with tall green mountains rising high behind him and a clear stream flowing down below him, while a listener sits nearby with closed eyes and a peaceful smile. The tall mountains and the flowing water must both be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
 
 ### 139 懸崖勒馬
 

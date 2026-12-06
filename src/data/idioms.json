@@ -1677,5 +1677,473 @@
       "狗盜雞鳴"
     ],
     "difficulty": 10.67
+  },
+  {
+    "id": "128",
+    "entryId": "96",
+    "text": "車水馬龍",
+    "zhuyin": "ㄔㄜ　ㄕㄨㄟˇ　ㄇㄚˇ　ㄌㄨㄥˊ",
+    "definition": "門前車馬往來不絕。＃語本《東觀漢記．卷六．外戚列傳．明德馬皇后》。後用「車水馬龍」形容繁華熱鬧的景象。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=96",
+    "image": "images/128.webp",
+    "accepted": [
+      "車水馬龍",
+      "馬龍車水"
+    ],
+    "difficulty": 5.34
+  },
+  {
+    "id": "129",
+    "entryId": "112",
+    "text": "偃旗息鼓",
+    "zhuyin": "ㄧㄢˇ　ㄑㄧˊ　ㄒㄧˊ　ㄍㄨˇ",
+    "definition": "軍隊放倒旌旗，停止戰鼓。形容不露行蹤。語出《雲別傳》。後亦用「偃旗息鼓」比喻事情中斷或聲勢減弱。\r\r\n△「偃兵息甲」、「鳴金收兵」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=112",
+    "image": "images/129.webp",
+    "accepted": [
+      "偃旗息鼓",
+      "息鼓偃旗"
+    ],
+    "difficulty": 10.43
+  },
+  {
+    "id": "130",
+    "entryId": "118",
+    "text": "乘風破浪",
+    "zhuyin": "ㄔㄥˊ　ㄈㄥ　ㄆㄛˋ　ㄌㄤˋ",
+    "definition": "順著風，破浪前進。＃語本《宋書．卷七六．列傳．宗慤》。後亦用「乘風破浪」比喻人志向遠大，不畏艱難，奮勇前進。\r\r\n△「披荊斬棘」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=118",
+    "image": "images/130.webp",
+    "accepted": [
+      "乘風破浪",
+      "破浪乘風"
+    ],
+    "difficulty": 4.43
+  },
+  {
+    "id": "131",
+    "entryId": "126",
+    "text": "拋磚引玉",
+    "zhuyin": "ㄆㄠ　ㄓㄨㄢ　ㄧㄣˇ　ㄩˋ",
+    "definition": "將磚拋出，引回玉來。※＃語或出《景德傳燈錄．卷一〇．趙州觀音院從諗禪師》。後用「拋磚引玉」比喻自己先發表粗陋的詩文或不成熟的意見，以引出別人的佳作或高論，多用作自謙之詞。亦用於比喻以身作則，引發眾人響應。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=126",
+    "image": "images/131.webp",
+    "accepted": [
+      "拋磚引玉",
+      "引玉拋磚"
+    ],
+    "difficulty": 8.68
+  },
+  {
+    "id": "132",
+    "entryId": "146",
+    "text": "瓜田李下",
+    "zhuyin": "ㄍㄨㄚ　ㄊㄧㄢˊ　ㄌㄧˇ　ㄒㄧㄚˋ",
+    "definition": "在瓜田裡不彎身穿鞋，在李樹下不舉手整理帽子。語本無名氏〈君子行〉。後用「瓜田李下」比喻容易引起懷疑的場合。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=146",
+    "image": "images/132.webp",
+    "accepted": [
+      "瓜田李下",
+      "李下瓜田"
+    ],
+    "difficulty": 11.35
+  },
+  {
+    "id": "133",
+    "entryId": "164",
+    "text": "吳牛喘月",
+    "zhuyin": "ㄨˊ　ㄋㄧㄡˊ　ㄔㄨㄢˇ　ㄩㄝˋ",
+    "definition": "吳地的水牛見到月亮以為是太陽，因此便自以為熱，氣喘不已。＃語本漢．應劭《風俗通義．佚文》。後來也用「吳牛喘月」轉而比喻人見到曾受其害的類似事物，而過分驚懼害怕。也用來形容天氣酷熱。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=164",
+    "image": "images/133.webp",
+    "accepted": [
+      "吳牛喘月",
+      "喘月吳牛"
+    ],
+    "difficulty": 13.6
+  },
+  {
+    "id": "134",
+    "entryId": "180",
+    "text": "袖手旁觀",
+    "zhuyin": "ㄒㄧㄡˋ　ㄕㄡˇ　ㄆㄤˊ　ㄍㄨㄢ",
+    "definition": "把手縮在袖子裡，在一旁觀看。形容置身事外，不予過問。語本唐．韓愈〈祭柳子厚文〉。\r\n△「冷眼旁觀」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=180",
+    "image": "images/134.webp",
+    "accepted": [
+      "袖手旁觀",
+      "旁觀袖手"
+    ],
+    "difficulty": 4.33
+  },
+  {
+    "id": "135",
+    "entryId": "215",
+    "text": "披星戴月",
+    "zhuyin": "ㄆㄧ　ㄒㄧㄥ　ㄉㄞˋ　ㄩㄝˋ",
+    "definition": "「披星戴月」之「戴」，典源作「帶」。頂著星月而走，形容早出晚歸、連夜趕路或工作備極勞累。語本唐．呂巖〈七言〉詩其四四。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=215",
+    "image": "images/135.webp",
+    "accepted": [
+      "披星戴月",
+      "戴月披星"
+    ],
+    "difficulty": 5.39
+  },
+  {
+    "id": "136",
+    "entryId": "289",
+    "text": "海市蜃樓",
+    "zhuyin": "ㄏㄞˇ　ㄕˋ　ㄕㄣˋ　ㄌㄡˊ",
+    "definition": "蜃，大蛤蜊。傳說蜃能吐氣而形成樓臺城市等景觀，其實這是由於光線折射造成的自然現象。語本《史記．卷二七．天官書》。後用「海市蜃樓」比喻虛幻的事物。\r\n△「空中樓閣」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=289",
+    "image": "images/136.webp",
+    "accepted": [
+      "海市蜃樓",
+      "蜃樓海市"
+    ],
+    "difficulty": 6.54
+  },
+  {
+    "id": "137",
+    "entryId": "307",
+    "text": "投桃報李",
+    "zhuyin": "ㄊㄡˊ　ㄊㄠˊ　ㄅㄠˋ　ㄌㄧˇ",
+    "definition": "你送給我桃子，我回贈李子。語本《詩經．大雅．抑》。後用「投桃報李」比喻朋友間友好往來或相互贈答。\r\n△「禮尚往來」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=307",
+    "image": "images/137.webp",
+    "accepted": [
+      "投桃報李",
+      "報李投桃"
+    ],
+    "difficulty": 6.38
+  },
+  {
+    "id": "138",
+    "entryId": "1252",
+    "text": "高山流水",
+    "zhuyin": "ㄍㄠ　ㄕㄢ　ㄌㄧㄡˊ　ㄕㄨㄟˇ",
+    "definition": "形容樂曲高妙。＃語本《列子．湯問》。後亦用「高山流水」比喻知音才懂的音樂。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1252",
+    "image": "images/138.webp",
+    "accepted": [
+      "高山流水",
+      "流水高山"
+    ],
+    "difficulty": 6.25
+  },
+  {
+    "id": "139",
+    "entryId": "405",
+    "text": "懸崖勒馬",
+    "zhuyin": "ㄒㄩㄢˊ　ㄧㄞˊ　ㄌㄜˋ　ㄇㄚˇ",
+    "definition": "「懸崖勒馬」之「懸」，典源作「臨」。臨到懸崖時，緊勒住馬，不繼續前進。比喻到了危險的邊緣而及時回頭。※語或本元．鄭光祖《智勇定齊》第三折。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=405",
+    "image": "images/139.webp",
+    "accepted": [
+      "懸崖勒馬",
+      "勒馬懸崖"
+    ],
+    "difficulty": 5.46
+  },
+  {
+    "id": "140",
+    "entryId": "512",
+    "text": "狡兔三窟",
+    "zhuyin": "ㄐㄧㄠˇ　ㄊㄨˋ　ㄙㄢ　ㄎㄨ",
+    "definition": "狡猾的兔子有三處藏身的洞穴。比喻有多處藏身的地方或多種避禍的準備。語本《戰國策．齊策四》。\r\n△「高枕無憂」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=512",
+    "image": "images/140.webp",
+    "accepted": [
+      "狡兔三窟",
+      "三窟狡兔"
+    ],
+    "difficulty": 8.36
+  },
+  {
+    "id": "141",
+    "entryId": "577",
+    "text": "金蟬脫殼",
+    "zhuyin": "ㄐㄧㄣ　ㄔㄢˊ　ㄊㄨㄛ　ㄎㄜˊ",
+    "definition": "金蟬蛻變於脫去外殼。比喻利用假象藉以脫身。※語或本《三國志平話》卷上。\r\n△「逃之夭夭」、「溜之大吉」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=577",
+    "image": "images/141.webp",
+    "accepted": [
+      "金蟬脫殼",
+      "脫殼金蟬"
+    ],
+    "difficulty": 7.34
+  },
+  {
+    "id": "142",
+    "entryId": "565",
+    "text": "拖泥帶水",
+    "zhuyin": "ㄊㄨㄛ　ㄋㄧˊ　ㄉㄞˋ　ㄕㄨㄟˇ",
+    "definition": "形容身上被泥、水沾汙，不利行動。比喻糾纏牽扯。※＃語或出《景德傳燈錄．卷七．蒲州麻谷山寶徹禪師》。後用「拖泥帶水」比喻言辭或行為不乾脆。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=565",
+    "image": "images/142.webp",
+    "accepted": [
+      "拖泥帶水",
+      "帶水拖泥"
+    ],
+    "difficulty": 5.45
+  },
+  {
+    "id": "143",
+    "entryId": "666",
+    "text": "劍拔弩張",
+    "zhuyin": "ㄐㄧㄢˋ　ㄅㄚˊ　ㄋㄨˇ　ㄓㄤ",
+    "definition": "（一）劍已拔出，弓已上弦，是搏鬥就要開始的現象。形容形勢緊張或聲勢逼人。語本《漢書．卷九九．王莽傳下》。\r\r\n△「一觸即發」、「兵接弩張」\r\r\n（二）形容書法筆力雄健。語出南朝梁．袁昂《古今書評》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=666",
+    "image": "images/143.webp",
+    "accepted": [
+      "劍拔弩張",
+      "弩張劍拔"
+    ],
+    "difficulty": 6.66
+  },
+  {
+    "id": "144",
+    "entryId": "816",
+    "text": "移花接木",
+    "zhuyin": "ㄧˊ　ㄏㄨㄚ　ㄐㄧㄝ　ㄇㄨˋ",
+    "definition": "將花木的枝條接到別種花木上。比喻暗中使用手段，以假換真，欺騙他人。※語或出《初刻拍案驚奇》卷三五。\r\n△「偷天換日」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=816",
+    "image": "images/144.webp",
+    "accepted": [
+      "移花接木",
+      "接木移花",
+      "花移木接"
+    ],
+    "difficulty": 5.39
+  },
+  {
+    "id": "145",
+    "entryId": "862",
+    "text": "老蚌生珠",
+    "zhuyin": "ㄌㄠˇ　ㄅㄤˋ　ㄕㄥ　ㄓㄨ",
+    "definition": "年久的老蚌孕育出美麗的珍珠。比喻傑出的父親養育出優秀的兒子。語本漢．孔融〈與韋端書〉。後用「老蚌生珠」比喻年老得子，或稱高齡的女性產下子女。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=862",
+    "image": "images/145.webp",
+    "accepted": [
+      "老蚌生珠",
+      "珠生老蚌"
+    ],
+    "difficulty": 14.47
+  },
+  {
+    "id": "146",
+    "entryId": "937",
+    "text": "羊質虎皮",
+    "zhuyin": "ㄧㄤˊ　ㄓˊ　ㄏㄨˇ　ㄆㄧˊ",
+    "definition": "外表披了老虎皮，本身還是羊。比喻虛有其表。語出漢．揚雄《法言．吾子》。\r\n△「羊皮虎質」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=937",
+    "image": "images/146.webp",
+    "accepted": [
+      "羊質虎皮",
+      "虎皮羊質"
+    ],
+    "difficulty": 10.29
+  },
+  {
+    "id": "147",
+    "entryId": "948",
+    "text": "葉落歸根",
+    "zhuyin": "ㄧㄝˋ　ㄌㄨㄛˋ　ㄍㄨㄟ　ㄍㄣ",
+    "definition": "樹葉凋謝後，落回根處。比喻事物最後終須返回本源。＃語出《六祖大師法寶壇經．付囑品第十》。後亦用以比喻久居異地之人返回家鄉。\r\n△「木落歸本」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=948",
+    "image": "images/147.webp",
+    "accepted": [
+      "葉落歸根",
+      "落葉歸根"
+    ],
+    "difficulty": 7.47
+  },
+  {
+    "id": "148",
+    "entryId": "995",
+    "text": "牛刀小試",
+    "zhuyin": "ㄋㄧㄡˊ　ㄉㄠ　ㄒㄧㄠˇ　ㄕˋ",
+    "definition": "比喻有大才能，在小事上施展。＃語本宋．蘇軾〈送歐陽主簿赴官韋城〉詩四首之一。\r\r\n△「割雞焉用牛刀」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=995",
+    "image": "images/148.webp",
+    "accepted": [
+      "牛刀小試",
+      "小試牛刀"
+    ],
+    "difficulty": 6.33
+  },
+  {
+    "id": "149",
+    "entryId": "1029",
+    "text": "蛛絲馬跡",
+    "zhuyin": "ㄓㄨ　ㄙ　ㄇㄚˇ　ㄐㄧ",
+    "definition": "蛛網的細絲與馬蹄的痕跡。比喻可供尋查推求的細微線索。◎語本唐．楊筠松《龍經．上經撼龍經．破軍星》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1029",
+    "image": "images/149.webp",
+    "accepted": [
+      "蛛絲馬跡",
+      "馬跡蛛絲"
+    ],
+    "difficulty": 7.33
+  },
+  {
+    "id": "150",
+    "entryId": "1104",
+    "text": "盤根錯節",
+    "zhuyin": "ㄆㄢˊ　ㄍㄣ　ㄘㄨㄛˋ　ㄐㄧㄝˊ",
+    "definition": "樹木的根株盤曲、節目交錯。比喻事情複雜，不易分解。＃語出晉．袁宏《後漢紀》卷一六。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1104",
+    "image": "images/150.webp",
+    "accepted": [
+      "盤根錯節",
+      "根盤節錯",
+      "錯節盤根"
+    ],
+    "difficulty": 5.27
+  },
+  {
+    "id": "151",
+    "entryId": "1179",
+    "text": "馬耳東風",
+    "zhuyin": "ㄇㄚˇ　ㄦˇ　ㄉㄨㄥ　ㄈㄥ",
+    "definition": "東風吹過馬耳邊，瞬間消逝。比喻充耳不聞、無動於衷。語本唐．李白〈答王十二寒夜獨酌有懷〉詩。\r\n△「耳邊風」、「秋風過耳」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1179",
+    "image": "images/151.webp",
+    "accepted": [
+      "馬耳東風",
+      "東風馬耳"
+    ],
+    "difficulty": 8.4
+  },
+  {
+    "id": "152",
+    "entryId": "1317",
+    "text": "出水芙蓉",
+    "zhuyin": "ㄔㄨ　ㄕㄨㄟˇ　ㄈㄨˊ　ㄖㄨㄥˊ",
+    "definition": "芙蓉，荷花的別名。「出水芙蓉」指初出水面初開的荷花，光潔清新。用於比喻詩文清新可愛。語本南朝梁．鍾嶸《詩品．卷中．宋光祿大夫顏延之詩》。後用「出水芙蓉」比喻女子嬌柔豔麗。\r\r\n△「錯彩鏤金」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1317",
+    "image": "images/152.webp",
+    "accepted": [
+      "出水芙蓉",
+      "芙蓉出水"
+    ],
+    "difficulty": 8.63
+  },
+  {
+    "id": "153",
+    "entryId": "1382",
+    "text": "李代桃僵",
+    "zhuyin": "ㄌㄧˇ　ㄉㄞˋ　ㄊㄠˊ　ㄐㄧㄤ",
+    "definition": "李樹代替桃樹受蟲咬而枯死。語本樂府古辭〈雞鳴〉。後用「李代桃僵」比喻以此代彼或代人受過。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1382",
+    "image": "images/153.webp",
+    "accepted": [
+      "李代桃僵",
+      "代李僵桃",
+      "僵李代桃",
+      "李代僵桃",
+      "桃僵李代"
+    ],
+    "difficulty": 15.29
+  },
+  {
+    "id": "154",
+    "entryId": "1468",
+    "text": "得魚忘筌",
+    "zhuyin": "ㄉㄜˊ　ㄩˊ　ㄨㄤˋ　ㄑㄩㄢˊ",
+    "definition": "筌，捕魚用的竹器。「得魚忘筌」指捕到魚後，便忘掉了捕魚的器具。比喻悟道者忘其形骸。語出《莊子．外物》。後亦用「得魚忘筌」比喻人在達到目的成功後就忘掉賴以成功的手段或憑藉物。\r\n△「得兔忘蹄」、「得意忘言」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1468",
+    "image": "images/154.webp",
+    "accepted": [
+      "得魚忘筌",
+      "忘筌得魚",
+      "魚得忘筌"
+    ],
+    "difficulty": 11.68
+  },
+  {
+    "id": "155",
+    "entryId": "1508",
+    "text": "結草銜環",
+    "zhuyin": "ㄐㄧㄝˊ　ㄘㄠˇ　ㄒㄧㄢˊ　ㄏㄨㄢˊ",
+    "definition": "「結草」，指魏顆救父妾，而獲老人結草禦敵的故事。比喻死後報恩。典出《左傳．宣公十五年》。「銜環」，指楊寶救一隻黃雀，後得黃衣童子以四枚白玉環相報的故事。比喻報恩。典出南朝梁．吳均《續齊諧記》。「結草銜環」比喻至死不忘感恩圖報。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1508",
+    "image": "images/155.webp",
+    "accepted": [
+      "結草銜環",
+      "銜環結草"
+    ],
+    "difficulty": 13.75
+  },
+  {
+    "id": "156",
+    "entryId": "5139",
+    "text": "牝雞司晨",
+    "zhuyin": "ㄆㄧㄣˋ　ㄐㄧ　ㄙ　ㄔㄣˊ",
+    "definition": "母雞代公雞清晨報曉。比喻女性當權。語本《書經．牧誓》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=5139",
+    "image": "images/156.webp",
+    "accepted": [
+      "牝雞司晨",
+      "司晨牝雞"
+    ],
+    "difficulty": 11.18
+  },
+  {
+    "id": "157",
+    "entryId": "5332",
+    "text": "鳥語花香",
+    "zhuyin": "ㄋㄧㄠˇ　ㄩˇ　ㄏㄨㄚ　ㄒㄧㄤ",
+    "definition": "鳥兒唱歌、花朵飄香。形容景色美好。※語或出宋．呂本中〈庵居〉詩。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=5332",
+    "image": "images/157.webp",
+    "accepted": [
+      "鳥語花香",
+      "花香鳥語"
+    ],
+    "difficulty": 5.21
+  },
+  {
+    "id": "158",
+    "entryId": "572",
+    "text": "一帆風順",
+    "zhuyin": "ㄧ　ㄈㄢˊ　ㄈㄥ　ㄕㄨㄣˋ　（變）　ㄧˋ　ㄈㄢˊ　ㄈㄥ　ㄕㄨㄣˋ",
+    "definition": "船掛滿帆，一路順風而行。※語或本宋．楊萬里〈曉出洪澤霜晴風順〉詩。後用「一帆風順」比喻非常順利，毫無阻礙。\r\n△「無往不利」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=572",
+    "image": "images/158.webp",
+    "accepted": [
+      "一帆風順",
+      "一帆順風"
+    ],
+    "difficulty": 5.41
+  },
+  {
+    "id": "159",
+    "entryId": "785",
+    "text": "暮鼓晨鐘",
+    "zhuyin": "ㄇㄨˋ　ㄍㄨˇ　ㄔㄣˊ　ㄓㄨㄥ",
+    "definition": "「暮鼓晨鐘」是佛寺中早晚報時的鐘鼓。※語或本唐．李咸用〈山中〉詩。後亦用「暮鼓晨鐘」指一日的時光，或比喻使人警醒的力量。\r\n△「夕鼓晨鐘」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=785",
+    "image": "images/159.webp",
+    "accepted": [
+      "暮鼓晨鐘",
+      "晨鐘暮鼓"
+    ],
+    "difficulty": 8.46
+  },
+  {
+    "id": "160",
+    "entryId": "818",
+    "text": "柳暗花明",
+    "zhuyin": "ㄌㄧㄡˇ　ㄢˋ　ㄏㄨㄚ　ㄇㄧㄥˊ",
+    "definition": "（一）形容綠柳成蔭，繁花似錦的美景。語出唐．王維〈早朝〉詩。\r\n（二）比喻在曲折艱辛之後，忽然絕處逢生，另有一番情景。語出宋．陸游〈遊山西村〉詩。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=818",
+    "image": "images/160.webp",
+    "accepted": [
+      "柳暗花明",
+      "花明柳暗"
+    ],
+    "difficulty": 6.49
   }
 ]

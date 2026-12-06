@@ -168,7 +168,7 @@ test('8e. 複習組：四格全部揭開的題目一進入就算完成，本組�
   await expect(page.getByRole('button', { name: '開始下一組' })).toBeVisible();
 });
 
-test('9. 離線作答、127 張圖與授權檔快取', async ({ page, context }) => {
+test('9. 離線作答、160 張圖與授權檔快取', async ({ page, context }) => {
   await seed(page);
   await page.goto('/#/');
   await page.evaluate(async () => {
@@ -189,7 +189,7 @@ test('9. 離線作答、127 張圖與授權檔快取', async ({ page, context })
   await expect(page.getByRole('heading', { name: '關於看圖猜成語' })).toBeVisible();
 });
 
-test('10. 127 題字庫字型檢查與逐頁截圖', async ({ page }, testInfo) => {
+test('10. 160 題字庫字型檢查與逐頁截圖', async ({ page }, testInfo) => {
   test.setTimeout(180_000);
   // 已答對的題目可直接進入複習，所以全部標為已答對就能逐題檢查。
   await seed(page, { solved: ids }, null);
