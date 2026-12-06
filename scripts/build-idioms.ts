@@ -1,6 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { readSourceIdioms } from './source-idioms.ts';
-import { findAnagrams } from './check-anagrams.ts';
+import { acceptedOrders } from './check-anagrams.ts';
 
 try {
   const manifest = JSON.parse(readFileSync('data/candidates.json', 'utf8'));
@@ -16,16 +16,26 @@ try {
   if (manifest.version !== 'dict_idioms_2020_20260929') throw new Error('核對名單的資料版本不符。');
   const source = readSourceIdioms();
   const errors: string[] = [];
-  if (findAnagrams(manifest.selected, source).length) errors.push('題庫仍含同字異序說法');
+  // 2026-12-06 使用者改規則：同字異序說法不再排除，改為接受《成語典》內的所有說法。
+  const scores: Record<string, { text: string; usage: number; clarity: number; trap: number; allusion: number }> = JSON.parse(readFileSync('data/difficulty-scores.json', 'utf8'));
+  const difficulty = (id: string) => {
+    const s = scores[id]!;
+    return 2 * (4 - s.usage) + 2 * (4 - s.clarity) + s.trap + s.allusion;
+  };
   const idioms = manifest.selected.map((item: { id: string; text: string; entryId: string }) => {
     const candidate = manifest.candidates.find((row: { list: string; text: string }) => row.list === 'primary' && row.text === item.text);
     const raw = source.find(row => row.sourceNumber === candidate?.sourceNumber);
     if (!raw || raw.text !== item.text || raw.category !== '主條成語' || candidate?.isMainText !== true || candidate.entryId !== item.entryId || candidate.sourceRow !== raw.sourceRow) {
       errors.push(`${item.id}：正文、詞目或 ID 核對不符`);
     }
-    return { id: item.id, entryId: item.entryId, text: raw?.text ?? '', zhuyin: raw?.zhuyin ?? '', definition: raw?.definition ?? '', sourceUrl: `https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=${item.entryId}`, image: `images/${item.id}.webp` };
+    return { id: item.id, entryId: item.entryId, text: raw?.text ?? '', zhuyin: raw?.zhuyin ?? '', definition: raw?.definition ?? '', sourceUrl: `https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=${item.entryId}`, image: `images/${item.id}.webp`, accepted: acceptedOrders(raw?.text ?? '', source), difficulty: scores[item.id] ? difficulty(item.id) : 0 };
   });
   if (idioms.length < 50) errors.push('題數少於 50');
+  for (const item of idioms as { id: string; text: string }[]) {
+    const s = scores[item.id];
+    if (!s || s.text !== item.text || ![s.usage, s.clarity].every(v => Number.isInteger(v) && v >= 1 && v <= 3) || !Number.isInteger(s.trap) || s.trap < 0 || s.trap > 3 || !Number.isInteger(s.allusion) || s.allusion < 0 || s.allusion > 2) errors.push(`${item.id}：難度評分缺漏或不符`);
+  }
+  if (Object.keys(scores).length !== idioms.length) errors.push('難度評分筆數與題庫不符');
   const levelOrder: string[] = manifest.levelOrder ?? [];
   if (!manifest.levelOrderApproval) errors.push('關卡順序缺少核可紀錄');
   if (levelOrder.length !== idioms.length || new Set(levelOrder).size !== levelOrder.length || levelOrder.some(id => !idioms.some((item: { id: string }) => item.id === id))) {
@@ -38,7 +48,12 @@ try {
     if (item.id !== String(index + 1).padStart(2, '0')) errors.push(`${item.id}：關卡編號不符`);
     if ([...item.text!].length !== 4) errors.push(`${item.id}：不是四字成語`);
     for (const [field, value] of Object.entries(item)) {
-      if (typeof value !== 'string' || value.trim().length === 0) errors.push(`${item.id}：${field} 為空`);
+      if (field === 'accepted') {
+        const list = value as unknown as string[];
+        if (!Array.isArray(list) || list[0] !== item.text || new Set(list).size !== list.length || list.some(entry => [...entry].length !== 4)) errors.push(`${item.id}：可接受說法清單不符`);
+      } else if (field === 'difficulty') {
+        if (!Number.isInteger(value) || (value as unknown as number) < 4) errors.push(`${item.id}：難度分數不符`);
+      } else if (typeof value !== 'string' || value.trim().length === 0) errors.push(`${item.id}：${field} 為空`);
     }
     const url = new URL(item.sourceUrl!);
     if (url.hostname !== 'dict.idioms.moe.edu.tw' || url.searchParams.get('ID') !== item.entryId) errors.push(`${item.id}：來源網址不符`);

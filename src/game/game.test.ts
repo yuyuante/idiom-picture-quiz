@@ -71,9 +71,9 @@ describe('作答狀態與獎勵', () => {
     expect(transition(beforeSolve, { type: 'reveal' })).toBe(beforeSolve);
   });
   it('最後一關不解鎖下一關', () => {
-    const last = { ...catalog[0], id: '28', level: 71 };
+    const last = { ...catalog[0], id: '28', level: 127 };
     const state = solve(createGame(last, [...catalog, last], initialProgress()));
-    expect(state.progress.unlockedLevel).toBe(71);
+    expect(state.progress.unlockedLevel).toBe(127);
     expect(rewardSolve(state.progress, last)).toBe(state.progress);
   });
   it('解鎖依關卡編號而非題目編號：編號 02 排在第 5 關，答對後解鎖第 6 關', () => {
@@ -158,7 +158,7 @@ describe('進度逐項驗證與儲存例外', () => {
   const badCases: [string, unknown][] = [
     ['根值為空', null], ['根值為陣列', []], ['缺欄位', {}], ['版本錯誤', { ...initialProgress(), version: 2 }],
     ['關卡為字串', { ...initialProgress(), unlockedLevel: '1' }], ['關卡為零', { ...initialProgress(), unlockedLevel: 0 }],
-    ['關卡超界', { ...initialProgress(), unlockedLevel: 72 }], ['關卡非整數', { ...initialProgress(), unlockedLevel: 1.5 }],
+    ['關卡超界', { ...initialProgress(), unlockedLevel: 128 }], ['關卡非整數', { ...initialProgress(), unlockedLevel: 1.5 }],
     ['金幣為負', { ...initialProgress(), coins: -1 }], ['金幣非整數', { ...initialProgress(), coins: 0.5 }],
     ['金幣型別錯誤', { ...initialProgress(), coins: '30' }], ['答對清單非陣列', { ...initialProgress(), solved: {} }],
     ['答對編號無效', { ...initialProgress(), solved: ['04'] }], ['答對編號型別錯誤', { ...initialProgress(), solved: [1] }],
@@ -187,8 +187,8 @@ describe('進度逐項驗證與儲存例外', () => {
   it('一致性修正保留較高關卡並限制上限', () => {
     expect(validateProgress({ ...initialProgress(), solved: ['03'] }, catalog)?.unlockedLevel).toBe(4);
     expect(validateProgress({ ...initialProgress(), unlockedLevel: 20, solved: ['01'] }, catalog)?.unlockedLevel).toBe(20);
-    const last = { ...catalog[0], id: '28', level: 71 };
-    expect(validateProgress({ ...initialProgress(), solved: ['28'] }, [...catalog, last])?.unlockedLevel).toBe(71);
+    const last = { ...catalog[0], id: '28', level: 127 };
+    expect(validateProgress({ ...initialProgress(), solved: ['28'] }, [...catalog, last])?.unlockedLevel).toBe(127);
     const moved = { ...catalog[1], id: '02', level: 5 };
     expect(validateProgress({ ...initialProgress(), solved: ['02'] }, [catalog[0], moved])?.unlockedLevel).toBe(6);
   });
@@ -196,12 +196,16 @@ describe('進度逐項驗證與儲存例外', () => {
     const value = Object.defineProperty({}, 'version', { get() { throw new Error('驗證失敗'); } });
     expect(validateProgress(value, catalog)).toBeNull();
   });
-  it('移除字必須逐項等於種子結果', () => {
+  it('舊存檔的移除位置依目前字庫重算，題庫增加後不會讓整份進度重設', () => {
+    // 2026-12-06 規格變更：題庫增加會改變每題字庫，舊存檔的移除位置不能照舊值比對。
     const state = transition(game(20), { type: 'remove' });
     expect(validateProgress(state.progress, catalog)).toEqual(state.progress);
-    const bad: Progress = structuredClone(state.progress);
-    bad.hints['01'].removedTiles.reverse();
-    expect(validateProgress(bad, catalog)).toBeNull();
+    const stale: Progress = structuredClone(state.progress);
+    stale.hints['01'].removedTiles.reverse();
+    expect(validateProgress(stale, catalog)).toEqual(state.progress);
+    const broken: Progress = structuredClone(state.progress);
+    broken.hints['01'].removedTiles = [0, 1, 2, 3, 99];
+    expect(validateProgress(broken, catalog)).toBeNull();
   });
   it('取得或讀取儲存物件失敗會回報，仍能遊玩', () => {
     const throwing = () => { throw new Error('存取受阻'); };

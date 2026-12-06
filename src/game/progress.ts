@@ -19,8 +19,9 @@ export function validateProgress(value: unknown, catalog: readonly Idiom[]): Pro
       if (!validId(id) || !object(hint) || !Array.isArray(hint.revealed) || !Array.isArray(hint.removedTiles)) return null;
       if (!unique(hint.revealed) || !hint.revealed.every(index => Number.isInteger(index) && index >= 0 && index < CONFIG.answerLength)) return null;
       if (hint.removedTiles.length) {
-        const expected = removalIndices(id, buildTiles(catalog.find(item => item.id === id)!, catalog));
-        if (hint.removedTiles.length !== CONFIG.removeCount || !hint.removedTiles.every((index, i) => index === expected[i])) return null;
+        // 題庫增加時各題字庫會改變，舊存檔的移除位置不能照舊值比對；已使用過移除提示者，改依目前字庫重算。
+        if (hint.removedTiles.length !== CONFIG.removeCount || !hint.removedTiles.every(index => Number.isInteger(index) && index >= 0 && index < CONFIG.tileCount) || !unique(hint.removedTiles)) return null;
+        hint.removedTiles = removalIndices(id, buildTiles(catalog.find(item => item.id === id)!, catalog));
       }
     }
     const progress = structuredClone(value) as unknown as Progress;

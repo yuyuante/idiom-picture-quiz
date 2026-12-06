@@ -16,13 +16,13 @@ const replacements = {
 };
 
 // 題目依關卡順序排列，id 才是永久編號；基準比較一律用 id，並略過階段後才新增的 level 欄位。
-const byId = [...idioms].sort((a, b) => (a.id < b.id ? -1 : 1));
-const strip = ({ level: _level, ...rest }: (typeof idioms)[number]) => rest;
+const byId = [...idioms].sort((a, b) => Number(a.id) - Number(b.id));
+const strip = ({ level: _level, accepted: _accepted, difficulty: _difficulty, ...rest }: (typeof idioms)[number]) => rest;
 
 describe('第 5 階段變更邊界', () => {
   it('恰有指定的 22 題原位替換，其餘 28 題所有欄位逐字不變', () => {
     expect(baseline.idioms).toHaveLength(50);
-    expect(byId.slice(50).map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉', '水落石出', '閉門造車', '過河拆橋', '開門見山', '杯盤狼藉', '呆若木雞', '斬草除根', '木已成舟', '漏網之魚', '疊床架屋', '勢如破竹', '入木三分', '門可羅雀', '歧路亡羊', '愛屋及烏', '自投羅網', '一葉知秋', '同舟共濟']);
+    expect(byId.slice(50).map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉', '水落石出', '閉門造車', '過河拆橋', '開門見山', '杯盤狼藉', '呆若木雞', '斬草除根', '木已成舟', '漏網之魚', '疊床架屋', '勢如破竹', '入木三分', '門可羅雀', '歧路亡羊', '愛屋及烏', '自投羅網', '一葉知秋', '同舟共濟', '縱虎歸山', '口若懸河', '投筆從戎', '門庭若市', '空中樓閣', '蜀犬吠日', '安步當車', '飲水思源', '瓜熟蒂落', '沐猴而冠', '勞燕分飛', '害群之馬', '殃及池魚', '長袖善舞', '隔岸觀火', '同床異夢', '一盤散沙', '獨木難支', '粗茶淡飯', '細水長流', '雨後春筍', '枯木逢春', '網開一面', '如坐針氈', '碩果僅存', '臨淵羨魚', '力透紙背', '弱不禁風', '月下老人', '學富五車', '快馬加鞭', '衣錦還鄉', '金城湯池', '守株待兔', '亡羊補牢', '狐假虎威', '鶴立雞群', '刻舟求劍', '望梅止渴', '水滴石穿', '錦上添花', '打草驚蛇', '杯弓蛇影', '走馬看花', '老馬識途', '南轅北轍', '塞翁失馬', '螳臂當車', '狗尾續貂', '破釜沉舟', '臥薪嘗膽', '完璧歸趙', '買櫝還珠', '緣木求魚', '班門弄斧', '雞鳴狗盜']);
     expect(Object.keys(replacements)).toHaveLength(22);
     expect(candidates.replacements.map(row => row.id)).toEqual(Object.keys(replacements).sort());
     const changed = byId.slice(0, 50).filter((item, index) => JSON.stringify(strip(item)) !== JSON.stringify(baseline.idioms[index]));
@@ -65,7 +65,7 @@ describe('第 5 階段變更邊界', () => {
   const regenerated = ['07', '24', '38'];
   const rebuilt = [...replaced, ...regenerated];
   const baseIds = Array.from({ length: 50 }, (_, index) => String(index + 1).padStart(2, '0'));
-  const allIds = [...baseIds, ...Array.from({ length: 21 }, (_, index) => String(index + 51))];
+  const allIds = [...baseIds, ...Array.from({ length: 77 }, (_, index) => String(index + 51))];
   const selection = JSON.parse(readFileSync('raw-images/selection.json', 'utf8')) as Record<string, string>;
   const sha = (path: string) => createHash('sha256').update(readFileSync(path)).digest('hex');
 
@@ -101,11 +101,11 @@ describe('第 5 階段變更邊界', () => {
     }
   });
 
-  it('selection 恰有 01 至 71 的鍵，未替換題選的圖在受保護的基準內，替換題選新圖', () => {
-    expect(Object.keys(selection).sort()).toEqual(allIds);
+  it('selection 恰有 01 至 127 的鍵，未替換題選的圖在受保護的基準內，替換題選新圖', () => {
+    expect(Object.keys(selection).sort((a, b) => Number(a) - Number(b))).toEqual(allIds);
     for (const id of allIds) {
       // 55 閉門造車選用 55-b 右格裁切出的 55-c（使用者 2026-12-05 指定）；其餘新題只能選 a 或 b。
-      if (id > '50') { expect(selection[id], id).toMatch(id === '55' ? /^c$/ : /^[ab]$/); expect(existsSync(`raw-images/${id}-${selection[id]}.png`), id).toBe(true); continue; }
+      if (Number(id) > 50) { expect(selection[id], id).toMatch(id === '55' ? /^c$/ : /^[ab]$/); expect(existsSync(`raw-images/${id}-${selection[id]}.png`), id).toBe(true); continue; }
       const letter = selection[id];
       expect(letter, id).toMatch(/^[ab]$/);
       expect(existsSync(`raw-images/${id}-${letter}.png`), `${id}-${letter}`).toBe(true);
@@ -115,7 +115,7 @@ describe('第 5 階段變更邊界', () => {
     }
   });
 
-  it('71 張 public 圖片都是所選原圖的轉檔結果（512 見方，品質 80 至 50 之一）', async () => {
+  it('127 張 public 圖片都是所選原圖的轉檔結果（512 見方，品質 80 至 50 之一）', async () => {
     for (const id of allIds) {
       const actual = sha(`public/images/${id}.webp`);
       let matched = false;

@@ -5,6 +5,10 @@ export interface Idiom {
   level: number;
   entryId: string;
   text: string;
+  /** 玩家排出的順序若在《成語典》有同字集的詞目即算答對；第一個是主條寫法。 */
+  accepted: string[];
+  /** 難度分數 D（建置時由使用率、圖意清晰度、字磚陷阱、典故合成），愈高愈難。 */
+  difficulty: number;
   zhuyin: string;
   definition: string;
   sourceUrl: string;

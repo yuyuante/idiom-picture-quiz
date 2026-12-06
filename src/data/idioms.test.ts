@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import idioms from './idioms.json';
 import candidates from '../../data/candidates.json';
+import difficultyScores from '../../data/difficulty-scores.json';
 import baseline from '../../data/stage-5-baseline.json';
 import { readSourceIdioms } from '../../scripts/source-idioms';
 import type { SourceIdiom } from '../../scripts/source-idioms';
@@ -12,14 +13,14 @@ import { variantChars } from '../game/variant-chars';
 import { alternativeFormChars } from '../game/alternative-forms';
 
 // 第 5 階段基準資料沒有關卡編號，回歸測試用 level 0 補齊型別。
-const legacy = <T extends object>(item: T) => ({ ...item, level: 0 });
+const legacy = <T extends { text: string }>(item: T) => ({ ...item, level: 0, accepted: [item.text], difficulty: 0 });
 let source: SourceIdiom[];
 beforeAll(() => { source = readSourceIdioms(); }, 30_000);
 
 describe('正式題庫', () => {
-  it('手寫異體字表涵蓋 71 題的 284 個答案字及保留的舊題回歸用字', () => {
+  it('手寫異體字表涵蓋 127 題的 508 個答案字及保留的舊題回歸用字', () => {
     const answer = idioms.flatMap(idiom => [...idiom.text]);
-    expect(answer).toHaveLength(284);
+    expect(answer).toHaveLength(508);
     expect(Object.keys(variantChars).sort()).toEqual([...new Set([...answer, ...baseline.idioms.flatMap(item => [...item.text])])].sort());
     for (const [char, variants] of Object.entries(variantChars)) {
       expect(new Set(variants).size).toBe(variants.length);
@@ -74,7 +75,8 @@ describe('正式題庫', () => {
       const chars = new Set(buildTiles(idiom, idioms).map(tile => tile.char));
       for (const row of source) {
         const letters = [...row.text];
-        if (letters.length === 4 && new Set(letters).size === 4 && row.text !== idiom.text && letters.every(char => chars.has(char))) {
+        // 同字異序的說法已列入 accepted（2026-12-06 使用者改規則），其餘詞目（換字、增減字）仍不得拼出。
+        if (letters.length === 4 && new Set(letters).size === 4 && !idiom.accepted.includes(row.text) && letters.every(char => chars.has(char))) {
           found.push(`${idiom.text} => ${row.text}`);
         }
       }
@@ -106,16 +108,16 @@ describe('正式題庫', () => {
     expect(tiles.find(tile => tile.char === '斧')?.isAnswer).toBe(false);
   });
 
-  it('71 題編號連續，詞目與正文 ID 唯一，71 筆現行紀錄、22 筆授權替換及 21 筆新增齊全', () => {
-    expect(idioms).toHaveLength(71);
-    expect(idioms.map(item => item.id).sort()).toEqual(Array.from({ length: 71 }, (_, index) => String(index + 1).padStart(2, '0')));
+  it('127 題編號連續，詞目與正文 ID 唯一，127 筆現行紀錄、22 筆授權替換及 77 筆新增齊全', () => {
+    expect(idioms).toHaveLength(127);
+    expect(idioms.map(item => item.id).sort((a, b) => Number(a) - Number(b))).toEqual(Array.from({ length: 127 }, (_, index) => String(index + 1).padStart(2, '0')));
     expect(candidates.levelOrderApproval).toBeTruthy();
     expect(idioms.map(item => item.id)).toEqual(candidates.levelOrder);
-    expect(idioms.map(item => item.level)).toEqual(Array.from({ length: 71 }, (_, index) => index + 1));
-    expect(new Set(idioms.map(item => item.text)).size).toBe(71);
-    expect(new Set(idioms.map(item => item.entryId)).size).toBe(71);
-    expect(candidates.candidates).toHaveLength(71);
-    expect(candidates.additions.map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉', '水落石出', '閉門造車', '過河拆橋', '開門見山', '杯盤狼藉', '呆若木雞', '斬草除根', '木已成舟', '漏網之魚', '疊床架屋', '勢如破竹', '入木三分', '門可羅雀', '歧路亡羊', '愛屋及烏', '自投羅網', '一葉知秋', '同舟共濟']);
+    expect(idioms.map(item => item.level)).toEqual(Array.from({ length: 127 }, (_, index) => index + 1));
+    expect(new Set(idioms.map(item => item.text)).size).toBe(127);
+    expect(new Set(idioms.map(item => item.entryId)).size).toBe(127);
+    expect(candidates.candidates).toHaveLength(127);
+    expect(candidates.additions.map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉', '水落石出', '閉門造車', '過河拆橋', '開門見山', '杯盤狼藉', '呆若木雞', '斬草除根', '木已成舟', '漏網之魚', '疊床架屋', '勢如破竹', '入木三分', '門可羅雀', '歧路亡羊', '愛屋及烏', '自投羅網', '一葉知秋', '同舟共濟', '縱虎歸山', '口若懸河', '投筆從戎', '門庭若市', '空中樓閣', '蜀犬吠日', '安步當車', '飲水思源', '瓜熟蒂落', '沐猴而冠', '勞燕分飛', '害群之馬', '殃及池魚', '長袖善舞', '隔岸觀火', '同床異夢', '一盤散沙', '獨木難支', '粗茶淡飯', '細水長流', '雨後春筍', '枯木逢春', '網開一面', '如坐針氈', '碩果僅存', '臨淵羨魚', '力透紙背', '弱不禁風', '月下老人', '學富五車', '快馬加鞭', '衣錦還鄉', '金城湯池', '守株待兔', '亡羊補牢', '狐假虎威', '鶴立雞群', '刻舟求劍', '望梅止渴', '水滴石穿', '錦上添花', '打草驚蛇', '杯弓蛇影', '走馬看花', '老馬識途', '南轅北轍', '塞翁失馬', '螳臂當車', '狗尾續貂', '破釜沉舟', '臥薪嘗膽', '完璧歸趙', '買櫝還珠', '緣木求魚', '班門弄斧', '雞鳴狗盜']);
     expect(candidates.additions.every(item => item.approved)).toBe(true);
     expect(candidates.replacements).toHaveLength(22);
     expect(candidates.replacements.every(item => item.approved)).toBe(true);
@@ -123,9 +125,9 @@ describe('正式題庫', () => {
     expect(candidates.candidates.every(item => item.isMainText)).toBe(true);
   });
 
-  it('關卡順序清單是 71 個題目編號的排列，且每題只出現一次', () => {
+  it('關卡順序清單是 127 個題目編號的排列，且每題只出現一次', () => {
     expect([...candidates.levelOrder].sort()).toEqual(candidates.selected.map(item => item.id).sort());
-    expect(new Set(candidates.levelOrder).size).toBe(71);
+    expect(new Set(candidates.levelOrder).size).toBe(127);
   });
 
   it('字庫不受題庫排列影響：把題庫反轉後每題的 24 字完全相同', () => {
@@ -144,9 +146,9 @@ describe('正式題庫', () => {
     expect(idiom.zhuyin).toBe(raw.zhuyin);
     expect(idiom.definition).toBe(raw.definition);
     expect([...idiom.text]).toHaveLength(4);
-    expect(Number.isInteger(idiom.level) && idiom.level >= 1 && idiom.level <= 71).toBe(true);
+    expect(Number.isInteger(idiom.level) && idiom.level >= 1 && idiom.level <= 127).toBe(true);
     for (const [field, value] of Object.entries(idiom)) {
-      if (field !== 'level') expect(String(value).trim().length, field).toBeGreaterThan(0);
+      if (!['level', 'accepted', 'difficulty'].includes(field)) expect(String(value).trim().length, field).toBeGreaterThan(0);
     }
     const url = new URL(idiom.sourceUrl);
     expect(url.protocol).toBe('https:');
@@ -177,6 +179,20 @@ describe('正式題庫', () => {
     const remaining = tiles.filter(tile => !removed.includes(tile.index));
     expect(remaining).toHaveLength(19);
     expect(remaining.filter(tile => tile.isAnswer)).toHaveLength(4);
+  });
+
+  it.each(idioms)('$id $text 的可接受說法恰為《成語典》全表（含非主條）同字集的四字詞目，主條寫法排第一', idiom => {
+    const expected = [idiom.text, ...[...new Set(source.filter(row => row.text !== idiom.text && [...row.text].length === 4 && [...row.text].sort().join('') === [...idiom.text].sort().join('')).map(row => row.text))].sort()];
+    expect(idiom.accepted).toEqual(expected);
+  });
+
+  it('每題難度分數等於評分表的公式值，且 127 題都有評分', () => {
+    expect(Object.keys(difficultyScores)).toHaveLength(127);
+    for (const idiom of idioms) {
+      const s = difficultyScores[idiom.id as keyof typeof difficultyScores];
+      expect(s.text).toBe(idiom.text);
+      expect(idiom.difficulty, idiom.text).toBe(2 * (4 - s.usage) + 2 * (4 - s.clarity) + s.trap + s.allusion);
+    }
   });
 
   it('授權說明是官方原檔，姓名標示含實際版本', () => {

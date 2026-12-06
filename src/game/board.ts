@@ -36,7 +36,7 @@ export function hintReason(game: GameState, kind: 'reveal' | 'remove'): string |
 function judge(game: GameState): GameState {
   if (game.slots.some(slot => slot.tileIndex === null)) return game;
   const answer = game.slots.map(slot => game.tiles[slot.tileIndex!].char).join('');
-  return answer === game.idiom.text
+  return game.idiom.accepted.includes(answer)
     ? { ...game, status: 'correct', progress: rewardSolve(game.progress, game.idiom) }
     : { ...game, status: 'wrong' };
 }

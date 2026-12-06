@@ -859,6 +859,622 @@
       "sourceRow": 215,
       "sourceCategory": "主條成語",
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%90%8C%E8%88%9F%E5%85%B1%E6%BF%9F&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 71,
+      "text": "縱虎歸山",
+      "isMainText": true,
+      "entryId": "1523",
+      "sourceNumber": "1523",
+      "sourceRow": 1524,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%B8%B1%E8%99%8E%E6%AD%B8%E5%B1%B1&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 72,
+      "text": "口若懸河",
+      "isMainText": true,
+      "entryId": "16",
+      "sourceNumber": "16",
+      "sourceRow": 17,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%8F%A3%E8%8B%A5%E6%87%B8%E6%B2%B3&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 73,
+      "text": "投筆從戎",
+      "isMainText": true,
+      "entryId": "21",
+      "sourceNumber": "21",
+      "sourceRow": 22,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%8A%95%E7%AD%86%E5%BE%9E%E6%88%8E&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 74,
+      "text": "門庭若市",
+      "isMainText": true,
+      "entryId": "127",
+      "sourceNumber": "127",
+      "sourceRow": 128,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%96%80%E5%BA%AD%E8%8B%A5%E5%B8%82&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 75,
+      "text": "空中樓閣",
+      "isMainText": true,
+      "entryId": "130",
+      "sourceNumber": "130",
+      "sourceRow": 131,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%A9%BA%E4%B8%AD%E6%A8%93%E9%96%A3&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 76,
+      "text": "蜀犬吠日",
+      "isMainText": true,
+      "entryId": "161",
+      "sourceNumber": "161",
+      "sourceRow": 162,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%9C%80%E7%8A%AC%E5%90%A0%E6%97%A5&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 77,
+      "text": "安步當車",
+      "isMainText": true,
+      "entryId": "257",
+      "sourceNumber": "257",
+      "sourceRow": 258,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%AE%89%E6%AD%A5%E7%95%B6%E8%BB%8A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 78,
+      "text": "飲水思源",
+      "isMainText": true,
+      "entryId": "311",
+      "sourceNumber": "311",
+      "sourceRow": 312,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%A3%B2%E6%B0%B4%E6%80%9D%E6%BA%90&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 79,
+      "text": "瓜熟蒂落",
+      "isMainText": true,
+      "entryId": "544",
+      "sourceNumber": "544",
+      "sourceRow": 545,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%93%9C%E7%86%9F%E8%92%82%E8%90%BD&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 80,
+      "text": "沐猴而冠",
+      "isMainText": true,
+      "entryId": "641",
+      "sourceNumber": "641",
+      "sourceRow": 642,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%B2%90%E7%8C%B4%E8%80%8C%E5%86%A0&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 81,
+      "text": "勞燕分飛",
+      "isMainText": true,
+      "entryId": "684",
+      "sourceNumber": "684",
+      "sourceRow": 685,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%8B%9E%E7%87%95%E5%88%86%E9%A3%9B&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 82,
+      "text": "害群之馬",
+      "isMainText": true,
+      "entryId": "716",
+      "sourceNumber": "716",
+      "sourceRow": 717,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%AE%B3%E7%BE%A4%E4%B9%8B%E9%A6%AC&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 83,
+      "text": "殃及池魚",
+      "isMainText": true,
+      "entryId": "726",
+      "sourceNumber": "726",
+      "sourceRow": 727,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%AE%83%E5%8F%8A%E6%B1%A0%E9%AD%9A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 84,
+      "text": "長袖善舞",
+      "isMainText": true,
+      "entryId": "731",
+      "sourceNumber": "731",
+      "sourceRow": 732,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%95%B7%E8%A2%96%E5%96%84%E8%88%9E&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 85,
+      "text": "隔岸觀火",
+      "isMainText": true,
+      "entryId": "762",
+      "sourceNumber": "762",
+      "sourceRow": 763,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%9A%94%E5%B2%B8%E8%A7%80%E7%81%AB&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 86,
+      "text": "同床異夢",
+      "isMainText": true,
+      "entryId": "848",
+      "sourceNumber": "848",
+      "sourceRow": 849,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%90%8C%E5%BA%8A%E7%95%B0%E5%A4%A2&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 87,
+      "text": "一盤散沙",
+      "isMainText": true,
+      "entryId": "977",
+      "sourceNumber": "977",
+      "sourceRow": 978,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B8%80%E7%9B%A4%E6%95%A3%E6%B2%99&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 88,
+      "text": "獨木難支",
+      "isMainText": true,
+      "entryId": "1236",
+      "sourceNumber": "1236",
+      "sourceRow": 1237,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%8D%A8%E6%9C%A8%E9%9B%A3%E6%94%AF&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 89,
+      "text": "粗茶淡飯",
+      "isMainText": true,
+      "entryId": "1358",
+      "sourceNumber": "1358",
+      "sourceRow": 1359,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%B2%97%E8%8C%B6%E6%B7%A1%E9%A3%AF&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 90,
+      "text": "細水長流",
+      "isMainText": true,
+      "entryId": "1390",
+      "sourceNumber": "1390",
+      "sourceRow": 1391,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%B4%B0%E6%B0%B4%E9%95%B7%E6%B5%81&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 91,
+      "text": "雨後春筍",
+      "isMainText": true,
+      "entryId": "1410",
+      "sourceNumber": "1410",
+      "sourceRow": 1411,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%9B%A8%E5%BE%8C%E6%98%A5%E7%AD%8D&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 92,
+      "text": "枯木逢春",
+      "isMainText": true,
+      "entryId": "1425",
+      "sourceNumber": "1425",
+      "sourceRow": 1426,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9E%AF%E6%9C%A8%E9%80%A2%E6%98%A5&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 93,
+      "text": "網開一面",
+      "isMainText": true,
+      "entryId": "1521",
+      "sourceNumber": "1521",
+      "sourceRow": 1522,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%B6%B2%E9%96%8B%E4%B8%80%E9%9D%A2&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 94,
+      "text": "如坐針氈",
+      "isMainText": true,
+      "entryId": "3500",
+      "sourceNumber": "3500",
+      "sourceRow": 3501,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%A6%82%E5%9D%90%E9%87%9D%E6%B0%88&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 95,
+      "text": "碩果僅存",
+      "isMainText": true,
+      "entryId": "5116",
+      "sourceNumber": "5116",
+      "sourceRow": 5117,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%A2%A9%E6%9E%9C%E5%83%85%E5%AD%98&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 96,
+      "text": "臨淵羨魚",
+      "isMainText": true,
+      "entryId": "5135",
+      "sourceNumber": "5135",
+      "sourceRow": 5136,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%87%A8%E6%B7%B5%E7%BE%A8%E9%AD%9A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 97,
+      "text": "力透紙背",
+      "isMainText": true,
+      "entryId": "431",
+      "sourceNumber": "431",
+      "sourceRow": 432,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%8A%9B%E9%80%8F%E7%B4%99%E8%83%8C&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 98,
+      "text": "弱不禁風",
+      "isMainText": true,
+      "entryId": "459",
+      "sourceNumber": "459",
+      "sourceRow": 460,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%BC%B1%E4%B8%8D%E7%A6%81%E9%A2%A8&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 99,
+      "text": "月下老人",
+      "isMainText": true,
+      "entryId": "713",
+      "sourceNumber": "713",
+      "sourceRow": 714,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9C%88%E4%B8%8B%E8%80%81%E4%BA%BA&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 100,
+      "text": "學富五車",
+      "isMainText": true,
+      "entryId": "720",
+      "sourceNumber": "720",
+      "sourceRow": 721,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%AD%B8%E5%AF%8C%E4%BA%94%E8%BB%8A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 101,
+      "text": "快馬加鞭",
+      "isMainText": true,
+      "entryId": "1001",
+      "sourceNumber": "1001",
+      "sourceRow": 1002,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%BF%AB%E9%A6%AC%E5%8A%A0%E9%9E%AD&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 102,
+      "text": "衣錦還鄉",
+      "isMainText": true,
+      "entryId": "1005",
+      "sourceNumber": "1005",
+      "sourceRow": 1006,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%A1%A3%E9%8C%A6%E9%82%84%E9%84%89&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 103,
+      "text": "金城湯池",
+      "isMainText": true,
+      "entryId": "1412",
+      "sourceNumber": "1412",
+      "sourceRow": 1413,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%87%91%E5%9F%8E%E6%B9%AF%E6%B1%A0&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 104,
+      "text": "守株待兔",
+      "isMainText": true,
+      "entryId": "39",
+      "sourceNumber": "39",
+      "sourceRow": 40,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%AE%88%E6%A0%AA%E5%BE%85%E5%85%94&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 105,
+      "text": "亡羊補牢",
+      "isMainText": true,
+      "entryId": "482",
+      "sourceNumber": "482",
+      "sourceRow": 483,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%BA%A1%E7%BE%8A%E8%A3%9C%E7%89%A2&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 106,
+      "text": "狐假虎威",
+      "isMainText": true,
+      "entryId": "32",
+      "sourceNumber": "32",
+      "sourceRow": 33,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%8B%90%E5%81%87%E8%99%8E%E5%A8%81&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 107,
+      "text": "鶴立雞群",
+      "isMainText": true,
+      "entryId": "217",
+      "sourceNumber": "217",
+      "sourceRow": 218,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%B6%B4%E7%AB%8B%E9%9B%9E%E7%BE%A4&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 108,
+      "text": "刻舟求劍",
+      "isMainText": true,
+      "entryId": "43",
+      "sourceNumber": "43",
+      "sourceRow": 44,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%88%BB%E8%88%9F%E6%B1%82%E5%8A%8D&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 109,
+      "text": "望梅止渴",
+      "isMainText": true,
+      "entryId": "26",
+      "sourceNumber": "26",
+      "sourceRow": 27,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9C%9B%E6%A2%85%E6%AD%A2%E6%B8%B4&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 110,
+      "text": "水滴石穿",
+      "isMainText": true,
+      "entryId": "179",
+      "sourceNumber": "179",
+      "sourceRow": 180,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%B0%B4%E6%BB%B4%E7%9F%B3%E7%A9%BF&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 111,
+      "text": "錦上添花",
+      "isMainText": true,
+      "entryId": "279",
+      "sourceNumber": "279",
+      "sourceRow": 280,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%8C%A6%E4%B8%8A%E6%B7%BB%E8%8A%B1&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 112,
+      "text": "打草驚蛇",
+      "isMainText": true,
+      "entryId": "55",
+      "sourceNumber": "55",
+      "sourceRow": 56,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%89%93%E8%8D%89%E9%A9%9A%E8%9B%87&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 113,
+      "text": "杯弓蛇影",
+      "isMainText": true,
+      "entryId": "49",
+      "sourceNumber": "49",
+      "sourceRow": 50,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9D%AF%E5%BC%93%E8%9B%87%E5%BD%B1&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 114,
+      "text": "走馬看花",
+      "isMainText": true,
+      "entryId": "44",
+      "sourceNumber": "44",
+      "sourceRow": 45,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%B5%B0%E9%A6%AC%E7%9C%8B%E8%8A%B1&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 115,
+      "text": "老馬識途",
+      "isMainText": true,
+      "entryId": "36",
+      "sourceNumber": "36",
+      "sourceRow": 37,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%80%81%E9%A6%AC%E8%AD%98%E9%80%94&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 116,
+      "text": "南轅北轍",
+      "isMainText": true,
+      "entryId": "28",
+      "sourceNumber": "28",
+      "sourceRow": 29,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%8D%97%E8%BD%85%E5%8C%97%E8%BD%8D&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 117,
+      "text": "塞翁失馬",
+      "isMainText": true,
+      "entryId": "534",
+      "sourceNumber": "534",
+      "sourceRow": 535,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%A1%9E%E7%BF%81%E5%A4%B1%E9%A6%AC&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 118,
+      "text": "螳臂當車",
+      "isMainText": true,
+      "entryId": "60",
+      "sourceNumber": "60",
+      "sourceRow": 61,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%9E%B3%E8%87%82%E7%95%B6%E8%BB%8A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 119,
+      "text": "狗尾續貂",
+      "isMainText": true,
+      "entryId": "501",
+      "sourceNumber": "501",
+      "sourceRow": 502,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%8B%97%E5%B0%BE%E7%BA%8C%E8%B2%82&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 120,
+      "text": "破釜沉舟",
+      "isMainText": true,
+      "entryId": "1714",
+      "sourceNumber": "1714",
+      "sourceRow": 1715,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%A0%B4%E9%87%9C%E6%B2%89%E8%88%9F&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 121,
+      "text": "臥薪嘗膽",
+      "isMainText": true,
+      "entryId": "198",
+      "sourceNumber": "198",
+      "sourceRow": 199,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%87%A5%E8%96%AA%E5%98%97%E8%86%BD&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 122,
+      "text": "完璧歸趙",
+      "isMainText": true,
+      "entryId": "340",
+      "sourceNumber": "340",
+      "sourceRow": 341,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%AE%8C%E7%92%A7%E6%AD%B8%E8%B6%99&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 123,
+      "text": "買櫝還珠",
+      "isMainText": true,
+      "entryId": "199",
+      "sourceNumber": "199",
+      "sourceRow": 200,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%B2%B7%E6%AB%9D%E9%82%84%E7%8F%A0&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 124,
+      "text": "緣木求魚",
+      "isMainText": true,
+      "entryId": "86",
+      "sourceNumber": "86",
+      "sourceRow": 87,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%B7%A3%E6%9C%A8%E6%B1%82%E9%AD%9A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 125,
+      "text": "班門弄斧",
+      "isMainText": true,
+      "entryId": "5",
+      "sourceNumber": "5",
+      "sourceRow": 6,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%8F%AD%E9%96%80%E5%BC%84%E6%96%A7&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 126,
+      "text": "雞鳴狗盜",
+      "isMainText": true,
+      "entryId": "474",
+      "sourceNumber": "474",
+      "sourceRow": 475,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%9B%9E%E9%B3%B4%E7%8B%97%E7%9B%9C&qTp=1"
     }
   ],
   "replacements": [
@@ -1372,6 +1988,286 @@
       "id": "71",
       "text": "同舟共濟",
       "entryId": "214"
+    },
+    {
+      "id": "72",
+      "text": "縱虎歸山",
+      "entryId": "1523"
+    },
+    {
+      "id": "73",
+      "text": "口若懸河",
+      "entryId": "16"
+    },
+    {
+      "id": "74",
+      "text": "投筆從戎",
+      "entryId": "21"
+    },
+    {
+      "id": "75",
+      "text": "門庭若市",
+      "entryId": "127"
+    },
+    {
+      "id": "76",
+      "text": "空中樓閣",
+      "entryId": "130"
+    },
+    {
+      "id": "77",
+      "text": "蜀犬吠日",
+      "entryId": "161"
+    },
+    {
+      "id": "78",
+      "text": "安步當車",
+      "entryId": "257"
+    },
+    {
+      "id": "79",
+      "text": "飲水思源",
+      "entryId": "311"
+    },
+    {
+      "id": "80",
+      "text": "瓜熟蒂落",
+      "entryId": "544"
+    },
+    {
+      "id": "81",
+      "text": "沐猴而冠",
+      "entryId": "641"
+    },
+    {
+      "id": "82",
+      "text": "勞燕分飛",
+      "entryId": "684"
+    },
+    {
+      "id": "83",
+      "text": "害群之馬",
+      "entryId": "716"
+    },
+    {
+      "id": "84",
+      "text": "殃及池魚",
+      "entryId": "726"
+    },
+    {
+      "id": "85",
+      "text": "長袖善舞",
+      "entryId": "731"
+    },
+    {
+      "id": "86",
+      "text": "隔岸觀火",
+      "entryId": "762"
+    },
+    {
+      "id": "87",
+      "text": "同床異夢",
+      "entryId": "848"
+    },
+    {
+      "id": "88",
+      "text": "一盤散沙",
+      "entryId": "977"
+    },
+    {
+      "id": "89",
+      "text": "獨木難支",
+      "entryId": "1236"
+    },
+    {
+      "id": "90",
+      "text": "粗茶淡飯",
+      "entryId": "1358"
+    },
+    {
+      "id": "91",
+      "text": "細水長流",
+      "entryId": "1390"
+    },
+    {
+      "id": "92",
+      "text": "雨後春筍",
+      "entryId": "1410"
+    },
+    {
+      "id": "93",
+      "text": "枯木逢春",
+      "entryId": "1425"
+    },
+    {
+      "id": "94",
+      "text": "網開一面",
+      "entryId": "1521"
+    },
+    {
+      "id": "95",
+      "text": "如坐針氈",
+      "entryId": "3500"
+    },
+    {
+      "id": "96",
+      "text": "碩果僅存",
+      "entryId": "5116"
+    },
+    {
+      "id": "97",
+      "text": "臨淵羨魚",
+      "entryId": "5135"
+    },
+    {
+      "id": "98",
+      "text": "力透紙背",
+      "entryId": "431"
+    },
+    {
+      "id": "99",
+      "text": "弱不禁風",
+      "entryId": "459"
+    },
+    {
+      "id": "100",
+      "text": "月下老人",
+      "entryId": "713"
+    },
+    {
+      "id": "101",
+      "text": "學富五車",
+      "entryId": "720"
+    },
+    {
+      "id": "102",
+      "text": "快馬加鞭",
+      "entryId": "1001"
+    },
+    {
+      "id": "103",
+      "text": "衣錦還鄉",
+      "entryId": "1005"
+    },
+    {
+      "id": "104",
+      "text": "金城湯池",
+      "entryId": "1412"
+    },
+    {
+      "id": "105",
+      "text": "守株待兔",
+      "entryId": "39"
+    },
+    {
+      "id": "106",
+      "text": "亡羊補牢",
+      "entryId": "482"
+    },
+    {
+      "id": "107",
+      "text": "狐假虎威",
+      "entryId": "32"
+    },
+    {
+      "id": "108",
+      "text": "鶴立雞群",
+      "entryId": "217"
+    },
+    {
+      "id": "109",
+      "text": "刻舟求劍",
+      "entryId": "43"
+    },
+    {
+      "id": "110",
+      "text": "望梅止渴",
+      "entryId": "26"
+    },
+    {
+      "id": "111",
+      "text": "水滴石穿",
+      "entryId": "179"
+    },
+    {
+      "id": "112",
+      "text": "錦上添花",
+      "entryId": "279"
+    },
+    {
+      "id": "113",
+      "text": "打草驚蛇",
+      "entryId": "55"
+    },
+    {
+      "id": "114",
+      "text": "杯弓蛇影",
+      "entryId": "49"
+    },
+    {
+      "id": "115",
+      "text": "走馬看花",
+      "entryId": "44"
+    },
+    {
+      "id": "116",
+      "text": "老馬識途",
+      "entryId": "36"
+    },
+    {
+      "id": "117",
+      "text": "南轅北轍",
+      "entryId": "28"
+    },
+    {
+      "id": "118",
+      "text": "塞翁失馬",
+      "entryId": "534"
+    },
+    {
+      "id": "119",
+      "text": "螳臂當車",
+      "entryId": "60"
+    },
+    {
+      "id": "120",
+      "text": "狗尾續貂",
+      "entryId": "501"
+    },
+    {
+      "id": "121",
+      "text": "破釜沉舟",
+      "entryId": "1714"
+    },
+    {
+      "id": "122",
+      "text": "臥薪嘗膽",
+      "entryId": "198"
+    },
+    {
+      "id": "123",
+      "text": "完璧歸趙",
+      "entryId": "340"
+    },
+    {
+      "id": "124",
+      "text": "買櫝還珠",
+      "entryId": "199"
+    },
+    {
+      "id": "125",
+      "text": "緣木求魚",
+      "entryId": "86"
+    },
+    {
+      "id": "126",
+      "text": "班門弄斧",
+      "entryId": "5"
+    },
+    {
+      "id": "127",
+      "text": "雞鳴狗盜",
+      "entryId": "474"
     }
   ],
   "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變",
@@ -1501,6 +2397,342 @@
       "text": "同舟共濟",
       "approved": true,
       "reason": "使用者 2026-12-05 核可新增（具象第 2 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "72",
+      "text": "縱虎歸山",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "73",
+      "text": "口若懸河",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "74",
+      "text": "投筆從戎",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "75",
+      "text": "門庭若市",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "76",
+      "text": "空中樓閣",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "77",
+      "text": "蜀犬吠日",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "78",
+      "text": "安步當車",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "79",
+      "text": "飲水思源",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "80",
+      "text": "瓜熟蒂落",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "81",
+      "text": "沐猴而冠",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "82",
+      "text": "勞燕分飛",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "83",
+      "text": "害群之馬",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "84",
+      "text": "殃及池魚",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "85",
+      "text": "長袖善舞",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "86",
+      "text": "隔岸觀火",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "87",
+      "text": "同床異夢",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "88",
+      "text": "一盤散沙",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "89",
+      "text": "獨木難支",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "90",
+      "text": "粗茶淡飯",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "91",
+      "text": "細水長流",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "92",
+      "text": "雨後春筍",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "93",
+      "text": "枯木逢春",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "94",
+      "text": "網開一面",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "95",
+      "text": "如坐針氈",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "96",
+      "text": "碩果僅存",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "97",
+      "text": "臨淵羨魚",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "98",
+      "text": "力透紙背",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "99",
+      "text": "弱不禁風",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "100",
+      "text": "月下老人",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "101",
+      "text": "學富五車",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "102",
+      "text": "快馬加鞭",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "103",
+      "text": "衣錦還鄉",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "104",
+      "text": "金城湯池",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可新增（具象第 3 批），構圖與選圖見 raw-images/log.md"
+    },
+    {
+      "id": "105",
+      "text": "守株待兔",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "106",
+      "text": "亡羊補牢",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "107",
+      "text": "狐假虎威",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "108",
+      "text": "鶴立雞群",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "109",
+      "text": "刻舟求劍",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "110",
+      "text": "望梅止渴",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "111",
+      "text": "水滴石穿",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "112",
+      "text": "錦上添花",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "113",
+      "text": "打草驚蛇",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "114",
+      "text": "杯弓蛇影",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "115",
+      "text": "走馬看花",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "116",
+      "text": "老馬識途",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "117",
+      "text": "南轅北轍",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "118",
+      "text": "塞翁失馬",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "119",
+      "text": "螳臂當車",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "120",
+      "text": "狗尾續貂",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "121",
+      "text": "破釜沉舟",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "122",
+      "text": "臥薪嘗膽",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "123",
+      "text": "完璧歸趙",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "124",
+      "text": "買櫝還珠",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "125",
+      "text": "緣木求魚",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "126",
+      "text": "班門弄斧",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "127",
+      "text": "雞鳴狗盜",
+      "approved": true,
+      "reason": "使用者 2026-12-06 核可加回（第 5 階段因同字異序排除，規則改為接受成語典內的同字異序說法），圖片來源見 raw-images/log.md"
     }
   ],
   "levelOrder": [
@@ -1574,7 +2806,63 @@
     "18",
     "13",
     "38",
-    "28"
+    "28",
+    "73",
+    "75",
+    "87",
+    "90",
+    "99",
+    "102",
+    "103",
+    "76",
+    "79",
+    "80",
+    "83",
+    "86",
+    "88",
+    "92",
+    "93",
+    "108",
+    "111",
+    "112",
+    "113",
+    "115",
+    "94",
+    "95",
+    "101",
+    "105",
+    "106",
+    "107",
+    "109",
+    "110",
+    "114",
+    "116",
+    "118",
+    "121",
+    "72",
+    "89",
+    "91",
+    "104",
+    "122",
+    "74",
+    "78",
+    "82",
+    "96",
+    "120",
+    "125",
+    "81",
+    "85",
+    "97",
+    "98",
+    "117",
+    "119",
+    "124",
+    "127",
+    "84",
+    "100",
+    "126",
+    "77",
+    "123"
   ],
-  "levelOrderApproval": "2026-12-05 使用者核可由易至難順序（成語常見度、答案字難度、單格先於多格）；id 為題目永久編號，關卡編號由此清單位置決定；2026-12-05 新增 64 至 71 共 8 題，依同一標準由 Claude 插入適當位置，使用者另行確認"
+  "levelOrderApproval": "2026-12-05 使用者核可前 71 題由易至難順序；2026-12-06 新增 56 題接在其後，依難度分數由低到高。使用者同日核可改為依難度分數分層抽題，此清單僅為過渡期的關卡順序，待組別抽題上線後移除。"
 }

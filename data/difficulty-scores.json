@@ -25,8 +25,7 @@
     "usage": 2,
     "clarity": 2,
     "trap": 3,
-    "allusion": 2,
-    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
+    "allusion": 2
   },
   "14": {
     "text": "胸有成竹",
@@ -61,8 +60,7 @@
     "usage": 2,
     "clarity": 2,
     "trap": 3,
-    "allusion": 2,
-    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
+    "allusion": 2
   },
   "19": {
     "text": "三人成虎",
@@ -244,8 +242,7 @@
     "usage": 1,
     "clarity": 2,
     "trap": 3,
-    "allusion": 2,
-    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
+    "allusion": 2
   },
   "45": {
     "text": "聞雞起舞",
@@ -287,8 +284,7 @@
     "usage": 2,
     "clarity": 2,
     "trap": 3,
-    "allusion": 2,
-    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
+    "allusion": 2
   },
   "51": {
     "text": "破鏡重圓",
@@ -309,8 +305,7 @@
     "usage": 2,
     "clarity": 2,
     "trap": 3,
-    "allusion": 1,
-    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
+    "allusion": 1
   },
   "54": {
     "text": "水落石出",
@@ -478,8 +473,7 @@
     "usage": 1,
     "clarity": 3,
     "trap": 2,
-    "allusion": 2,
-    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
+    "allusion": 2
   },
   "78": {
     "text": "安步當車",
@@ -675,184 +669,161 @@
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "106": {
     "text": "亡羊補牢",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "107": {
     "text": "狐假虎威",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "108": {
     "text": "鶴立雞群",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 1,
-    "status": "加回待排入"
+    "allusion": 1
   },
   "109": {
     "text": "刻舟求劍",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "110": {
     "text": "望梅止渴",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "111": {
     "text": "水滴石穿",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 1,
-    "status": "加回待排入"
+    "allusion": 1
   },
   "112": {
     "text": "錦上添花",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 1,
-    "status": "加回待排入"
+    "allusion": 1
   },
   "113": {
     "text": "打草驚蛇",
     "usage": 3,
     "clarity": 3,
     "trap": 0,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "114": {
     "text": "杯弓蛇影",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "115": {
     "text": "走馬看花",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 1,
-    "status": "加回待排入"
+    "allusion": 1
   },
   "116": {
     "text": "老馬識途",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "117": {
     "text": "南轅北轍",
     "usage": 3,
     "clarity": 2,
     "trap": 2,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "118": {
     "text": "塞翁失馬",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "119": {
     "text": "螳臂當車",
     "usage": 2,
     "clarity": 3,
     "trap": 2,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "120": {
     "text": "狗尾續貂",
     "usage": 2,
     "clarity": 3,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "121": {
     "text": "破釜沉舟",
     "usage": 3,
     "clarity": 3,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "122": {
     "text": "臥薪嘗膽",
     "usage": 3,
     "clarity": 3,
     "trap": 2,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "123": {
     "text": "完璧歸趙",
     "usage": 2,
     "clarity": 2,
     "trap": 2,
-    "allusion": 2,
-    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
+    "allusion": 2
   },
   "124": {
     "text": "買櫝還珠",
     "usage": 2,
     "clarity": 3,
     "trap": 2,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "125": {
     "text": "緣木求魚",
     "usage": 2,
     "clarity": 3,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "126": {
     "text": "班門弄斧",
     "usage": 2,
     "clarity": 2,
     "trap": 1,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "127": {
     "text": "雞鳴狗盜",
     "usage": 2,
     "clarity": 3,
     "trap": 2,
-    "allusion": 2,
-    "status": "加回待排入"
+    "allusion": 2
   },
   "01": {
     "text": "畫蛇添足",

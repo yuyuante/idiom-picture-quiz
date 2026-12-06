@@ -8,6 +8,11 @@ export function sameCharsDifferentOrder(text: string, other: string): boolean {
     && [...text].sort().join('') === [...other].sort().join('');
 }
 
+// 玩家排出的順序只要在《成語典》全表（含非主條）有同字集的四字詞目即算答對；主條寫法排第一。
+export function acceptedOrders(text: string, source: readonly { text: string }[]): string[] {
+  return [text, ...[...new Set(source.filter(row => sameCharsDifferentOrder(text, row.text)).map(row => row.text))].sort()];
+}
+
 export function findAnagrams(selected: readonly { text: string }[], source: readonly { text: string }[]) {
   return selected.flatMap(item => source
     .filter(row => sameCharsDifferentOrder(item.text, row.text))

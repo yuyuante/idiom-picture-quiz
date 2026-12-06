@@ -33,7 +33,7 @@ function App() {
     return () => window.removeEventListener('hashchange', navigate);
   }, []);
   useEffect(() => {
-    const match = /^#\/level\/(\d{2})$/.exec(route);
+    const match = /^#\/level\/(\d{2,3})$/.exec(route);
     if (route === home || route === '#/about') {
       current.current = null;
       setGame(null);

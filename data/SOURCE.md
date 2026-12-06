@@ -142,3 +142,7 @@
 重現：`node scripts/check-candidates.ts --verify` 離線核對原始資料與既存網站 ID 紀錄，不宣稱重新連線；`npm run data -- --write` 依本次授權覆寫題庫，不呼叫 Git；`node scripts/check-anagrams.ts` 掃描現行 50 題。缺 XLSX 時同字異序腳本明確略過、退出碼 2，對應原始資料測試明確略過；檔案雜湊不符則失敗，不當作缺檔略過。
 
 原備選中魚目混珠、投鼠忌器、愚公移山、夜郎自大已採用；雞鳴狗盜有同字異序說法而移出，保留一丘之貉。其餘 28 題以修改前 data/stage-5-baseline.json 全欄位比對，22 題保留題號與 image 路徑。selection.json 及既有 PNG／WebP 不變；22 題均標為圖片待重生，詳見 reviews/stage-5-implementation.md。
+
+## 第 9、10 階段：同字異序改為接受（2026-12-06）
+
+使用者改規則：同字異序說法不再排除，改為接受《成語典》全表（含非主條）內同字集的詞目。build-idioms.ts 為每題寫入 accepted 清單；加回 22 題第 5 階段替換題與雞鳴狗盜，另新增 33 題。詳見 reviews/stage-9-implementation.md。
