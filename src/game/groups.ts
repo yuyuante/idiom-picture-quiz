@@ -72,6 +72,11 @@ export function drawGroup<T extends Scored>(catalog: readonly T[], solved: reado
       need[tier] -= taken.length;
     }
   }
+  // 未答對題不足 10 題時，用已答對的題目補滿 10 題；補上的題目一開始就顯示為已答對。
+  if (chosen.length < GROUP_SIZE) {
+    const used = new Set(chosen.map(item => item.id));
+    chosen.push(...shuffleWith(sorted.filter(item => solved.includes(item.id) && !used.has(item.id)), random).slice(0, GROUP_SIZE - chosen.length));
+  }
   return { entries: sortByDifficulty(chosen, random).map(item => ({ id: item.id, tier: tierOf.get(item.id)! })), review: false };
 }
 

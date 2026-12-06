@@ -99,12 +99,18 @@ describe('抽一組', () => {
     expect(group.entries.filter(entry => entry.tier === 'easy')).toHaveLength(0);
     expect(new Set(group.entries.map(entry => entry.id)).size).toBe(10);
   });
-  it('剩下不足 10 題時，這一組只有剩下的題數', () => {
+  it('未答對題不足 10 題時，用已答對的題補滿 10 題，補上的題目不重複', () => {
     const catalog = make(20);
     const tiers = splitTiers(eligible(catalog));
     const all = [...tiers.easy, ...tiers.mid, ...tiers.hard].map(item => item.id);
-    const group = drawGroup(catalog, all.slice(0, 15), createRng('seed'));
-    expect(group.entries.map(entry => entry.id).sort()).toEqual(all.slice(15).sort());
+    const solved = all.slice(0, 15);
+    const group = drawGroup(catalog, solved, createRng('seed'));
+    const ids = group.entries.map(entry => entry.id);
+    expect(group.review).toBe(false);
+    expect(ids).toHaveLength(10);
+    expect(new Set(ids).size).toBe(10);
+    for (const open of all.slice(15)) expect(ids).toContain(open);
+    expect(ids.filter(id => solved.includes(id))).toHaveLength(5);
   });
   it('可用題庫全部答對後進入複習組：10 題不重複，由易到難', () => {
     const catalog = make(127);
@@ -156,6 +162,14 @@ describe('組別存檔', () => {
     expect(loaded.entries.map(entry => entry.id)).not.toContain(gone);
     expect(loaded.entries).toHaveLength(9);
     expect(loadGroup([], initialProgress(), () => port)).toBeNull();
+  });
+  it('混有格式不合格的項目時整份存檔作廢，不沿用殘缺的一組', () => {
+    const port = memory();
+    const group = state();
+    port.setItem('idiom-picture-quiz:group:v1', JSON.stringify({ version: 1, review: false, done: [], entries: [...group.entries.slice(0, 9), { id: 5, tier: 'easy' }] }));
+    expect(loadGroup(catalog, initialProgress(), () => port)).toBeNull();
+    port.setItem('idiom-picture-quiz:group:v1', JSON.stringify({ version: 1, review: false, done: [1], entries: group.entries }));
+    expect(loadGroup(catalog, initialProgress(), () => port)).toBeNull();
   });
   it.each(['{', 'null', '[]', '{"version":2}', '{"version":1,"entries":"x","done":[],"review":false}', '{"version":1,"entries":[{"id":"001","tier":"x"}],"done":[],"review":false}'])('毀損或不合格的存檔 %s 回傳 null', raw => {
     const port = memory();

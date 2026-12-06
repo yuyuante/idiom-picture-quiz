@@ -153,6 +153,21 @@ test('8d. 可接受說法：守株待兔也可排成待兔守株', async ({ page
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('守株待兔');
 });
 
+test('8e. 複習組：四格全部揭開的題目一進入就算完成，本組仍可完成', async ({ page }) => {
+  const id = ids[0]!;
+  await seed(page, { solved: ids, hints: { [id]: { revealed: [0, 1, 2, 3], removedTiles: [] } } }, groupOf(firstGroup, { review: true }));
+  await page.goto('/#/level/' + id);
+  await expect(page.getByText('成語釋義', { exact: true })).toBeVisible();
+  await page.getByRole('link', { name: '回到本組題目' }).click();
+  await expect(page.getByText('複習組已答對 1 / 10 題')).toBeVisible();
+  for (const other of firstGroup.slice(1)) {
+    await page.goto('/#/level/' + other);
+    await solve(page, other);
+  }
+  await page.goto('/#/');
+  await expect(page.getByRole('button', { name: '開始下一組' })).toBeVisible();
+});
+
 test('9. 離線作答、127 張圖與授權檔快取', async ({ page, context }) => {
   await seed(page);
   await page.goto('/#/');

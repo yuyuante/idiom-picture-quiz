@@ -25,10 +25,12 @@ export function loadGroup(catalog: readonly Idiom[], progress: Progress, storage
     if (raw === null) return null;
     const value: unknown = JSON.parse(raw);
     if (!isObject(value) || value.version !== 1 || !Array.isArray(value.entries) || !Array.isArray(value.done) || typeof value.review !== 'boolean') return null;
-    const entries = value.entries.filter((entry): entry is GroupEntry =>
-      isObject(entry) && typeof entry.id === 'string' && TIERS.includes(entry.tier as never) && catalog.some(item => item.id === entry.id));
+    const wellFormed = (entry: unknown): entry is GroupEntry => isObject(entry) && typeof entry.id === 'string' && TIERS.includes(entry.tier as never);
+    if (!value.entries.every(wellFormed) || !value.done.every(id => typeof id === 'string')) return null;
+    // 格式正確但題目已不在題庫的項目直接丟掉，其餘照舊。
+    const entries = (value.entries as GroupEntry[]).filter(entry => catalog.some(item => item.id === entry.id));
     if (entries.length === 0 || entries.length > GROUP_SIZE || new Set(entries.map(entry => entry.id)).size !== entries.length) return null;
-    const state: GroupState = { entries, review: value.review, done: value.done.filter((id): id is string => typeof id === 'string') };
+    const state: GroupState = { entries, review: value.review, done: value.done as string[] };
     return isComplete(state, progress) ? null : state;
   } catch { return null; }
 }

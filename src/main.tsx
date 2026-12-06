@@ -61,6 +61,10 @@ function App() {
     }
     const next = createGame(idiom, idioms, progressRef.current);
     if (next.progress !== progressRef.current) persist(next.progress);
+    // 複習題的四格若已全部揭開，開場就是答對狀態，不會經過 act，所以在這裡補記完成。
+    if (next.status === 'correct' && groupRef.current.review) {
+      setGroup(old => old.done.includes(idiom.id) ? old : { ...old, done: [...old.done, idiom.id] });
+    }
     current.current = next;
     setGame(next);
   }, [route]);
