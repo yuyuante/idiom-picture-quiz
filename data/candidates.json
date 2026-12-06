@@ -1756,7 +1756,7 @@
       "order": 152,
       "text": "李代桃僵",
       "isMainText": true,
-      "entryId": "1382",
+      "entryId": "1383",
       "sourceNumber": "1382",
       "sourceRow": 1383,
       "sourceCategory": "主條成語",
@@ -1767,7 +1767,7 @@
       "order": 153,
       "text": "得魚忘筌",
       "isMainText": true,
-      "entryId": "1468",
+      "entryId": "1469",
       "sourceNumber": "1468",
       "sourceRow": 1469,
       "sourceCategory": "主條成語",
@@ -1778,7 +1778,7 @@
       "order": 154,
       "text": "結草銜環",
       "isMainText": true,
-      "entryId": "1508",
+      "entryId": "1509",
       "sourceNumber": "1508",
       "sourceRow": 1509,
       "sourceCategory": "主條成語",
@@ -1789,7 +1789,7 @@
       "order": 155,
       "text": "牝雞司晨",
       "isMainText": true,
-      "entryId": "5139",
+      "entryId": "78389",
       "sourceNumber": "5139",
       "sourceRow": 5140,
       "sourceCategory": "主條成語",
@@ -1800,7 +1800,7 @@
       "order": 156,
       "text": "鳥語花香",
       "isMainText": true,
-      "entryId": "5332",
+      "entryId": "78609",
       "sourceNumber": "5332",
       "sourceRow": 5333,
       "sourceCategory": "主條成語",
@@ -2760,27 +2760,27 @@
     {
       "id": "153",
       "text": "李代桃僵",
-      "entryId": "1382"
+      "entryId": "1383"
     },
     {
       "id": "154",
       "text": "得魚忘筌",
-      "entryId": "1468"
+      "entryId": "1469"
     },
     {
       "id": "155",
       "text": "結草銜環",
-      "entryId": "1508"
+      "entryId": "1509"
     },
     {
       "id": "156",
       "text": "牝雞司晨",
-      "entryId": "5139"
+      "entryId": "78389"
     },
     {
       "id": "157",
       "text": "鳥語花香",
-      "entryId": "5332"
+      "entryId": "78609"
     },
     {
       "id": "158",
