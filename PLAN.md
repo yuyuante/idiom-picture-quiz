@@ -343,7 +343,7 @@ interface Progress {
 4. 抽象成語另有典故場景才可入畫，每 5 題列構圖說明，由使用者逐題確認後才生圖。
 5. 圖片無文字、招牌、印章，避免現代或西式元素。預設為單一場景。需要順序或對比才能說明意義的，可用 2 至 3 格分鏡，構圖說明須標明格數與每格內容，格間可用箭頭，格內不加文字（使用者 2026-12-03 同意）。
 
-流程：規則粗篩，人工複核畫面辨識度，擬構圖說明，Codex 生圖 a、b 兩張，Claude 選圖並記錄理由，npm run images 轉檔，測試與 e2e，Codex 複核（Blocker 0 且 Major 0），本機提交。
+流程：規則粗篩，人工複核畫面辨識度，擬構圖說明，Codex 生圖 a、b 兩張，Claude 選圖並記錄理由，npm run images 轉檔，測試與 e2e，Codex 複核（第 1 類「簽入前必須修改」為 0 項），本機提交。
 
 ---
 
@@ -379,7 +379,7 @@ interface Progress {
 
 ## 11. 階段與驗收
 
-每個階段結束時：`npm run build`、`npm test`（第 4 階段另加 `npm run test:e2e`）全部成功，在本機 git 提交一次，然後停止，等 Claude Code CLI 審查到 Blocker = 0、Major = 0，才進入下一階段。
+每個階段結束時：`npm run build`、`npm test`（第 4 階段另加 `npm run test:e2e`）全部成功，在本機 git 提交一次，然後停止，等 Claude Code CLI 審查到第 1 類「簽入前必須修改」為 0 項，才進入下一階段。
 
 | 階段 | 內容 | 停止點 |
 |---|---|---|
