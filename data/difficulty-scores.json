@@ -25,7 +25,8 @@
     "usage": 2,
     "clarity": 2,
     "trap": 3,
-    "allusion": 2
+    "allusion": 2,
+    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
   },
   "14": {
     "text": "胸有成竹",
@@ -60,7 +61,8 @@
     "usage": 2,
     "clarity": 2,
     "trap": 3,
-    "allusion": 2
+    "allusion": 2,
+    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
   },
   "19": {
     "text": "三人成虎",
@@ -242,7 +244,8 @@
     "usage": 1,
     "clarity": 2,
     "trap": 3,
-    "allusion": 2
+    "allusion": 2,
+    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
   },
   "45": {
     "text": "聞雞起舞",
@@ -284,7 +287,8 @@
     "usage": 2,
     "clarity": 2,
     "trap": 3,
-    "allusion": 2
+    "allusion": 2,
+    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
   },
   "51": {
     "text": "破鏡重圓",
@@ -305,7 +309,8 @@
     "usage": 2,
     "clarity": 2,
     "trap": 3,
-    "allusion": 1
+    "allusion": 1,
+    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
   },
   "54": {
     "text": "水落石出",
@@ -473,7 +478,8 @@
     "usage": 1,
     "clarity": 3,
     "trap": 2,
-    "allusion": 2
+    "allusion": 2,
+    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
   },
   "78": {
     "text": "安步當車",
@@ -814,7 +820,7 @@
     "clarity": 2,
     "trap": 2,
     "allusion": 2,
-    "status": "加回待排入"
+    "status": "本次不計入（最難 7 題，湊 10 的倍數）"
   },
   "124": {
     "text": "買櫝還珠",
