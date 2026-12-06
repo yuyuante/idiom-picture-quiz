@@ -4,7 +4,7 @@ import { pathToFileURL } from 'node:url';
 import sharp from 'sharp';
 
 export const MAX_BYTES = 81_920;
-const ids = Array.from({ length: 127 }, (_, index) => String(index + 1).padStart(2, '0'));
+const ids = Array.from({ length: 160 }, (_, index) => String(index + 1).padStart(2, '0'));
 
 export function validateSelection(selection: unknown, rawDirectory: string): { id: string; input: string }[] {
   if (selection === null || typeof selection !== 'object' || Array.isArray(selection)) {
