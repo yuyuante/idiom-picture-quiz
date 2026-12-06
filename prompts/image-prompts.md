@@ -905,3 +905,55 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A tall golden-yellow city wall with watchtowers is surrounded by a wide moat of hot water with steam rising from it, looking impregnable and strong. No people or battle. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+## 第 10 階段新增（同字異序加回，需生圖 6 題，2026-12-06 使用者核可構圖）
+
+狀態：已核可，臥薪嘗膽改為單格。題號為暫定。
+
+### 113 打草驚蛇
+
+構圖說明：單格。古裝農夫戴斗笠，用木棍撥打草叢，一條蛇受驚昂起頭，農夫愣住。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese farmer in a straw hat and plain Han-style robe pokes a thick grass patch with a wooden stick, and a startled snake rears its head out of the grass while the farmer freezes in surprise. No injuries. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 118 塞翁失馬
+
+構圖說明：單格。白鬚老翁站在籬笆柵門旁，一匹馬跑向遠山，鄰居嘆氣，老翁捋鬚微笑；茅屋，無西式帽子。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An old white-bearded man in a plain Han-style robe stands calmly by an open wooden fence gate, stroking his beard with a gentle smile, while a brown horse gallops away toward distant hills. A neighbor beside him sighs with his hands raised in sympathy. Thatched-roof village houses in the background. The escaping horse through the open fence gate is the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 120 狗尾續貂
+
+構圖說明：單格。古裝官員的朝帽上插滿貂尾，另一人把一條蓬鬆的狗尾夾進帽中；帽子是漢式，不畫清代官帽與辮子。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Two ancient Chinese court officials in Han-style robes: one holds a tall black court hat decorated with several sleek sable tails, and the other is clipping a fluffy mismatched dog tail onto the hat among the sable tails. The hat is a Han-dynasty style court hat, not a Qing-dynasty hat, and no braided queue hairstyle. The fluffy dog tail among the sleek sable tails must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 122 臥薪嘗膽
+
+構圖說明：單格。越王穿粗布衣，髮髻綁頭巾，睡在一捆柴薪上，頭頂懸著一顆苦膽，他伸舌舔嘗並皺眉；不戴王冠。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese king in coarse plain cloth robes with his hair in a simple bun and headband, no crown, lies on a bed made of bundled firewood. A bitter gallbladder hangs on a string above his face and he sticks out his tongue to taste it with a determined frown. The firewood bed and the hanging gall must be clear. Humble room. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 126 班門弄斧
+
+構圖說明：單格。木匠工坊的大門前，一名年輕人得意地揮動斧頭，門內老師傅抱臂含笑，旁邊堆著木料與曲尺。畫面不放文字或匾額。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. In front of the large wooden gate of an ancient Chinese carpenter's workshop, a young man proudly swings an axe to show off, while an old master carpenter stands in the gateway with folded arms and an amused smile. Stacks of timber and a carpenter's square lean beside the gate. The gate and workshop must be clear. No plaque or writing. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 127 雞鳴狗盜
+
+構圖說明：2 格。左格：宮中庫房，一人披狗皮趴地，悄悄取走架上的白色皮裘；右格：夜晚城門，一人雙手圈嘴學雞啼，守門兵打著哈欠開門，一行人出城。不畫暴力。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story in ancient China. Left panel: inside a palace storeroom at night, a man wearing a dog-skin costume crawls on all fours and quietly takes a white fur coat from a shelf. Right panel: at a city gate at night, another man cups his hands around his mouth to crow like a rooster, a sleepy gate guard yawns and opens the gate, and a small group of travelers walks out. The dog costume and the rooster crowing must be clear. No violence. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
