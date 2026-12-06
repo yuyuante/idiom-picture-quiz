@@ -8,6 +8,8 @@ import { initialProgress, loadProgress, saveProgress, validateProgress } from '.
 import type { StoragePort } from './progress';
 import { buildTiles, removalIndices } from './tiles';
 import type { Progress } from './types';
+import idiomsData from '../data/idioms.json';
+import type { Idiom } from './types';
 
 const game = (coins = 0) => createGame(catalog[0], catalog, { ...initialProgress(), coins });
 const selectChar = (state: GameState, char: string) => transition(state, { type: 'select', index: state.tiles.find(tile => tile.char === char)!.index });
@@ -33,8 +35,8 @@ describe('字庫與可重現亂數', () => {
 });
 
 describe('答案有重複字（虎視眈眈）', () => {
-  const twin = { ...catalog[2]!, text: '虎視眈眈', accepted: ['虎視眈眈'] };
-  const pool = [catalog[0]!, catalog[1]!, twin];
+  const pool = idiomsData as Idiom[];
+  const twin = pool.find(item => item.text === '虎視眈眈')!;
   const start = (coins = 0, progress = initialProgress()) => createGame(twin, pool, { ...progress, coins });
   const pickFree = (state: GameState, char: string) => {
     const tile = state.tiles.find(item => item.char === char && !state.slots.some(slot => slot.tileIndex === item.index))!;
@@ -68,7 +70,8 @@ describe('答案有重複字（虎視眈眈）', () => {
     expect(state.slots.every(slot => slot.locked)).toBe(true);
     expect(new Set(state.slots.map(slot => slot.tileIndex)).size).toBe(4);
     expect(state.status).toBe('correct');
-    expect(state.progress.coins).toBe(0);
+    // 4 次揭字各扣 revealCost，答對後加 solveReward。
+    expect(state.progress.coins).toBe(120 - 4 * CONFIG.revealCost + CONFIG.solveReward);
   });
 
   it('重新載入後揭開的四格仍各自對應不同字磚', () => {

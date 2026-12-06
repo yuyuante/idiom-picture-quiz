@@ -14,7 +14,7 @@ beforeEach(() => {
   root = mkdtempSync(join(tmpdir(), 'idiom-images-'));
   raw = join(root, 'raw-images');
   mkdirSync(raw);
-  selection = Object.fromEntries(Array.from({ length: 160 }, (_, index) => {
+  selection = Object.fromEntries(Array.from({ length: 170 }, (_, index) => {
     const id = String(index + 1).padStart(2, '0');
     // 選圖檢查只確認一般檔案存在，不解析圖片內容。
     writeFileSync(join(raw, `${id}-a.png`), '');
@@ -25,18 +25,18 @@ beforeEach(() => {
 afterEach(() => rmSync(root, { recursive: true, force: true }));
 
 describe('選圖檢查', () => {
-  it('接受齊全的 160 個鍵及已存在的後續候選字母', () => {
-    selection['160'] = 'c';
-    writeFileSync(join(raw, '160-c.png'), '');
+  it('接受齊全的 170 個鍵及已存在的後續候選字母', () => {
+    selection['170'] = 'c';
+    writeFileSync(join(raw, '170-c.png'), '');
     const selected = validateSelection(selection, raw);
-    expect(selected).toHaveLength(160);
-    expect(selected[159]).toEqual({ id: '160', input: join(raw, '160-c.png') });
+    expect(selected).toHaveLength(170);
+    expect(selected[169]).toEqual({ id: '170', input: join(raw, '170-c.png') });
   });
 
   it('列出所有缺少的鍵', () => {
     delete selection['01'];
-    delete selection['160'];
-    expect(() => validateSelection(selection, raw)).toThrow('01：缺少選圖鍵\n160：缺少選圖鍵');
+    delete selection['170'];
+    expect(() => validateSelection(selection, raw)).toThrow('01：缺少選圖鍵\n170：缺少選圖鍵');
   });
 
   it('拒絕 redo 並列出題號', () => {
@@ -65,14 +65,14 @@ describe('選圖檢查', () => {
   });
 
   it('拒絕多餘的題號', () => {
-    selection['161'] = 'a';
-    expect(() => validateSelection(selection, raw)).toThrow('161：多餘的題號');
+    selection['171'] = 'a';
+    expect(() => validateSelection(selection, raw)).toThrow('171：多餘的題號');
   });
 
   it('檢查失敗時不建立輸出目錄', async () => {
-    delete selection['160'];
+    delete selection['170'];
     writeFileSync(join(raw, 'selection.json'), JSON.stringify(selection));
-    await expect(buildImages(root)).rejects.toThrow('160：缺少選圖鍵');
+    await expect(buildImages(root)).rejects.toThrow('170：缺少選圖鍵');
     expect(existsSync(join(root, 'public'))).toBe(false);
   });
 

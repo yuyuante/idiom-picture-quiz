@@ -1056,6 +1056,76 @@
     "trap": 1,
     "allusion": 1
   },
+  "161": {
+    "text": "虎視眈眈",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 2,
+    "allusion": 0
+  },
+  "162": {
+    "text": "人山人海",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "163": {
+    "text": "威風凜凜",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "164": {
+    "text": "蒸蒸日上",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 1
+  },
+  "165": {
+    "text": "搖搖欲墜",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "166": {
+    "text": "栩栩如生",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 2,
+    "allusion": 1
+  },
+  "167": {
+    "text": "百發百中",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "168": {
+    "text": "面面相覷",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2,
+    "allusion": 0
+  },
+  "169": {
+    "text": "欣欣向榮",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "170": {
+    "text": "非驢非馬",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 1
+  },
   "01": {
     "text": "畫蛇添足",
     "usage": 3,

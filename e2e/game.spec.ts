@@ -22,7 +22,8 @@ async function seed(page: Page, patch: Record<string, unknown> = {}, group: unkn
     }
   }, { key: CONFIG.storageKey, groupKey: CONFIG.groupStorageKey, seedKey: CONFIG.seedStorageKey, patch, group });
 }
-const tile = (page: Page, char: string) => page.locator('.tiles').getByRole('button', { name: char, exact: true });
+// 答案有重複字時同字有兩塊字磚，已填入的字磚會停用，所以取第一塊還能點的。
+const tile = (page: Page, char: string) => page.locator('.tiles button:enabled').filter({ hasText: new RegExp(`^${char}$`) }).first();
 async function solve(page: Page, id = '01') {
   for (const char of idioms.find(item => item.id === id)!.text) await tile(page, char).click();
   await expect(page.getByText('成語釋義', { exact: true })).toBeVisible();
@@ -173,7 +174,24 @@ test('8e. 複習組：四格全部揭開的題目一進入就算完成，本組�
   await expect(page.getByRole('button', { name: '開始下一組' })).toBeVisible();
 });
 
-test('9. 離線作答、160 張圖與授權檔快取', async ({ page, context }) => {
+test('8f. 答案有重複字：虎視眈眈的兩個眈各用一塊字磚，可答對', async ({ page }) => {
+  const idiom = idioms.find(item => item.text === '虎視眈眈')!;
+  await seed(page, {}, groupOf([idiom.id, ...ids.filter(id => id !== idiom.id).slice(0, 9)]));
+  await page.goto('/#/level/' + idiom.id);
+  expect(await page.locator('.tiles button').filter({ hasText: /^眈$/ }).count()).toBe(2);
+  await solve(page, idiom.id);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('虎視眈眈');
+});
+
+test('8g. 答案有重複字：揭字提示連續揭開四格也不擠掉已鎖定的字', async ({ page }) => {
+  const idiom = idioms.find(item => item.text === '虎視眈眈')!;
+  await seed(page, { coins: 200 }, groupOf([idiom.id, ...ids.filter(id => id !== idiom.id).slice(0, 9)]));
+  await page.goto('/#/level/' + idiom.id);
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: /揭開一字/ }).click();
+  await expect(page.getByText('成語釋義', { exact: true })).toBeVisible();
+});
+
+test('9. 離線作答、170 張圖與授權檔快取', async ({ page, context }) => {
   await seed(page);
   await page.goto('/#/');
   await page.evaluate(async () => {
@@ -194,7 +212,7 @@ test('9. 離線作答、160 張圖與授權檔快取', async ({ page, context })
   await expect(page.getByRole('heading', { name: '關於看圖猜成語' })).toBeVisible();
 });
 
-test('10. 160 題字庫字型檢查與逐頁截圖', async ({ page }, testInfo) => {
+test('10. 170 題字庫字型檢查與逐頁截圖', async ({ page }, testInfo) => {
   test.setTimeout(180_000);
   // 已答對的題目可直接進入複習，所以全部標為已答對就能逐題檢查。
   await seed(page, { solved: ids }, null);

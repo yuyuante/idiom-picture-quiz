@@ -18,4 +18,7 @@ export const alternativeFormChars: Readonly<Record<string, readonly string[]>> =
   臨淵羨魚: ['之', '河'], // 臨淵之羨
   螳臂當車: ['螂'], // 螳螂當車
   袖手旁觀: ['傍'], // 袖手傍觀
+  指鹿為馬: ['作'], // 指鹿作馬
+  狐假虎威: ['張'], // 假虎張威
+  鶴立雞群: ['之'], // 雞群之鶴
 };

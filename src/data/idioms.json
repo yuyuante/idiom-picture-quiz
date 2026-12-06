@@ -2145,5 +2145,140 @@
       "花明柳暗"
     ],
     "difficulty": 6.49
+  },
+  {
+    "id": "161",
+    "entryId": "328",
+    "text": "虎視眈眈",
+    "zhuyin": "ㄏㄨˇ　ㄕˋ　ㄉㄢ　ㄉㄢ",
+    "definition": "如老虎般威嚴地注視著。語出《易經．頤卦》。後多用「虎視眈眈」比喻心懷不軌，如老虎般貪狠地注視著，伺機掠奪。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=328",
+    "image": "images/161.webp",
+    "accepted": [
+      "虎視眈眈",
+      "眈眈虎視"
+    ],
+    "difficulty": 6.35
+  },
+  {
+    "id": "162",
+    "entryId": "1074",
+    "text": "人山人海",
+    "zhuyin": "ㄖㄣˊ　ㄕㄢ　ㄖㄣˊ　ㄏㄞˇ",
+    "definition": "人群如山海般眾多，無法估計，形容人聚集得非常多。※語或出宋．西湖老人《西湖老人繁勝錄．諸行市》。\r\r\n△「萬人空巷」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1074",
+    "image": "images/162.webp",
+    "accepted": [
+      "人山人海",
+      "人海人山"
+    ],
+    "difficulty": 5.39
+  },
+  {
+    "id": "163",
+    "entryId": "1430",
+    "text": "威風凜凜",
+    "zhuyin": "ㄨㄟ　ㄈㄥ　ㄌㄧㄣˇ　ㄌㄧㄣˇ",
+    "definition": "威武的氣概逼人，令人敬畏的樣子。語出宋．吳自牧《夢粱錄．卷二．州府節制諸軍春教》。\r\n△「英風凜凜」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1430",
+    "image": "images/163.webp",
+    "accepted": [
+      "威風凜凜",
+      "凜凜威風"
+    ],
+    "difficulty": 5.33
+  },
+  {
+    "id": "164",
+    "entryId": "899",
+    "text": "蒸蒸日上",
+    "zhuyin": "ㄓㄥ　ㄓㄥ　ㄖˋ　ㄕㄤˋ",
+    "definition": "一天一天興盛發展，形容事物不斷地進步發展。※語或出清．陳康祺《郎潛紀聞初筆．卷一三．世宗停止浙江鄉會試》。\r\r\n△「隆隆日上」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=899",
+    "image": "images/164.webp",
+    "accepted": [
+      "蒸蒸日上"
+    ],
+    "difficulty": 8.42
+  },
+  {
+    "id": "165",
+    "entryId": "1274",
+    "text": "搖搖欲墜",
+    "zhuyin": "ㄧㄠˊ　ㄧㄠˊ　ㄩˋ　ㄓㄨㄟˋ",
+    "definition": "搖搖晃晃得快要倒下來。形容就要掉下來或就要垮臺的樣子。※語或出《三國演義》第一〇四回。\r\n△「岌岌可危」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1274",
+    "image": "images/165.webp",
+    "accepted": [
+      "搖搖欲墜"
+    ],
+    "difficulty": 5.35
+  },
+  {
+    "id": "166",
+    "entryId": "682",
+    "text": "栩栩如生",
+    "zhuyin": "ㄒㄩˇ　ㄒㄩˇ　ㄖㄨˊ　ㄕㄥ",
+    "definition": "栩栩，生動可喜的樣子。語本《莊子．齊物論》。後用「栩栩如生」形容貌態逼真，彷彿具有生命力。\r\n△「活龍活現」、「莊周夢蝶」、「維妙維肖」、「躍然紙上」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=682",
+    "image": "images/166.webp",
+    "accepted": [
+      "栩栩如生"
+    ],
+    "difficulty": 7.5
+  },
+  {
+    "id": "167",
+    "entryId": "248",
+    "text": "百發百中",
+    "zhuyin": "ㄅㄞˇ　ㄈㄚ　ㄅㄞˇ　ㄓㄨㄥˋ",
+    "definition": "每發一箭，都能射中。形容射擊技術高超，絕無虛發。＃語出《戰國策．西周策》。後亦用「百發百中」形容技術高妙，能命中目標。或形容料事、用計、施藥等相當準確。\r\n△「百步穿楊」、「前功盡棄」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=248",
+    "image": "images/167.webp",
+    "accepted": [
+      "百發百中",
+      "百中百發"
+    ],
+    "difficulty": 5.61
+  },
+  {
+    "id": "168",
+    "entryId": "334",
+    "text": "面面相覷",
+    "zhuyin": "ㄇㄧㄢˋ　ㄇㄧㄢˋ　ㄒㄧㄤ　ㄑㄩˋ",
+    "definition": "你看我，我看你，相視無言。※語或出《續傳燈錄．卷六．懷安軍雲頂海鵬禪師》。後用「面面相覷」形容驚懼、詫異而不知所措的樣子。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=334",
+    "image": "images/168.webp",
+    "accepted": [
+      "面面相覷"
+    ],
+    "difficulty": 8.41
+  },
+  {
+    "id": "169",
+    "entryId": "326",
+    "text": "欣欣向榮",
+    "zhuyin": "ㄒㄧㄣ　ㄒㄧㄣ　ㄒㄧㄤˋ　ㄖㄨㄥˊ",
+    "definition": "草木生長繁盛的樣子。語出晉．陶潛〈歸去來兮辭〉。後用「欣欣向榮」比喻事物蓬勃發展、繁榮興盛。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=326",
+    "image": "images/169.webp",
+    "accepted": [
+      "欣欣向榮"
+    ],
+    "difficulty": 5.31
+  },
+  {
+    "id": "170",
+    "entryId": "247",
+    "text": "非驢非馬",
+    "zhuyin": "ㄈㄟ　ㄌㄩˊ　ㄈㄟ　ㄇㄚˇ",
+    "definition": "既不像驢，也不像馬。比喻事物不倫不類。語本《漢書．卷九六．西域傳下》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=247",
+    "image": "images/170.webp",
+    "accepted": [
+      "非驢非馬",
+      "非馬非驢"
+    ],
+    "difficulty": 9.23
   }
 ]

@@ -1838,6 +1838,116 @@
       "sourceRow": 819,
       "sourceCategory": "主條成語",
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9F%B3%E6%9A%97%E8%8A%B1%E6%98%8E&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 160,
+      "text": "虎視眈眈",
+      "isMainText": true,
+      "entryId": "328",
+      "sourceNumber": "328",
+      "sourceRow": 329,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%99%8E%E8%A6%96%E7%9C%88%E7%9C%88&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 161,
+      "text": "人山人海",
+      "isMainText": true,
+      "entryId": "1074",
+      "sourceNumber": "1074",
+      "sourceRow": 1075,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%BA%BA%E5%B1%B1%E4%BA%BA%E6%B5%B7&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 162,
+      "text": "威風凜凜",
+      "isMainText": true,
+      "entryId": "1430",
+      "sourceNumber": "1429",
+      "sourceRow": 1430,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%A8%81%E9%A2%A8%E5%87%9C%E5%87%9C&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 163,
+      "text": "蒸蒸日上",
+      "isMainText": true,
+      "entryId": "899",
+      "sourceNumber": "899",
+      "sourceRow": 900,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%92%B8%E8%92%B8%E6%97%A5%E4%B8%8A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 164,
+      "text": "搖搖欲墜",
+      "isMainText": true,
+      "entryId": "1274",
+      "sourceNumber": "1274",
+      "sourceRow": 1275,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%90%96%E6%90%96%E6%AC%B2%E5%A2%9C&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 165,
+      "text": "栩栩如生",
+      "isMainText": true,
+      "entryId": "682",
+      "sourceNumber": "682",
+      "sourceRow": 683,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%A0%A9%E6%A0%A9%E5%A6%82%E7%94%9F&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 166,
+      "text": "百發百中",
+      "isMainText": true,
+      "entryId": "248",
+      "sourceNumber": "248",
+      "sourceRow": 249,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%99%BE%E7%99%BC%E7%99%BE%E4%B8%AD&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 167,
+      "text": "面面相覷",
+      "isMainText": true,
+      "entryId": "334",
+      "sourceNumber": "334",
+      "sourceRow": 335,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%9D%A2%E9%9D%A2%E7%9B%B8%E8%A6%B7&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 168,
+      "text": "欣欣向榮",
+      "isMainText": true,
+      "entryId": "326",
+      "sourceNumber": "326",
+      "sourceRow": 327,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%AC%A3%E6%AC%A3%E5%90%91%E6%A6%AE&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 169,
+      "text": "非驢非馬",
+      "isMainText": true,
+      "entryId": "247",
+      "sourceNumber": "247",
+      "sourceRow": 248,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%9D%9E%E9%A9%A2%E9%9D%9E%E9%A6%AC&qTp=1"
     }
   ],
   "replacements": [
@@ -2796,6 +2906,56 @@
       "id": "160",
       "text": "柳暗花明",
       "entryId": "818"
+    },
+    {
+      "id": "161",
+      "text": "虎視眈眈",
+      "entryId": "328"
+    },
+    {
+      "id": "162",
+      "text": "人山人海",
+      "entryId": "1074"
+    },
+    {
+      "id": "163",
+      "text": "威風凜凜",
+      "entryId": "1430"
+    },
+    {
+      "id": "164",
+      "text": "蒸蒸日上",
+      "entryId": "899"
+    },
+    {
+      "id": "165",
+      "text": "搖搖欲墜",
+      "entryId": "1274"
+    },
+    {
+      "id": "166",
+      "text": "栩栩如生",
+      "entryId": "682"
+    },
+    {
+      "id": "167",
+      "text": "百發百中",
+      "entryId": "248"
+    },
+    {
+      "id": "168",
+      "text": "面面相覷",
+      "entryId": "334"
+    },
+    {
+      "id": "169",
+      "text": "欣欣向榮",
+      "entryId": "326"
+    },
+    {
+      "id": "170",
+      "text": "非驢非馬",
+      "entryId": "247"
     }
   ],
   "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變",
@@ -3459,6 +3619,66 @@
       "text": "柳暗花明",
       "approved": true,
       "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 4 批（成語典另有同字異序詞目，規則改為接受），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "161",
+      "text": "虎視眈眈",
+      "approved": true,
+      "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 5 批（重複字成語，遊戲已取消四個不重複字限制），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "162",
+      "text": "人山人海",
+      "approved": true,
+      "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 5 批（重複字成語，遊戲已取消四個不重複字限制），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "163",
+      "text": "威風凜凜",
+      "approved": true,
+      "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 5 批（重複字成語，遊戲已取消四個不重複字限制），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "164",
+      "text": "蒸蒸日上",
+      "approved": true,
+      "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 5 批（重複字成語，遊戲已取消四個不重複字限制），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "165",
+      "text": "搖搖欲墜",
+      "approved": true,
+      "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 5 批（重複字成語，遊戲已取消四個不重複字限制），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "166",
+      "text": "栩栩如生",
+      "approved": true,
+      "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 5 批（重複字成語，遊戲已取消四個不重複字限制），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "167",
+      "text": "百發百中",
+      "approved": true,
+      "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 5 批（重複字成語，遊戲已取消四個不重複字限制），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "168",
+      "text": "面面相覷",
+      "approved": true,
+      "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 5 批（重複字成語，遊戲已取消四個不重複字限制），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "169",
+      "text": "欣欣向榮",
+      "approved": true,
+      "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 5 批（重複字成語，遊戲已取消四個不重複字限制），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "170",
+      "text": "非驢非馬",
+      "approved": true,
+      "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 5 批（重複字成語，遊戲已取消四個不重複字限制），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
     }
   ],
   "groupingApproval": "2026-12-06 使用者核可：取消固定關卡順序，改為依難度分數（data/difficulty-scores.json）每次開新一組時抽 10 題（易 4、中 3、難 3），同分隨機，題庫題數取 10 的倍數、多餘的最難題暫不計入。"
