@@ -1,0 +1,626 @@
+{
+  "10": {
+    "text": "投鼠忌器",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "11": {
+    "text": "揠苗助長",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 3
+  },
+  "12": {
+    "text": "自相矛盾",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1
+  },
+  "13": {
+    "text": "濫竽充數",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 3
+  },
+  "14": {
+    "text": "胸有成竹",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "15": {
+    "text": "如魚得水",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0
+  },
+  "16": {
+    "text": "精衛填海",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "17": {
+    "text": "雪中送炭",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0
+  },
+  "18": {
+    "text": "按圖索驥",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 3
+  },
+  "19": {
+    "text": "三人成虎",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0
+  },
+  "20": {
+    "text": "九牛一毛",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0
+  },
+  "21": {
+    "text": "磨杵成針",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1
+  },
+  "22": {
+    "text": "一箭雙鵰",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 2
+  },
+  "23": {
+    "text": "騎虎難下",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "24": {
+    "text": "抱薪救火",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "25": {
+    "text": "作繭自縛",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "26": {
+    "text": "葉公好龍",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1
+  },
+  "27": {
+    "text": "對症下藥",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1
+  },
+  "28": {
+    "text": "請君入甕",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "29": {
+    "text": "驚弓之鳥",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "30": {
+    "text": "杯水車薪",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1
+  },
+  "31": {
+    "text": "螳螂捕蟬",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "32": {
+    "text": "杞人憂天",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 2
+  },
+  "33": {
+    "text": "鷸蚌相爭",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 3
+  },
+  "34": {
+    "text": "虎頭蛇尾",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0
+  },
+  "35": {
+    "text": "吹毛求疵",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 2
+  },
+  "36": {
+    "text": "守口如瓶",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0
+  },
+  "37": {
+    "text": "指鹿為馬",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "38": {
+    "text": "囫圇吞棗",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 3
+  },
+  "39": {
+    "text": "毛遂自薦",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 2
+  },
+  "40": {
+    "text": "草木皆兵",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "41": {
+    "text": "紙上談兵",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "42": {
+    "text": "負荊請罪",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "43": {
+    "text": "如虎添翼",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "44": {
+    "text": "圖窮匕見",
+    "usage": 1,
+    "clarity": 2,
+    "trap": 3
+  },
+  "45": {
+    "text": "聞雞起舞",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1
+  },
+  "46": {
+    "text": "削足適履",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 3
+  },
+  "47": {
+    "text": "臨渴掘井",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 2
+  },
+  "48": {
+    "text": "張冠李戴",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1
+  },
+  "49": {
+    "text": "黔驢技窮",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 3
+  },
+  "50": {
+    "text": "東施效顰",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 3
+  },
+  "51": {
+    "text": "破鏡重圓",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1
+  },
+  "52": {
+    "text": "因噎廢食",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 2
+  },
+  "53": {
+    "text": "一丘之貉",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 3
+  },
+  "54": {
+    "text": "水落石出",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0
+  },
+  "55": {
+    "text": "閉門造車",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 0
+  },
+  "56": {
+    "text": "過河拆橋",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "57": {
+    "text": "開門見山",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0
+  },
+  "58": {
+    "text": "杯盤狼藉",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "59": {
+    "text": "呆若木雞",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1
+  },
+  "60": {
+    "text": "斬草除根",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "61": {
+    "text": "木已成舟",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0
+  },
+  "62": {
+    "text": "漏網之魚",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1
+  },
+  "63": {
+    "text": "疊床架屋",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 2
+  },
+  "64": {
+    "text": "勢如破竹",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "65": {
+    "text": "入木三分",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 0
+  },
+  "66": {
+    "text": "門可羅雀",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "67": {
+    "text": "歧路亡羊",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "68": {
+    "text": "愛屋及烏",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1
+  },
+  "69": {
+    "text": "自投羅網",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "70": {
+    "text": "一葉知秋",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 1
+  },
+  "71": {
+    "text": "同舟共濟",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "72": {
+    "text": "縱虎歸山",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1
+  },
+  "73": {
+    "text": "口若懸河",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "74": {
+    "text": "投筆從戎",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1
+  },
+  "75": {
+    "text": "門庭若市",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "76": {
+    "text": "空中樓閣",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "77": {
+    "text": "蜀犬吠日",
+    "usage": 1,
+    "clarity": 3,
+    "trap": 2
+  },
+  "78": {
+    "text": "安步當車",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1
+  },
+  "79": {
+    "text": "飲水思源",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "80": {
+    "text": "瓜熟蒂落",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "81": {
+    "text": "沐猴而冠",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "82": {
+    "text": "勞燕分飛",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "83": {
+    "text": "害群之馬",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "84": {
+    "text": "殃及池魚",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 1
+  },
+  "85": {
+    "text": "長袖善舞",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 1
+  },
+  "86": {
+    "text": "隔岸觀火",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "87": {
+    "text": "同床異夢",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "88": {
+    "text": "一盤散沙",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "89": {
+    "text": "獨木難支",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1
+  },
+  "90": {
+    "text": "粗茶淡飯",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "91": {
+    "text": "細水長流",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1
+  },
+  "92": {
+    "text": "雨後春筍",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "93": {
+    "text": "枯木逢春",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "94": {
+    "text": "網開一面",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "95": {
+    "text": "如坐針氈",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 2
+  },
+  "96": {
+    "text": "碩果僅存",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "97": {
+    "text": "臨淵羨魚",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2
+  },
+  "98": {
+    "text": "力透紙背",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 1
+  },
+  "99": {
+    "text": "弱不禁風",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "100": {
+    "text": "月下老人",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 1
+  },
+  "101": {
+    "text": "學富五車",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "102": {
+    "text": "快馬加鞭",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "103": {
+    "text": "衣錦還鄉",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "104": {
+    "text": "金城湯池",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1
+  },
+  "01": {
+    "text": "畫蛇添足",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "02": {
+    "text": "對牛彈琴",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "04": {
+    "text": "井底之蛙",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "03": {
+    "text": "愚公移山",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "08": {
+    "text": "掩耳盜鈴",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "09": {
+    "text": "畫龍點睛",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "07": {
+    "text": "盲人摸象",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1
+  },
+  "05": {
+    "text": "夜郎自大",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1
+  },
+  "06": {
+    "text": "魚目混珠",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 1
+  }
+}
