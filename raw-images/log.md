@@ -491,3 +491,7 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 - 選圖（Claude）：113-a、118-a、120-a、122-a、126-a、127-a。兩張差異小，取題意與人物較清楚者。
 - 其餘 17 題加回沿用第 5 階段前的舊圖（raw-images/retired）。
 - 狀態：待使用者確認。
+
+## 70 一葉知秋 重生（2026-12-06）
+
+使用者指出楓葉不夠明顯，核可單格新構圖（大型紅橘楓葉、半身學者）。生成 a、b 各 1 張，皆成功。選 b：楓葉更靠近手掌，學者衣著為米色與藍灰，與綠色樹叢分開，紅橘楓葉對比最明顯；a 的學者綠衣與樹叢同色系。舊圖移至 raw-images/retired/70-a-v1.png、70-b-v1.png。

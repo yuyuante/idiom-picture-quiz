@@ -614,13 +614,13 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A small bird flies straight and by itself into a wide hunting net stretched between two wooden poles. Nobody is chasing it. A hunter in ancient clothes sits relaxed to one side, calmly watching with a slight smile. Show the bird's own direct flight into the net. No harm shown. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
 
-### 70 一葉知秋
+### 70 一葉知秋（第 2 版，2026-12-06 使用者核可單格）
 
-構圖說明：單格。綠意盎然的大樹上只有一片黃葉飄落，旁邊學者抬頭伸手接住，露出了然的微笑。
+構圖說明：單格。一片大的紅橘色楓葉（約畫面四分之一高）飄落在學者攤開的手掌上方，學者半身、抬頭微笑；背景只有淺綠樹叢與少數綠葉，楓葉是唯一暖色。第 1 版黃葉太小且與綠葉同色系，楓葉不夠明顯，舊圖保留於 raw-images/retired/70-a-v1.png、70-b-v1.png。
 
 英文提示詞：
 
-Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wide scene of a big tree full of fresh green summer leaves. Exactly one yellow leaf is falling from it. An ancient Chinese scholar looks up with a knowing smile and holds out a hand to catch that single leaf. Everything else in the scene stays summer-green so the single yellow leaf stands out. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A close, simple scene. One large red-orange maple leaf with five pointed lobes, drawn big and clear (about one quarter of the image height), floats down just above the open palm of an ancient Chinese scholar shown from the waist up. The scholar looks up with a knowing smile and holds out one hand to catch it. Behind him is a soft pale-green tree canopy with only a few small green leaves. No other red, orange or yellow leaves anywhere, so the single maple leaf is the only warm color in the scene. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
 
 ### 71 同舟共濟
 
