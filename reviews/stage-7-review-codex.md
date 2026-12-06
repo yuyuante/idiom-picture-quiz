@@ -73,3 +73,14 @@ Blocker 0、Major 0、Minor 0
 Minor：建置與離線測試涵蓋現行流程，未全面涵蓋跨版差異；唯讀 `node` 探測2項通過、0失敗，退出碼0。
 
 待審查。Blocker 0、Major 0、Minor 1
+
+## 第 9 次（回合 A：題庫 127 題、同字異序改為接受，f06a708）
+
+Major：similar-chars.ts:85 將「菓」列為「果」的干擾字，variant-chars.ts:85 卻漏列；實測第 96 題「碩果僅存」出現兩字，玩家拼「碩菓僅存」會被判錯。應將「菓」移至異體字表。[教育部依據](https://dict.variants.moe.edu.tw/dictView.jsp?ID=20764&la=0)。
+
+唯讀 `node --input-type=module` 檢查：127 題 accepted、難度、全表掃描、2480 組提示情境、17 張舊圖雜湊及4組異常存檔均通過，0失敗，退出碼0；未新增相依。
+
+Minor：無。狀態：待審查。
+Blocker 0、Major 1、Minor 0
+
+處理：菓列入果的異體字並移出形近字；孰同樣視為熟的異體字，移出形近字。
