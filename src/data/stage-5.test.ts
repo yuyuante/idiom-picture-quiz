@@ -15,9 +15,9 @@ const replacements = {
   '47': '臨渴掘井', '48': '張冠李戴',
 };
 
-// 題目依關卡順序排列，id 才是永久編號；基準比較一律用 id，並略過階段後才新增的 level 欄位。
+// 題目依關卡順序排列，id 才是永久編號；基準比較一律用 id，並略過階段後才新增的 accepted、difficulty 欄位。
 const byId = [...idioms].sort((a, b) => Number(a.id) - Number(b.id));
-const strip = ({ level: _level, accepted: _accepted, difficulty: _difficulty, ...rest }: (typeof idioms)[number]) => rest;
+const strip = ({ accepted: _accepted, difficulty: _difficulty, ...rest }: (typeof idioms)[number]) => rest;
 
 describe('第 5 階段變更邊界', () => {
   it('恰有指定的 22 題原位替換，其餘 28 題所有欄位逐字不變', () => {

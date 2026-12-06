@@ -1,5 +1,4 @@
 export const CONFIG = {
-  levelCount: 127,
   answerLength: 4,
   tileCount: 24,
   removeCount: 5,
@@ -8,4 +7,6 @@ export const CONFIG = {
   removeCost: 20,
   shakeMs: 400,
   storageKey: 'idiom-picture-quiz:progress:v1',
+  groupStorageKey: 'idiom-picture-quiz:group:v1',
+  seedStorageKey: 'idiom-picture-quiz:seed',
 } as const;

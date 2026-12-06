@@ -12,8 +12,8 @@ import { similarChars } from '../game/similar-chars';
 import { variantChars } from '../game/variant-chars';
 import { alternativeFormChars } from '../game/alternative-forms';
 
-// 第 5 階段基準資料沒有關卡編號，回歸測試用 level 0 補齊型別。
-const legacy = <T extends { text: string }>(item: T) => ({ ...item, level: 0, accepted: [item.text], difficulty: 0 });
+// 第 5 階段基準資料沒有可接受說法與難度分數，回歸測試補齊型別。
+const legacy = <T extends { text: string }>(item: T) => ({ ...item, accepted: [item.text], difficulty: 0 });
 let source: SourceIdiom[];
 beforeAll(() => { source = readSourceIdioms(); }, 30_000);
 
@@ -111,9 +111,10 @@ describe('正式題庫', () => {
   it('127 題編號連續，詞目與正文 ID 唯一，127 筆現行紀錄、22 筆授權替換及 77 筆新增齊全', () => {
     expect(idioms).toHaveLength(127);
     expect(idioms.map(item => item.id).sort((a, b) => Number(a) - Number(b))).toEqual(Array.from({ length: 127 }, (_, index) => String(index + 1).padStart(2, '0')));
-    expect(candidates.levelOrderApproval).toBeTruthy();
-    expect(idioms.map(item => item.id)).toEqual(candidates.levelOrder);
-    expect(idioms.map(item => item.level)).toEqual(Array.from({ length: 127 }, (_, index) => index + 1));
+    expect(candidates.groupingApproval).toBeTruthy();
+    expect(candidates).not.toHaveProperty('levelOrder');
+    expect(idioms.map(item => item.id)).toEqual(candidates.selected.map(item => item.id));
+    expect(idioms.every(item => !('level' in item))).toBe(true);
     expect(new Set(idioms.map(item => item.text)).size).toBe(127);
     expect(new Set(idioms.map(item => item.entryId)).size).toBe(127);
     expect(candidates.candidates).toHaveLength(127);
@@ -123,11 +124,6 @@ describe('正式題庫', () => {
     expect(candidates.replacements.every(item => item.approved)).toBe(true);
     expect(candidates.replacementApproval).toBeTruthy();
     expect(candidates.candidates.every(item => item.isMainText)).toBe(true);
-  });
-
-  it('關卡順序清單是 127 個題目編號的排列，且每題只出現一次', () => {
-    expect([...candidates.levelOrder].sort()).toEqual(candidates.selected.map(item => item.id).sort());
-    expect(new Set(candidates.levelOrder).size).toBe(127);
   });
 
   it('字庫不受題庫排列影響：把題庫反轉後每題的 24 字完全相同', () => {
@@ -146,9 +142,8 @@ describe('正式題庫', () => {
     expect(idiom.zhuyin).toBe(raw.zhuyin);
     expect(idiom.definition).toBe(raw.definition);
     expect([...idiom.text]).toHaveLength(4);
-    expect(Number.isInteger(idiom.level) && idiom.level >= 1 && idiom.level <= 127).toBe(true);
     for (const [field, value] of Object.entries(idiom)) {
-      if (!['level', 'accepted', 'difficulty'].includes(field)) expect(String(value).trim().length, field).toBeGreaterThan(0);
+      if (!['accepted', 'difficulty'].includes(field)) expect(String(value).trim().length, field).toBeGreaterThan(0);
     }
     const url = new URL(idiom.sourceUrl);
     expect(url.protocol).toBe('https:');

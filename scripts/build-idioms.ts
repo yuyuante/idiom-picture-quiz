@@ -36,11 +36,6 @@ try {
     if (!s || s.text !== item.text || ![s.usage, s.clarity].every(v => Number.isInteger(v) && v >= 1 && v <= 3) || !Number.isInteger(s.trap) || s.trap < 0 || s.trap > 3 || !Number.isInteger(s.allusion) || s.allusion < 0 || s.allusion > 2) errors.push(`${item.id}：難度評分缺漏或不符`);
   }
   if (Object.keys(scores).length !== idioms.length) errors.push('難度評分筆數與題庫不符');
-  const levelOrder: string[] = manifest.levelOrder ?? [];
-  if (!manifest.levelOrderApproval) errors.push('關卡順序缺少核可紀錄');
-  if (levelOrder.length !== idioms.length || new Set(levelOrder).size !== levelOrder.length || levelOrder.some(id => !idioms.some((item: { id: string }) => item.id === id))) {
-    errors.push('關卡順序須恰好列出每個題目編號一次');
-  }
   for (const field of ['id', 'text', 'entryId'] as const) {
     if (new Set(idioms.map((item: Record<string, string>) => item[field])).size !== idioms.length) errors.push(`${field} 重複或筆數不符`);
   }
@@ -61,15 +56,15 @@ try {
     if (!raw || item.text !== raw.text || item.zhuyin !== raw.zhuyin || item.definition !== raw.definition) errors.push(`${item.id}：原文逐字比對不符`);
   });
   if (errors.length) throw new Error(errors.join('\n'));
-  // id 是題目的永久編號；關卡編號 level 依核可順序的位置決定。
-  const ordered = levelOrder.map((id, index) => ({ ...idioms.find((item: { id: string }) => item.id === id), level: index + 1 }));
+  // id 是題目的永久編號；題目出現的先後由遊戲依難度分數分組抽題，不再有固定關卡順序。
+  const ordered = idioms;
   const output = 'src/data/idioms.json';
   if (existsSync(output)) {
     if (!process.argv.includes('--write')) throw new Error('正式題庫已存在；確認已授權覆寫後，使用 --write。');
   }
   mkdirSync('src/data', { recursive: true });
   writeFileSync(output, JSON.stringify(ordered, null, 2) + '\n', 'utf8');
-  console.log(`產生 ${ordered.length} 題（依關卡順序）；正文、編號、唯一性、四字、原文、來源網址與非空欄位檢查全部通過。`);
+  console.log(`產生 ${ordered.length} 題（依編號）；正文、編號、唯一性、四字、原文、來源網址與非空欄位檢查全部通過。`);
 } catch (error) {
   console.error(error instanceof Error ? error.message : error);
   process.exitCode = 1;

@@ -44,6 +44,21 @@ describe('作答狀態與獎勵', () => {
     expect(state.tiles[state.slots[0].tileIndex!].char).toBe('添');
     expect(state.tiles[state.slots[1].tileIndex!].char).toBe('蛇');
   });
+  it('可接受說法：排出成語典內同字集的另一種順序也算答對，其餘順序仍答錯', () => {
+    const idiom = { ...catalog[2]!, accepted: ['守株待兔', '待兔守株'] };
+    const pool = [catalog[0]!, catalog[1]!, idiom];
+    const play = (text: string) => [...text].reduce(selectChar, createGame(idiom, pool, initialProgress()));
+    expect(play('待兔守株').status).toBe('correct');
+    expect(play('守株待兔').status).toBe('correct');
+    expect(play('株守待兔').status).toBe('wrong');
+  });
+  it('可接受說法與揭字提示併用：揭字鎖定主條順序的字，仍可用主條寫法完成', () => {
+    const idiom = { ...catalog[2]!, accepted: ['守株待兔', '待兔守株'] };
+    let state = transition(createGame(idiom, [catalog[0]!, catalog[1]!, idiom], { ...initialProgress(), coins: 30 }), { type: 'reveal' });
+    expect(state.slots[0]).toMatchObject({ locked: true });
+    state = [...'株待兔'].reduce(selectChar, state);
+    expect(state.status).toBe('correct');
+  });
   it('答錯保留字、不扣款，判定中忽略所有點擊', () => {
     let state = game(50);
     for (const tile of state.tiles.filter(tile => !tile.isAnswer).slice(0, 4)) state = transition(state, { type: 'select', index: tile.index });
@@ -57,10 +72,10 @@ describe('作答狀態與獎勵', () => {
     state = transition(state, { type: 'return', index: 0 });
     expect(state.slots[0].tileIndex).toBeNull();
   });
-  it('滿四格立即答對，只獎勵一次並解鎖下一關', () => {
+  it('滿四格立即答對，只獎勵一次', () => {
     const state = solve(game());
     expect(state.status).toBe('correct');
-    expect(state.progress).toMatchObject({ coins: 10, solved: ['01'], unlockedLevel: 2 });
+    expect(state.progress).toMatchObject({ coins: 10, solved: ['01'], unlockedLevel: 1 });
     expect(selectChar(state, '畫')).toBe(state);
     expect(transition(state, { type: 'return', index: 0 })).toBe(state);
     const replay = solve(createGame(catalog[0], catalog, state.progress));
@@ -69,17 +84,6 @@ describe('作答狀態與獎勵', () => {
     expect(hintReason(replay, 'remove')).toBe('已答對');
     const beforeSolve = createGame(catalog[0], catalog, state.progress);
     expect(transition(beforeSolve, { type: 'reveal' })).toBe(beforeSolve);
-  });
-  it('最後一關不解鎖下一關', () => {
-    const last = { ...catalog[0], id: '28', level: 127 };
-    const state = solve(createGame(last, [...catalog, last], initialProgress()));
-    expect(state.progress.unlockedLevel).toBe(127);
-    expect(rewardSolve(state.progress, last)).toBe(state.progress);
-  });
-  it('解鎖依關卡編號而非題目編號：編號 02 排在第 5 關，答對後解鎖第 6 關', () => {
-    const moved = { ...catalog[1], id: '02', level: 5 };
-    const state = solve(createGame(moved, [...catalog, moved], initialProgress()));
-    expect(state.progress.unlockedLevel).toBe(6);
   });
 });
 
@@ -158,7 +162,7 @@ describe('進度逐項驗證與儲存例外', () => {
   const badCases: [string, unknown][] = [
     ['根值為空', null], ['根值為陣列', []], ['缺欄位', {}], ['版本錯誤', { ...initialProgress(), version: 2 }],
     ['關卡為字串', { ...initialProgress(), unlockedLevel: '1' }], ['關卡為零', { ...initialProgress(), unlockedLevel: 0 }],
-    ['關卡超界', { ...initialProgress(), unlockedLevel: 128 }], ['關卡非整數', { ...initialProgress(), unlockedLevel: 1.5 }],
+    ['關卡非整數', { ...initialProgress(), unlockedLevel: 1.5 }],
     ['金幣為負', { ...initialProgress(), coins: -1 }], ['金幣非整數', { ...initialProgress(), coins: 0.5 }],
     ['金幣型別錯誤', { ...initialProgress(), coins: '30' }], ['答對清單非陣列', { ...initialProgress(), solved: {} }],
     ['答對編號無效', { ...initialProgress(), solved: ['04'] }], ['答對編號型別錯誤', { ...initialProgress(), solved: [1] }],
@@ -183,14 +187,6 @@ describe('進度逐項驗證與儲存例外', () => {
   });
   it('無儲存資料正常使用初始值', () => {
     expect(loadProgress(catalog, storage)).toEqual({ progress: initialProgress(), failed: false });
-  });
-  it('一致性修正保留較高關卡並限制上限', () => {
-    expect(validateProgress({ ...initialProgress(), solved: ['03'] }, catalog)?.unlockedLevel).toBe(4);
-    expect(validateProgress({ ...initialProgress(), unlockedLevel: 20, solved: ['01'] }, catalog)?.unlockedLevel).toBe(20);
-    const last = { ...catalog[0], id: '28', level: 127 };
-    expect(validateProgress({ ...initialProgress(), solved: ['28'] }, [...catalog, last])?.unlockedLevel).toBe(127);
-    const moved = { ...catalog[1], id: '02', level: 5 };
-    expect(validateProgress({ ...initialProgress(), solved: ['02'] }, [catalog[0], moved])?.unlockedLevel).toBe(6);
   });
   it('驗證時拋出例外也視為不合格', () => {
     const value = Object.defineProperty({}, 'version', { get() { throw new Error('驗證失敗'); } });

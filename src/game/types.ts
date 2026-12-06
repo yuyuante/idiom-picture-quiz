@@ -1,8 +1,6 @@
 export interface Idiom {
   /** 題目的永久編號，也是圖檔與進度紀錄的鍵。 */
   id: string;
-  /** 關卡編號，由 candidates.json 的核可順序決定，從 1 起。 */
-  level: number;
   entryId: string;
   text: string;
   /** 玩家排出的順序若在《成語典》有同字集的詞目即算答對；第一個是主條寫法。 */
@@ -19,6 +17,7 @@ export interface Slot { tileIndex: number | null; locked: boolean }
 export interface HintState { revealed: number[]; removedTiles: number[] }
 export interface Progress {
   version: 1;
+  /** 舊版逐關解鎖用；改為組別抽題後不再使用，保留以相容舊存檔。 */
   unlockedLevel: number;
   solved: string[];
   coins: number;

@@ -11,7 +11,7 @@ const unique = (values: unknown[]) => new Set(values).size === values.length;
 export function validateProgress(value: unknown, catalog: readonly Idiom[]): Progress | null {
   try {
     if (!object(value) || value.version !== 1 || !Array.isArray(value.solved) || !object(value.hints)
-      || !Number.isInteger(value.unlockedLevel) || Number(value.unlockedLevel) < 1 || Number(value.unlockedLevel) > CONFIG.levelCount
+      || !Number.isInteger(value.unlockedLevel) || Number(value.unlockedLevel) < 1
       || !Number.isSafeInteger(value.coins) || Number(value.coins) < 0) return null;
     const validId = (id: unknown): id is string => typeof id === 'string' && catalog.some(item => item.id === id);
     if (!value.solved.every(validId) || !unique(value.solved)) return null;
@@ -24,9 +24,7 @@ export function validateProgress(value: unknown, catalog: readonly Idiom[]): Pro
         hint.removedTiles = removalIndices(id, buildTiles(catalog.find(item => item.id === id)!, catalog));
       }
     }
-    const progress = structuredClone(value) as unknown as Progress;
-    progress.unlockedLevel = Math.min(CONFIG.levelCount, Math.max(progress.unlockedLevel, ...progress.solved.map(id => catalog.find(item => item.id === id)!.level + 1)));
-    return progress;
+    return structuredClone(value) as unknown as Progress;
   } catch { return null; }
 }
 
