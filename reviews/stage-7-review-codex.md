@@ -121,3 +121,23 @@ Blocker 0、Major 0、Minor 0
 2 不改也不影響：楓葉明顯、單格，無文字符號及現代／西方元素；512×512、15372＜81920 位元組；提示詞、選 b 與日誌一致，舊 a／b 圖留存。
 3 既有問題：git status 非工作樹錯誤。
 查核：git show、Python，通過；退出碼0。待審查。
+
+## 第 14 次（第 11 階段 160 題，12e43b5..160bc79）
+
+1. 簽入前必須修改：①153–157正文ID有誤，例如[153應為1383](https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1383)；③140的[堀＝窟](https://dict.variants.moe.edu.tw/dictView.jsp?ID=31904)、154的[荃通筌](https://dict.variants.moe.edu.tw/dictView.jsp?ID=68457)誤當干擾字。
+
+2. 不改也不影響：①33筆原文、來源編號／列號及核可齊全；②評分合法；③實增65字，兩表無交集、無同題答案字；④河、傍正確；⑤138一致，舊選圖b紀錄可補註；⑥僅題數更新，未放寬斷言。
+
+3. 既有問題：晃動測試輪詢短暫class；偶發原因未定。
+
+`node --input-type=module`資料核對：33通過、0失敗，退出0。待審查。
+
+處理：第 1 類兩項已修正（正文 ID 依成語典網站更正，堀與荃改列異體字）。第 3 類「晃動測試偶發失敗」待使用者決定。
+
+## 第 15 次（只複核上述修正，cf48ee8）
+
+1. 必須修改：無；六筆正文 ID、網址修正正確。
+2. 不改無影響：[荃通筌](https://dict.variants.moe.edu.tw/dictView.jsp?ID=68457)，列排除表合理；堀分類正確。
+3. 既有問題：抽查其餘六題未見誤碼，含[出水芙蓉1317](https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1317)。
+
+`git show cf48ee8` 退出碼0；未重跑測試。待審查。
