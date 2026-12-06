@@ -74,6 +74,28 @@ describe('答案有重複字（虎視眈眈）', () => {
     expect(state.progress.coins).toBe(120 - 4 * CONFIG.revealCost + CONFIG.solveReward);
   });
 
+  it('先手動放一塊眈再揭字：揭到眈時擠掉手放的那塊，字磚不重複，仍可補完答對', () => {
+    let state = start(120);
+    state = pickFree(state, '眈');
+    const handPlaced = state.slots[0]!.tileIndex!;
+    for (let i = 0; i < 3; i++) state = transition(state, { type: 'reveal' });
+    expect(state.slots.slice(0, 3).every(slot => slot.locked)).toBe(true);
+    const tileIndexes = state.slots.map(slot => slot.tileIndex).filter(index => index !== null);
+    expect(new Set(tileIndexes).size).toBe(tileIndexes.length);
+    state = pickFree(state, '眈');
+    expect(state.status).toBe('correct');
+    expect(new Set(state.slots.map(slot => slot.tileIndex)).size).toBe(4);
+    expect(handPlaced).toBeGreaterThanOrEqual(0);
+  });
+
+  it('只揭開最後一格（存檔記錄 revealed 為 [3]）時，載入後鎖定的是眈字磚且其餘格為空', () => {
+    const progress = { ...initialProgress(), hints: { [twin.id]: { revealed: [3], removedTiles: [] } } };
+    const state = createGame(twin, pool, progress);
+    expect(state.slots.map(slot => slot.locked)).toEqual([false, false, false, true]);
+    expect(state.tiles[state.slots[3]!.tileIndex!]!.char).toBe('眈');
+    expect(state.slots.slice(0, 3).every(slot => slot.tileIndex === null)).toBe(true);
+  });
+
   it('重新載入後揭開的四格仍各自對應不同字磚', () => {
     let state = start(120);
     for (let i = 0; i < 4; i++) state = transition(state, { type: 'reveal' });
