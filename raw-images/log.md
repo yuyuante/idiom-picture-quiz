@@ -507,3 +507,41 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 ## 161 至 170 生圖與選圖（2026-12-06，具象第 5 批，重複字成語）
 
 161 虎視眈眈沿用原 138 已生成的 a、b（原因見 138 換題紀錄），其餘 9 題各生 a、b，共 18 張，皆成功，無重試。選圖：161b、162b、163a、164b、165a、166a、167a、168a、169a、170a。
+
+## 171 至 180 生圖（2026-12-09，具象第 6 批，重複字成語第 2 批）
+
+製作方工具：Claude Code（提示詞）；執行方工具：Codex（內建 image_generation）。提示詞版本：v1，逐字使用 prompts/image-prompts.md 第 13 階段新增段落。
+
+| 檔名 | 原始路徑 | 提示詞版本 | 產生時間（UTC，工具回傳後記錄） | 結果 |
+|---|---|---|---|---|
+| 171-a.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-723b6d3f-feca-4510-924f-b859dce1091c.png | v1 | 2026-12-09T15:39:42.0502293Z | 成功 |
+| 171-b.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-c1d68669-651c-4a4a-aab7-69f6f25e0517.png | v1 | 2026-12-09T15:40:45.1231075Z | 成功 |
+| 172-a.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-d564c495-b610-402e-b55a-1efb5765bbb9.png | v1 | 2026-12-09T15:41:25.7354462Z | 成功 |
+| 172-b.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-ec6435c6-7bfa-4db3-bf2f-05f69590cab0.png | v1 | 2026-12-09T15:42:09.4033049Z | 成功 |
+| 173-a.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-7a281fe3-2a6a-437a-82aa-7f2da22da72d.png | v1 | 2026-12-09T15:43:00.2111035Z | 成功 |
+| 173-b.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-a9e74f9d-af15-405f-bc71-60f161cc6288.png | v1 | 2026-12-09T15:43:34.7198755Z | 成功 |
+| 174-a.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-55e790fd-c287-400a-8f6d-d2c2082498e7.png | v1 | 2026-12-09T15:44:08.6289711Z | 成功 |
+| 174-b.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-b42052e4-322a-46cd-86f5-a91a4f2fd93a.png | v1 | 2026-12-09T15:44:52.8915080Z | 成功 |
+| 175-a.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-98d6828d-2f55-4de0-9b15-5d8f55a2b418.png | v1 | 2026-12-09T15:45:47.2870575Z | 成功 |
+| 175-b.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-3b01a49a-912e-4133-919a-09a96a261da3.png | v1 | 2026-12-09T15:47:18.8822160Z | 成功 |
+| 176-a.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-ace84a67-acd1-41fd-a2af-70b9f2adc7ff.png | v1 | 2026-12-09T15:48:33.3597622Z | 成功 |
+| 176-b.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-d45e87f6-dff2-4d25-8a27-7aaf8e1484b7.png | v1 | 2026-12-09T15:49:46.0038515Z | 成功 |
+| 177-a.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-a47fb36f-619c-4174-8fad-1e20830b9f66.png | v1 | 2026-12-09T15:50:35.7944915Z | 成功 |
+| 177-b.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-7d82f37e-5ed6-4c3c-a991-78f7ba6741d6.png | v1 | 2026-12-09T15:51:49.3544754Z | 成功 |
+| 178-a.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-2c758e81-07a8-4141-8fab-e74255bacac4.png | v1 | 2026-12-09T15:52:38.3789716Z | 成功 |
+| 178-b.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-31dacbae-e7f8-481f-926b-5d56a37a903b.png | v1 | 2026-12-09T15:53:26.7652707Z | 成功 |
+| 179-a.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-9b5f6cef-7ae6-4e45-9f2c-f89afd24f629.png | v1 | 2026-12-09T15:54:07.2693035Z | 成功 |
+| 179-b.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-0db51dad-6bc5-40a2-8c06-9452b8600b19.png | v1 | 2026-12-09T15:54:50.7676985Z | 成功 |
+| 180-a.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-89bc0eb8-a699-4b4b-88fc-2f141eb7075d.png | v1 | 2026-12-09T15:55:28.3021421Z | 成功 |
+| 180-b.png | C:\Users\user\.codex\generated_images\01a25b74-a45d-7a51-9378-0e161b04c3d4\exec-e2fe1572-a720-4724-ac94-d5cb5ba44243.png | v1 | 2026-12-09T15:56:05.2668122Z | 成功 |
+
+- 本批成功 20 張，失敗 0 張，重試 0 次；未遇 HTTP 429、額度不足或生圖拒絕。
+- 存檔核對：20 張 PNG 檔頭與來源／副本 SHA256 全數相符，20 筆日誌齊全；PowerShell 核對指令退出碼 0。
+- 狀態：待審查與使用者挑圖；未修改 selection.json、未轉檔。
+
+## 171 至 180 選圖（2026-12-09，具象第 6 批，重複字成語第 2 批）
+
+選圖由 Claude 逐題比對 a、b：171a、172a、173a、174b、175a、176a、177b、178a、179a、180b。標準：題意主體明顯、縮成 512 見方後仍可辨識、無文字符號。
+- 174b：紅袍包住肚子，輪廓比 a 的裸腹乾淨。177b：書架各層排列更整齊對稱。180b：捕快氣喘與小偷遠去的距離較清楚。
+- 其餘各題 a、b 差異小，取主體與關鍵線索較清楚者。
+- 狀態：使用者授權整個階段做完，待複核。

@@ -1126,6 +1126,76 @@
     "trap": 1,
     "allusion": 1
   },
+  "171": {
+    "text": "戰戰兢兢",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 2,
+    "allusion": 0
+  },
+  "172": {
+    "text": "亭亭玉立",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 0
+  },
+  "173": {
+    "text": "竊竊私語",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "174": {
+    "text": "大腹便便",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "175": {
+    "text": "步步為營",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 1
+  },
+  "176": {
+    "text": "屋下架屋",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 2,
+    "allusion": 1
+  },
+  "177": {
+    "text": "井井有條",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "178": {
+    "text": "風塵僕僕",
+    "usage": 2,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "179": {
+    "text": "衣冠楚楚",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "180": {
+    "text": "逃之夭夭",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 2,
+    "allusion": 0
+  },
   "01": {
     "text": "畫蛇添足",
     "usage": 3,

@@ -1948,6 +1948,116 @@
       "sourceRow": 248,
       "sourceCategory": "主條成語",
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%9D%9E%E9%A9%A2%E9%9D%9E%E9%A6%AC&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 170,
+      "text": "戰戰兢兢",
+      "isMainText": true,
+      "entryId": "145",
+      "sourceNumber": "145",
+      "sourceRow": 146,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%88%B0%E6%88%B0%E5%85%A2%E5%85%A2&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 171,
+      "text": "亭亭玉立",
+      "isMainText": true,
+      "entryId": "738",
+      "sourceNumber": "738",
+      "sourceRow": 739,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%BA%AD%E4%BA%AD%E7%8E%89%E7%AB%8B&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 172,
+      "text": "竊竊私語",
+      "isMainText": true,
+      "entryId": "78671",
+      "sourceNumber": "5389",
+      "sourceRow": 5390,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E7%AB%8A%E7%AB%8A%E7%A7%81%E8%AA%9E&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 173,
+      "text": "大腹便便",
+      "isMainText": true,
+      "entryId": "624",
+      "sourceNumber": "624",
+      "sourceRow": 625,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%A4%A7%E8%85%B9%E4%BE%BF%E4%BE%BF&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 174,
+      "text": "步步為營",
+      "isMainText": true,
+      "entryId": "421",
+      "sourceNumber": "421",
+      "sourceRow": 422,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%AD%A5%E6%AD%A5%E7%82%BA%E7%87%9F&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 175,
+      "text": "屋下架屋",
+      "isMainText": true,
+      "entryId": "1584",
+      "sourceNumber": "1583",
+      "sourceRow": 1584,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%B1%8B%E4%B8%8B%E6%9E%B6%E5%B1%8B&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 176,
+      "text": "井井有條",
+      "isMainText": true,
+      "entryId": "296",
+      "sourceNumber": "296",
+      "sourceRow": 297,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%BA%95%E4%BA%95%E6%9C%89%E6%A2%9D&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 177,
+      "text": "風塵僕僕",
+      "isMainText": true,
+      "entryId": "1049",
+      "sourceNumber": "1049",
+      "sourceRow": 1050,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%A2%A8%E5%A1%B5%E5%83%95%E5%83%95&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 178,
+      "text": "衣冠楚楚",
+      "isMainText": true,
+      "entryId": "1112",
+      "sourceNumber": "1112",
+      "sourceRow": 1113,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%A1%A3%E5%86%A0%E6%A5%9A%E6%A5%9A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 179,
+      "text": "逃之夭夭",
+      "isMainText": true,
+      "entryId": "897",
+      "sourceNumber": "897",
+      "sourceRow": 898,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%80%83%E4%B9%8B%E5%A4%AD%E5%A4%AD&qTp=1"
     }
   ],
   "replacements": [
@@ -2956,6 +3066,56 @@
       "id": "170",
       "text": "非驢非馬",
       "entryId": "247"
+    },
+    {
+      "id": "171",
+      "text": "戰戰兢兢",
+      "entryId": "145"
+    },
+    {
+      "id": "172",
+      "text": "亭亭玉立",
+      "entryId": "738"
+    },
+    {
+      "id": "173",
+      "text": "竊竊私語",
+      "entryId": "78671"
+    },
+    {
+      "id": "174",
+      "text": "大腹便便",
+      "entryId": "624"
+    },
+    {
+      "id": "175",
+      "text": "步步為營",
+      "entryId": "421"
+    },
+    {
+      "id": "176",
+      "text": "屋下架屋",
+      "entryId": "1584"
+    },
+    {
+      "id": "177",
+      "text": "井井有條",
+      "entryId": "296"
+    },
+    {
+      "id": "178",
+      "text": "風塵僕僕",
+      "entryId": "1049"
+    },
+    {
+      "id": "179",
+      "text": "衣冠楚楚",
+      "entryId": "1112"
+    },
+    {
+      "id": "180",
+      "text": "逃之夭夭",
+      "entryId": "897"
     }
   ],
   "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變",
@@ -3679,6 +3839,66 @@
       "text": "非驢非馬",
       "approved": true,
       "reason": "使用者 2026-12-06 授權依 Claude 意見加入具象第 5 批（重複字成語，遊戲已取消四個不重複字限制），完成後由使用者事後確認；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "171",
+      "text": "戰戰兢兢",
+      "approved": true,
+      "reason": "使用者 2026-12-09 確認構圖，重複字成語第 2 批（具象第 6 批）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "172",
+      "text": "亭亭玉立",
+      "approved": true,
+      "reason": "使用者 2026-12-09 確認構圖，重複字成語第 2 批（具象第 6 批）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "173",
+      "text": "竊竊私語",
+      "approved": true,
+      "reason": "使用者 2026-12-09 確認構圖，重複字成語第 2 批（具象第 6 批）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "174",
+      "text": "大腹便便",
+      "approved": true,
+      "reason": "使用者 2026-12-09 確認構圖，重複字成語第 2 批（具象第 6 批）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "175",
+      "text": "步步為營",
+      "approved": true,
+      "reason": "使用者 2026-12-09 確認構圖，重複字成語第 2 批（具象第 6 批）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "176",
+      "text": "屋下架屋",
+      "approved": true,
+      "reason": "使用者 2026-12-09 確認構圖，重複字成語第 2 批（具象第 6 批）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "177",
+      "text": "井井有條",
+      "approved": true,
+      "reason": "使用者 2026-12-09 確認構圖，重複字成語第 2 批（具象第 6 批）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "178",
+      "text": "風塵僕僕",
+      "approved": true,
+      "reason": "使用者 2026-12-09 確認構圖，重複字成語第 2 批（具象第 6 批）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "179",
+      "text": "衣冠楚楚",
+      "approved": true,
+      "reason": "使用者 2026-12-09 確認構圖，重複字成語第 2 批（具象第 6 批）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "180",
+      "text": "逃之夭夭",
+      "approved": true,
+      "reason": "使用者 2026-12-09 確認構圖，重複字成語第 2 批（具象第 6 批）；圖片來源見 raw-images/log.md"
     }
   ],
   "groupingApproval": "2026-12-06 使用者核可：取消固定關卡順序，改為依難度分數（data/difficulty-scores.json）每次開新一組時抽 10 題（易 4、中 3、難 3），同分隨機，題庫題數取 10 的倍數、多餘的最難題暫不計入。"

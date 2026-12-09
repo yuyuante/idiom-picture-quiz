@@ -191,7 +191,7 @@ test('8g. 答案有重複字：揭字提示連續揭開四格也不擠掉已鎖�
   await expect(page.getByText('成語釋義', { exact: true })).toBeVisible();
 });
 
-test('9. 離線作答、170 張圖與授權檔快取', async ({ page, context }) => {
+test('9. 離線作答、180 張圖與授權檔快取', async ({ page, context }) => {
   await seed(page);
   await page.goto('/#/');
   await page.evaluate(async () => {
@@ -212,7 +212,7 @@ test('9. 離線作答、170 張圖與授權檔快取', async ({ page, context })
   await expect(page.getByRole('heading', { name: '關於看圖猜成語' })).toBeVisible();
 });
 
-test('10. 170 題字庫字型檢查與逐頁截圖', async ({ page }, testInfo) => {
+test('10. 180 題字庫字型檢查與逐頁截圖', async ({ page }, testInfo) => {
   test.setTimeout(180_000);
   // 已答對的題目可直接進入複習，所以全部標為已答對就能逐題檢查。
   await seed(page, { solved: ids }, null);

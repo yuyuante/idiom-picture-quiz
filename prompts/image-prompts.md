@@ -1310,9 +1310,9 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A strange animal with a donkey long ears and face but a horse tall body, flowing mane and tail, standing in a village road, while passers-by look at it curiously and with amusement. Both donkey features and horse features must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
 
-## 第 13 階段新增（具象第 6 批，重複字成語第 3 批，2026-12-09 由 Claude 擬定）
+## 第 13 階段新增（具象第 6 批，重複字成語第 2 批，2026-12-09 由 Claude 擬定）
 
-狀態：構圖與提示詞由 Claude 擬定，待使用者確認。題號 171 至 180。10 題皆為成語典主條成語，含重複字，不在題庫內。
+狀態：構圖與提示詞由 Claude 擬定，使用者 2026-12-09 已確認。題號 171 至 180。10 題皆為成語典主條成語，含重複字，不在題庫內。
 
 ### 171 戰戰兢兢
 

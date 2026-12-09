@@ -2280,5 +2280,137 @@
       "非馬非驢"
     ],
     "difficulty": 9.23
+  },
+  {
+    "id": "171",
+    "entryId": "145",
+    "text": "戰戰兢兢",
+    "zhuyin": "ㄓㄢˋ　ㄓㄢˋ　ㄐㄧㄥ　ㄐㄧㄥ",
+    "definition": "戰，害怕而發抖，通「顫」。兢兢，小心謹慎的樣子。「戰戰兢兢」形容戒慎恐懼的樣子。語出《詩經．小雅．小旻》。\r\n△「如臨深淵」、「如履薄冰」、「誠惶誠恐」、「暴虎馮河」、「臨深履薄」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=145",
+    "image": "images/171.webp",
+    "accepted": [
+      "戰戰兢兢"
+    ],
+    "difficulty": 8.6
+  },
+  {
+    "id": "172",
+    "entryId": "738",
+    "text": "亭亭玉立",
+    "zhuyin": "ㄊㄧㄥˊ　ㄊㄧㄥˊ　ㄩˋ　ㄌㄧˋ",
+    "definition": "形容女子身材修長美麗。亭亭，高聳直立的樣子。＃語本漢．蔡邕〈協初賦〉。後亦用「亭亭玉立」形容花木、山峰等的挺拔姿勢。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=738",
+    "image": "images/172.webp",
+    "accepted": [
+      "亭亭玉立",
+      "玉立亭亭"
+    ],
+    "difficulty": 7.39
+  },
+  {
+    "id": "173",
+    "entryId": "78671",
+    "text": "竊竊私語",
+    "zhuyin": "ㄑㄧㄝˋ　ㄑㄧㄝˋ　ㄙ　ㄩˇ",
+    "definition": "竊竊，形容聲音細小。「竊竊私語」指私下低聲談論。語出宋．蘇舜欽〈上范公參政書〉。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=78671",
+    "image": "images/173.webp",
+    "accepted": [
+      "竊竊私語"
+    ],
+    "difficulty": 7.27
+  },
+  {
+    "id": "174",
+    "entryId": "624",
+    "text": "大腹便便",
+    "zhuyin": "ㄉㄚˋ　ㄈㄨˋ　ㄆㄧㄢˊ　ㄆㄧㄢˊ",
+    "definition": "大肚子顯得肥胖而凸出的樣子。＃語本晉．司馬彪《續漢書》。\r\n△「腦滿腸肥」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=624",
+    "image": "images/174.webp",
+    "accepted": [
+      "大腹便便"
+    ],
+    "difficulty": 5.25
+  },
+  {
+    "id": "175",
+    "entryId": "421",
+    "text": "步步為營",
+    "zhuyin": "ㄅㄨˋ　ㄅㄨˋ　ㄨㄟˊ　ㄧㄥˊ",
+    "definition": "軍隊前進一程，就建立一個營壘，嚴防敵人攻擊。※語或出《三國演義》第七一回。後用「步步為營」比喻行動謹慎，防備周全。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=421",
+    "image": "images/175.webp",
+    "accepted": [
+      "步步為營"
+    ],
+    "difficulty": 8.38
+  },
+  {
+    "id": "176",
+    "entryId": "1584",
+    "text": "屋下架屋",
+    "zhuyin": "ㄨ　ㄒㄧㄚˋ　ㄐㄧㄚˋ　ㄨ",
+    "definition": "在房屋之下架設房屋。比喻重複模仿，無所創新。語出南朝宋．劉義慶《世說新語．文學》。\r\n△「床上安床」、「都城紙貴」、「疊床架屋」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1584",
+    "image": "images/176.webp",
+    "accepted": [
+      "屋下架屋"
+    ],
+    "difficulty": 9.43
+  },
+  {
+    "id": "177",
+    "entryId": "296",
+    "text": "井井有條",
+    "zhuyin": "ㄐㄧㄥˇ　ㄐㄧㄥˇ　ㄧㄡˇ　ㄊㄧㄠˊ",
+    "definition": "形容整齊有序，條理分明。語本《荀子．儒效》。\r\n△「有條不紊」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=296",
+    "image": "images/177.webp",
+    "accepted": [
+      "井井有條"
+    ],
+    "difficulty": 5.21
+  },
+  {
+    "id": "178",
+    "entryId": "1049",
+    "text": "風塵僕僕",
+    "zhuyin": "ㄈㄥ　ㄔㄣˊ　ㄆㄨˊ　ㄆㄨˊ",
+    "definition": "「風塵」，旅行時冒風受塵，因以之比喻旅行艱辛。＃語出漢．秦嘉〈與妻書〉。「僕僕」，勞頓的樣子。語出※宋．高斯得〈經筵進講故事〉。「風塵僕僕」形容奔波忙碌，旅途勞累。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1049",
+    "image": "images/178.webp",
+    "accepted": [
+      "風塵僕僕",
+      "僕僕風塵"
+    ],
+    "difficulty": 7.55
+  },
+  {
+    "id": "179",
+    "entryId": "1112",
+    "text": "衣冠楚楚",
+    "zhuyin": "ㄧ　ㄍㄨㄢ　ㄔㄨˇ　ㄔㄨˇ",
+    "definition": "「衣冠楚楚」之「冠」，典源作「裳」，裳和冠均為服裝重要的部分。穿衣佩裳或穿衣戴冠都有服裝整齊之意。楚楚，鮮明出眾的樣子。「衣裳楚楚」或「衣冠楚楚」，都是指服裝整齊而鮮明出眾。語本《詩經．曹風．蜉蝣》。後用「衣冠楚楚」形容男子服裝整齊而鮮明出眾。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1112",
+    "image": "images/179.webp",
+    "accepted": [
+      "衣冠楚楚"
+    ],
+    "difficulty": 5.81
+  },
+  {
+    "id": "180",
+    "entryId": "897",
+    "text": "逃之夭夭",
+    "zhuyin": "ㄊㄠˊ　ㄓ　ㄧㄠ　ㄧㄠ",
+    "definition": "「逃之夭夭」之「逃」，典源作「桃」。比喻逃跑得無影無蹤。語本《詩經．周南．桃夭》。\r\n△「金蟬脫殼」、「溜之大吉」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=897",
+    "image": "images/180.webp",
+    "accepted": [
+      "逃之夭夭"
+    ],
+    "difficulty": 6.38
   }
 ]
