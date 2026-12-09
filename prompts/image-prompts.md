@@ -1309,3 +1309,87 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A strange animal with a donkey long ears and face but a horse tall body, flowing mane and tail, standing in a village road, while passers-by look at it curiously and with amusement. Both donkey features and horse features must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+## 第 13 階段新增（具象第 6 批，重複字成語第 3 批，2026-12-09 由 Claude 擬定）
+
+狀態：構圖與提示詞由 Claude 擬定，待使用者確認。題號 171 至 180。10 題皆為成語典主條成語，含重複字，不在題庫內。
+
+### 171 戰戰兢兢
+
+構圖說明：單格。一個人張開雙臂、膝蓋發抖，小心走過深谷上一根細窄的獨木橋，腳下是雲霧和深淵。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese traveler with arms spread out and trembling knees carefully crosses a very narrow single log bridge over a deep misty ravine, looking down with wide fearful eyes and sweat drops. The fear and trembling must be the focus. No one is hurt. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 172 亭亭玉立
+
+構圖說明：單格。身材修長的年輕女子穿古裝，筆直站在荷花池邊，旁邊高挑的荷花與她並立。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A slender young woman in ancient Chinese dress stands tall and graceful at the edge of a lotus pond, her posture upright and elegant, with tall lotus flowers on long stems rising beside her. The slim upright standing figure must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 173 竊竊私語
+
+構圖說明：單格。三個人在屋角頭靠在一起，用手遮著嘴小聲說話，不遠處另一人毫無察覺。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Three ancient Chinese people stand in a corner with their heads close together, each covering the side of the mouth with a hand while whispering, and a fourth person in the background does not notice. Small speech marks must not be drawn as text. The secret whispering with heads together must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 174 大腹便便
+
+構圖說明：單格。一位身材肥胖的古代富翁，肚子圓鼓鼓地凸出，坐在椅上，滿足地拍著肚子。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A plump ancient Chinese rich man in a loose robe sits back in a chair with a huge round belly sticking out, patting his belly contentedly. The big round belly must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 175 步步為營
+
+構圖說明：單格。一條山路上，軍隊每前進一段就紮一座小營寨，前面已有三座營寨依序排開，士兵正在立下一座的木柵。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A mountain road with an ancient Chinese army advancing slowly, three small camps with tents and wooden fences placed one after another along the road behind them, and soldiers building the next wooden fence ahead. The line of camps built step by step must be clear. No fighting. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 176 屋下架屋
+
+構圖說明：單格。一棟房子的剖面圖，屋頂下的空間裡，工匠正在搭另一座小木屋的架子，旁邊的人看了很疑惑。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A cutaway view of a large traditional Chinese house, and inside it under the roof a carpenter is building the wooden frame of another smaller house, while a puzzled onlooker scratches his head. The house built inside a house must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 177 井井有條
+
+構圖說明：單格。一間整潔的書房，書卷、竹簡盒與器物一排排整齊歸位，主人滿意地看著。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A very tidy ancient Chinese study room where scrolls, boxes and tools are arranged in neat straight rows on shelves and a table, with a satisfied scholar looking at the orderly room. The order and neat rows must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 178 風塵僕僕
+
+構圖說明：單格。旅人背著行囊牽著馬走在長路上，強風捲起沙塵，衣袍沾滿灰塵，一臉疲累。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese traveler with a bundle on his back leads a horse along a long dusty road, strong wind blowing clouds of dust, his robe covered with dust and his face tired. The dust and weary journey must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 179 衣冠楚楚
+
+構圖說明：單格。一位男子穿乾淨平整的長袍、戴端正的高帽，站在銅鏡前整理，周圍整潔。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A well-dressed ancient Chinese gentleman wearing a spotless, neatly pressed robe and a tall straight hat stands in front of a bronze mirror adjusting his collar, looking sharp and tidy. The neat clean clothes and hat must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 180 逃之夭夭
+
+構圖說明：單格。小偷扛著布袋飛快地跑上山坡，遠處捕快氣喘吁吁落在後面，小偷已跑到很遠。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A thief carrying a cloth sack sprints very fast up a hill and is already far away, while a constable far behind bends over panting, out of breath. The distance between the fleeing thief and the exhausted chaser must be clear. No violence. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
