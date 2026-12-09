@@ -11,7 +11,7 @@
 
 ## 未完成
 
-- 下一階段內容待使用者指示。（上次審查方 Copilot，下一個新變更輪到 Claude Code 以外的 Codex 之後順序；Codex 不得審查，故依序改取 Antigravity。）
+- 下一階段內容待使用者指示。（輪替紀錄上次審查方為 Copilot。順序下一個是 Claude Code，為製作方須排除，再下一個 Codex 為生圖方須排除，所以下一個新變更取 Antigravity。）
 
 ## 更新紀錄
 
