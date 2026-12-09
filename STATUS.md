@@ -5,18 +5,17 @@
 ## 現狀
 
 - 題庫 180 題（161 至 170 為重複字成語第 1 批，171 至 180 為第 2 批），可用 180 題，18 組。
-- 第 13 階段實作完成，待複核：選圖、轉檔、入庫、字表、測試皆已更新。npm test 859 項、npm run build、npm run test:e2e 36 項全過。
+- 第 13 階段完成並複核通過：選圖、轉檔、入庫、字表、測試皆已更新。npm test 859 項、npm run build、npm run test:e2e 36 項全過。Copilot（mai-code-2-flash）複核 2 輪，第 1 類 0 項。
 - 第 12 階段 Codex 複核第 1 類 0 項（commit 5b49ba0）。
 - 分工：製作方為目前登入工具，生圖固定 Codex，審查為此二方以外（見 AGENTS.md「分工」）。
 
 ## 未完成
 
-- 第 13 階段複核（審查方依輪替：上次 Antigravity，下一個 Copilot，須先預檢模型）。
-- 複核第 1 類為 0 項後，提交並推送到 origin，然後停止工作。
-- 下一階段內容待使用者指示。
+- 下一階段內容待使用者指示。（上次審查方 Copilot，下一個新變更輪到 Claude Code 以外的 Codex 之後順序；Codex 不得審查，故依序改取 Antigravity。）
 
 ## 更新紀錄
 
+- 2026-12-09：第 13 階段複核通過並推送。Antigravity 複核規則文件 2 輪（0 項），Copilot 複核第 13 階段 2 輪（0 項，第 1 輪 1 項經說明後改列第 2 類）。
 - 2026-12-09：第 13 階段實作完成（見 reviews/stage-13-implementation.md）。生圖 20 張由 Codex 完成，選圖、轉檔、入庫、驗證由 Claude Code 完成。
 - 2026-12-09：Codex 依 reviews/stage-13-imagegen-task.md 逐字使用英文提示詞，生成 20 張候選圖，失敗 0 張、重試 0 次；PNG 檔頭、來源與副本 SHA256、20 筆日誌核對通過（PowerShell，退出碼 0）。本次起始 git pull 因 .git/FETCH_HEAD 存取被拒而失敗，未同步；讀取任務後未再執行 Git 指令。
 

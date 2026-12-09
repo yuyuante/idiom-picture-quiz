@@ -1,6 +1,6 @@
 # 第 13 階段：重複字成語第 2 批 171 至 180（具象第 6 批）
 
-日期：2026-12-09。狀態：待審查。製作方工具：Claude Code。生圖方工具：Codex。
+日期：2026-12-09。狀態：Copilot 複核 2 輪通過（第 1 類 0 項），見 reviews/stage-13-review-copilot-*.md。製作方工具：Claude Code。生圖方工具：Codex。
 
 ## 內容
 
