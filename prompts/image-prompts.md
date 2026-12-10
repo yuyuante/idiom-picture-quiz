@@ -1437,3 +1437,47 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese man in disheveled robes runs in panic with both hands covering his head, stumbling slightly, while a small mouse scurries in the same direction right beside his feet. The man and the mouse fleeing together must be clear. No pursuer is shown, no violence. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+## 第 15 階段新增（具象第 8 批，2026-12-10 使用者核可構圖，由 Claude 擬定）
+
+狀態：構圖使用者 2026-12-10 已確認。題號 186 至 190，皆為成語典主條成語，不在題庫內。
+
+### 186 世外桃源
+
+構圖說明：單格。山壁小洞口後露出一片桃花林與農舍、田園，洞外漁夫探頭張望。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A mossy mountain wall with a small cave opening, through which a hidden peaceful valley is visible: blooming peach blossom trees, thatched farmhouses and green fields. An ancient Chinese fisherman stands outside the cave entrance peering in with wonder. The hidden peach blossom village seen through the cave opening must be clear. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 187 雀屏中選
+
+構圖說明：單格。孔雀開屏立在屏風前，一名青年手持弓箭，箭已射中孔雀尾羽的圓斑，旁邊的人驚喜鼓掌，不畫傷害。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A peacock with a fully spread tail stands in front of a plain folding screen. A young ancient Chinese man holds a bow, and one arrow has pinned the round eye-spot of a single tail feather without touching the bird. Onlookers clap with delight. The arrow hitting the eye-spot of the feather must be the focus. The peacock is unharmed, no blood, no injury. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 188 露出馬腳
+
+構圖說明：單格。一匹馬披著獅子皮毛裝扮，頭尾像獅子，四隻馬蹄卻露在外面，旁人看出破綻。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A horse disguised in a lion costume with a lion head mask and a lion tail, but its four horse hooves clearly stick out from under the costume, and two ancient Chinese bystanders point at the hooves in surprise. The visible horse hooves under the lion costume must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 189 日月如梭
+
+構圖說明：單格。一把大織布梭橫穿畫面，梭後拖出的線帶有日、月圖案，下方是流動的山河。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A giant wooden weaving shuttle flies horizontally across the picture, trailing a long ribbon of thread that carries a small golden sun and a pale crescent moon along it, over rolling mountains and a flowing river below. The fast flying shuttle with the sun and moon on its thread must be the focus. No people. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 190 人去樓空
+
+構圖說明：單格。一座二層樓，門窗敞開，屋內空蕩只剩桌椅，門外路上有一個人的背影漸漸走遠，地上落葉。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A two-story ancient Chinese wooden building with doors and windows wide open, the rooms inside empty except for a table and a few chairs, fallen leaves on the ground, and a single person seen from behind walking away down the road into the distance. The empty building left behind must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
