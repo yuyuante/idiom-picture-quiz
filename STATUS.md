@@ -4,7 +4,7 @@
 
 ## 現狀
 
-- 第 15 階段（具象第 8 批，186 至 190）實作完成，待複核：題庫 190 題，全部可用（19 組）。npm test 899 項、build、e2e 36 項全過。見 reviews/stage-15-implementation.md。
+- 第 15 階段（具象第 8 批，186 至 190）實作完成並複核通過：Copilot（mai-code-2-flash）第 1 輪第 1 類 0 項（reviews/stage-15-review-copilot-1.md），題庫 190 題，全部可用（19 組）。npm test 899 項、build、e2e 36 項全過。見 reviews/stage-15-implementation.md。
 
 - 第 14 階段（具象第 7 批，181 至 185）實作完成並複核通過：Antigravity 第 1 輪第 1 類 0 項（reviews/stage-14-review-agy-1.md），題庫 185 題。npm test 879 項、build、e2e 36 項全過。見 reviews/stage-14-implementation.md。
 
@@ -15,10 +15,11 @@
 
 ## 未完成
 
-- 第 15 階段：複核通過後提交並推送。
-- 下一階段內容待使用者指示。可從具象候選「中」等級剩餘 50 題（見 data/concrete-review.md 第 2 批）挑選，或決定 6 題風格重生（15、19、34、36、40、48）與 46 的 b 圖。（輪替紀錄上次審查方為 Antigravity，順序下一個是 Copilot。）
+- 下一階段內容待使用者指示。可從具象候選「中」等級剩餘 50 題（見 data/concrete-review.md 第 2 批）挑選，或決定 6 題風格重生（15、19、34、36、40、48）與 46 的 b 圖。（輪替紀錄上次審查方為 Copilot，順序下一個是 Claude Code（製作方須排除）、Codex（生圖方須排除），所以下一個新變更取 Antigravity。）
 
 ## 更新紀錄
+
+- 2026-12-10：第 15 階段複核通過：Copilot 第 1 輪第 1 類 0 項（第 3 類既有問題與上列 check-anagrams 逾時上限相同，待使用者同意）。
 
 - 2026-12-10：第 15 階段（186 至 190）實作完成：Codex 生圖 10 張，Claude Code 選圖、轉檔、入庫與驗證。第 3 類既有問題 1 項：scripts/check-anagrams.test.ts 單獨執行約 27 秒，接近 30 秒上限，平行執行時曾偶發逾時，待使用者同意是否調高上限。
 
