@@ -1393,3 +1393,47 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A thief carrying a cloth sack sprints very fast up a hill and is already far away, while a constable far behind bends over panting, out of breath. The distance between the fleeing thief and the exhausted chaser must be clear. No violence. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+## 第 14 階段新增（具象第 7 批，2026-12-10 使用者核可構圖，由 Claude 擬定）
+
+狀態：構圖使用者 2026-12-10 已確認。題號 181 至 185，皆為成語典主條成語，不在題庫內。
+
+### 181 水到渠成
+
+構圖說明：單格。山坡上水流自然沖刷出一條彎曲的溝渠，流入下方田畦，一位農夫在旁微笑看著。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A hillside where a stream of water has naturally carved a winding channel down the slope and flows smoothly into neat farm plots below, while an ancient Chinese farmer smiles and watches with arms relaxed. The naturally formed channel and flowing water must be the focus. No tools digging. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 182 引狼入室
+
+構圖說明：單格。屋主站在敞開的門邊，側身讓一隻狼走進屋內，屋內有熟睡的孩子。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese house owner stands beside an open wooden door and politely steps aside to let a gray wolf walk into the house, while a child sleeps peacefully on a bed inside. The wolf entering through the invited open door must be clear. No violence, no blood, no attack. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 183 調虎離山
+
+構圖說明：2 格。左格一人在山腳引老虎下山；右格另一人悄悄走上空無一虎的山頭。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story of the same mountain and the same tiger. Left panel: a man in plain ancient robes stands at the foot of the mountain luring a tiger down the slope with a piece of meat on a stick, from a safe distance. Right panel: the mountain top is empty, and a second man in a different colored robe quietly walks up the empty summit path. Preserve the mountain shape and the tiger across panels. No violence, no blood. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 184 噤若寒蟬
+
+構圖說明：單格。冬日枯枝上停著一隻蟬，樹下一群人全都閉口低頭，連孩子也摀著嘴。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A bare winter tree branch with one small cicada perched on it, and under the tree a group of ancient Chinese people of different ages all standing silent with lips pressed, heads lowered, a child covering his mouth with both hands. The contrast between the lone quiet cicada and the frozen silent crowd must be clear. No snow on faces, no weapons. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 185 抱頭鼠竄
+
+構圖說明：單格。一人雙手抱頭狼狽奔逃，身旁一隻老鼠朝同一方向急奔。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese man in disheveled robes runs in panic with both hands covering his head, stumbling slightly, while a small mouse scurries in the same direction right beside his feet. The man and the mouse fleeing together must be clear. No pursuer is shown, no violence. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
