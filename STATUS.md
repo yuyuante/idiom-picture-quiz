@@ -17,13 +17,13 @@
 
 ## 更新紀錄
 
-- 2026-12-10：第 14 階段（181 至 185）完成：Codex 生圖 10 張，Claude Code 選圖、轉檔、入庫與驗證（npm test 879 項、build、e2e 36 項），Antigravity 複核 1 輪第 1 類 0 項。第 3 類既有問題 1 項：STATUS.md 第 13 階段紀錄的「規則文件」宜改「規則檔案」，待使用者同意。
+- 2026-12-10：第 14 階段（181 至 185）完成：Codex 生圖 10 張，Claude Code 選圖、轉檔、入庫與驗證（npm test 879 項、build、e2e 36 項），Antigravity 複核 1 輪第 1 類 0 項。第 3 類既有問題 1 項：STATUS.md 第 13 階段紀錄的「規則檔案」宜改「規則檔案」，待使用者同意。
 
 - 2026-12-10：Codex 依 reviews/stage-14-imagegen-task.md，逐字使用 prompts/image-prompts.md 第 14 階段 v1 英文提示詞，生成 181 至 185 共 10 張候選圖；成功 10 張、失敗 0 張、重試 0 次。raw-images/log.md 新增 10 筆原始路徑、版本與 UTC 時間。PNG 檔頭、來源／副本 SHA256 與日誌筆數核對通過（PowerShell，退出碼 0）。git pull 首次因沙箱權限失敗，權限審核後重試成功（Already up to date，退出碼 0）；讀取任務規格後未再執行 Git 指令。狀態：待審查與挑圖。
 
 - 2026-12-10：備份 raw-images（429 檔，643 MB）與 data/raw（3 檔）到 D:\OneDrive\Backups\idiom-picture-quiz，檔數與 01-a.png 雜湊核對相符。核對具象候選：201 筆皆已複核（第 1 批 25 筆、第 2 批 175 筆，2026-12-05），pending-decisions.md 所稱「176 筆未複核」已過時。未入庫者：中 60、低 68、高 2（泰山壓卵、以卵投石，使用者已決定不收）。下一步需使用者從中 60 題挑選，抽象者先列構圖說明。（待審查）
 
-- 2026-12-09：第 13 階段複核通過並推送。Antigravity 複核規則文件 2 輪（0 項），Copilot 複核第 13 階段 2 輪（0 項，第 1 輪 1 項經說明後改列第 2 類）。
+- 2026-12-09：第 13 階段複核通過並推送。Antigravity 複核規則檔案 2 輪（0 項），Copilot 複核第 13 階段 2 輪（0 項，第 1 輪 1 項經說明後改列第 2 類）。
 - 2026-12-09：第 13 階段實作完成（見 reviews/stage-13-implementation.md）。生圖 20 張由 Codex 完成，選圖、轉檔、入庫、驗證由 Claude Code 完成。
 - 2026-12-09：Codex 依 reviews/stage-13-imagegen-task.md 逐字使用英文提示詞，生成 20 張候選圖，失敗 0 張、重試 0 次；PNG 檔頭、來源與副本 SHA256、20 筆日誌核對通過（PowerShell，退出碼 0）。本次起始 git pull 因 .git/FETCH_HEAD 存取被拒而失敗，未同步；讀取任務後未再執行 Git 指令。
 
