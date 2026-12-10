@@ -574,3 +574,32 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 - 183b：左格人物完整入鏡，肉塊與老虎下山路線較清楚；a 左格人物被裁切。184a：人數較少，蟬與眾人噤聲的對比較清楚；b 人群太密。
 - 185b：老鼠也露出驚慌表情，人鼠同向逃竄更明確；a 老鼠無表情，辨識度略低。
 - 狀態：使用者授權整個階段做完，待複核。
+
+## 186 至 190 生圖（2026-12-10，具象第 8 批）
+
+製作方工具：Claude Code（提示詞）；生圖方工具：Codex（內建 image_generation）；審查方工具：待審查。提示詞版本：v1，逐字使用 prompts/image-prompts.md 第 15 階段新增段落。
+
+| 檔名 | 原始路徑 | 提示詞版本 | 產生時間（UTC，工具回傳後記錄） | 結果 |
+|---|---|---|---|---|
+| 186-a.png | C:\Users\user\.codex\generated_images\01a26050-bfc8-74d1-8ce3-2448de7371c2\exec-8645d7ff-86fe-4a7b-88cc-05455498d023.png | v1 | 2026-12-10T14:18:56.5981467Z | 成功 |
+| 186-b.png | C:\Users\user\.codex\generated_images\01a26050-bfc8-74d1-8ce3-2448de7371c2\exec-b6b30736-4260-4d58-9a5e-69f40fefb153.png | v1 | 2026-12-10T14:20:02.4848869Z | 成功 |
+| 187-a.png | C:\Users\user\.codex\generated_images\01a26050-bfc8-74d1-8ce3-2448de7371c2\exec-81892d3c-782a-41b2-b08d-d791c75e7dd8.png | v1 | 2026-12-10T14:21:37.4801267Z | 成功 |
+| 187-b.png | C:\Users\user\.codex\generated_images\01a26050-bfc8-74d1-8ce3-2448de7371c2\exec-539660f4-187e-46b7-9bd0-a6111de2f77f.png | v1 | 2026-12-10T14:24:43.5324756Z | 成功 |
+| 188-a.png | C:\Users\user\.codex\generated_images\01a26050-bfc8-74d1-8ce3-2448de7371c2\exec-fb0fa8ff-43b3-49f8-a3dd-9958d0f6f323.png | v1 | 2026-12-10T14:25:28.0666020Z | 成功 |
+| 188-b.png | C:\Users\user\.codex\generated_images\01a26050-bfc8-74d1-8ce3-2448de7371c2\exec-44eb8606-9efc-4d6c-9a56-98123518ad10.png | v1 | 2026-12-10T14:26:25.1261989Z | 成功 |
+| 189-a.png | C:\Users\user\.codex\generated_images\01a26050-bfc8-74d1-8ce3-2448de7371c2\exec-86791586-64a0-4588-a0e0-9095504b2c72.png | v1 | 2026-12-10T14:27:08.3757922Z | 成功 |
+| 189-b.png | C:\Users\user\.codex\generated_images\01a26050-bfc8-74d1-8ce3-2448de7371c2\exec-4936f6f9-1e23-4ff5-b7be-28ea81084ce5.png | v1 | 2026-12-10T14:27:58.9911007Z | 成功 |
+| 190-a.png | C:\Users\user\.codex\generated_images\01a26050-bfc8-74d1-8ce3-2448de7371c2\exec-c8d4ca5c-846a-4c37-98fa-bf1dd88cd507.png | v1 | 2026-12-10T14:28:49.6130828Z | 成功 |
+| 190-b.png | C:\Users\user\.codex\generated_images\01a26050-bfc8-74d1-8ce3-2448de7371c2\exec-e092cdbb-3b14-4c81-af8a-df8fc01cfeb3.png | v1 | 2026-12-10T14:30:00.6526335Z | 成功 |
+
+- 本批成功 10 張，失敗 0 張，重試 0 次；未遇 HTTP 429、額度不足或生圖拒絕。
+- 存檔核對：10 張 PNG 檔頭與來源／副本 SHA256 全數相符，10 筆日誌齊全；PowerShell 核對指令退出碼 0。
+- 狀態：待審查與使用者挑圖；未修改 selection.json、未轉檔。
+
+## 186 至 190 選圖（2026-12-10，具象第 8 批）
+
+選圖由 Claude 逐題比對 a、b：186a、187b、188a、189a、190b。標準：題意主體明顯、縮成 512 見方後仍可辨識、無文字符號。
+- 186a：漁夫、洞口與桃花村落都完整入鏡，河水與農舍清楚；b 的村落偏小。187b：箭正中孔雀尾羽圓斑，人物較少、畫面乾淨；a 的人群較擠。
+- 188a：四隻馬蹄露出，兩人指向蹄的動作明確；b 的獅毛下襬遮住小腿，馬蹄較不突出。189a：日、月兩個圖案都在拖出的線上，線條完整；b 的線短，日月擠在梭旁。
+- 190b：門窗敞開、屋內空蕩，遠去的人影在街道盡頭，落葉較多；a 的樓下較暗。
+- 狀態：使用者授權整個階段做完，待複核。

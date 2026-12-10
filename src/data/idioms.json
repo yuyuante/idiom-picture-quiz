@@ -2477,5 +2477,70 @@
       "抱頭鼠竄"
     ],
     "difficulty": 5.31
+  },
+  {
+    "id": "186",
+    "entryId": "105",
+    "text": "世外桃源",
+    "zhuyin": "ㄕˋ　ㄨㄞˋ　ㄊㄠˊ　ㄩㄢˊ",
+    "definition": "與世隔絕，開滿桃花的安樂土。典出晉．陶潛〈桃花源記〉。後用「世外桃源」比喻風景優美而人跡罕至的地方。亦用於比喻心目中理想的世界。\r\n△「豁然開朗」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=105",
+    "image": "images/186.webp",
+    "accepted": [
+      "世外桃源"
+    ],
+    "difficulty": 8.49
+  },
+  {
+    "id": "187",
+    "entryId": "78629",
+    "text": "雀屏中選",
+    "zhuyin": "ㄑㄩㄝˋ　ㄆㄧㄥˊ　ㄓㄨㄥˋ　ㄒㄩㄢˇ",
+    "definition": "指被選為女婿。故事是說唐高祖李淵年輕時，因射中畫在門屏上的孔雀眼睛，所以被選為女婿。＃典出《舊唐書．卷五一．后妃列傳上．高祖太穆皇后竇氏》。後亦用「雀屏中選」泛指被選中。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=78629",
+    "image": "images/187.webp",
+    "accepted": [
+      "雀屏中選"
+    ],
+    "difficulty": 12.57
+  },
+  {
+    "id": "188",
+    "entryId": "1583",
+    "text": "露出馬腳",
+    "zhuyin": "ㄌㄡˋ　ㄔㄨ　ㄇㄚˇ　ㄐㄧㄠˇ",
+    "definition": "或指古代的一種遊戲。把馬披上偽裝的外皮，裝扮成其他動物，但馬腳沒有掩飾好而露了出來。比喻隱蔽的真相洩露出來。※＃典或出唐．張鷟《朝野僉載》。\r\r\n△「東窗事發」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1583",
+    "image": "images/188.webp",
+    "accepted": [
+      "露出馬腳"
+    ],
+    "difficulty": 5.53
+  },
+  {
+    "id": "189",
+    "entryId": "869",
+    "text": "日月如梭",
+    "zhuyin": "ㄖˋ　ㄩㄝˋ　ㄖㄨˊ　ㄙㄨㄛ",
+    "definition": "梭，織布時用來牽引緯線的器具，兩頭尖，中間粗，形似棗核，絲束放於中空部分。「日月如梭」指太陽和月亮的交替運行，就像織布的梭子，來回不停地穿梭。形容時光迅速消逝。※＃語或出宋．高登〈朱黃雙硯〉。\r\n△「白駒過隙」、「光陰似箭」、「歲月如流」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=869",
+    "image": "images/189.webp",
+    "accepted": [
+      "日月如梭"
+    ],
+    "difficulty": 8.79
+  },
+  {
+    "id": "190",
+    "entryId": "1315",
+    "text": "人去樓空",
+    "zhuyin": "ㄖㄣˊ　ㄑㄩˋ　ㄌㄡˊ　ㄎㄨㄥ",
+    "definition": "表示舊地重遊時人事已非，或對故人的思念。語本唐．崔顥〈黃鶴樓〉詩。後亦用「人去樓空」形容畏罪潛逃，不知去向。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1315",
+    "image": "images/190.webp",
+    "accepted": [
+      "人去樓空"
+    ],
+    "difficulty": 5.36
   }
 ]

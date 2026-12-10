@@ -1231,6 +1231,41 @@
     "trap": 0,
     "allusion": 0
   },
+  "186": {
+    "text": "世外桃源",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 1
+  },
+  "187": {
+    "text": "雀屏中選",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 2
+  },
+  "188": {
+    "text": "露出馬腳",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "189": {
+    "text": "日月如梭",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 0
+  },
+  "190": {
+    "text": "人去樓空",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
   "01": {
     "text": "畫蛇添足",
     "usage": 3,

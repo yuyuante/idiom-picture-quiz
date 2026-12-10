@@ -2113,6 +2113,61 @@
       "sourceRow": 500,
       "sourceCategory": "主條成語",
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%8A%B1%E9%A0%AD%E9%BC%A0%E7%AB%84&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 185,
+      "text": "世外桃源",
+      "isMainText": true,
+      "entryId": "105",
+      "sourceNumber": "105",
+      "sourceRow": 106,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B8%96%E5%A4%96%E6%A1%83%E6%BA%90&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 186,
+      "text": "雀屏中選",
+      "isMainText": true,
+      "entryId": "78629",
+      "sourceNumber": "5347",
+      "sourceRow": 5348,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%9B%80%E5%B1%8F%E4%B8%AD%E9%81%B8&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 187,
+      "text": "露出馬腳",
+      "isMainText": true,
+      "entryId": "1583",
+      "sourceNumber": "1582",
+      "sourceRow": 1583,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%9C%B2%E5%87%BA%E9%A6%AC%E8%85%B3&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 188,
+      "text": "日月如梭",
+      "isMainText": true,
+      "entryId": "869",
+      "sourceNumber": "869",
+      "sourceRow": 870,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%97%A5%E6%9C%88%E5%A6%82%E6%A2%AD&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 189,
+      "text": "人去樓空",
+      "isMainText": true,
+      "entryId": "1315",
+      "sourceNumber": "1315",
+      "sourceRow": 1316,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%BA%BA%E5%8E%BB%E6%A8%93%E7%A9%BA&qTp=1"
     }
   ],
   "replacements": [
@@ -3196,6 +3251,31 @@
       "id": "185",
       "text": "抱頭鼠竄",
       "entryId": "499"
+    },
+    {
+      "id": "186",
+      "text": "世外桃源",
+      "entryId": "105"
+    },
+    {
+      "id": "187",
+      "text": "雀屏中選",
+      "entryId": "78629"
+    },
+    {
+      "id": "188",
+      "text": "露出馬腳",
+      "entryId": "1583"
+    },
+    {
+      "id": "189",
+      "text": "日月如梭",
+      "entryId": "869"
+    },
+    {
+      "id": "190",
+      "text": "人去樓空",
+      "entryId": "1315"
     }
   ],
   "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變",
@@ -4009,6 +4089,36 @@
       "text": "抱頭鼠竄",
       "approved": true,
       "reason": "使用者 2026-12-10 確認構圖，具象第 7 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "186",
+      "text": "世外桃源",
+      "approved": true,
+      "reason": "使用者 2026-12-10 確認構圖，具象第 8 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "187",
+      "text": "雀屏中選",
+      "approved": true,
+      "reason": "使用者 2026-12-10 確認構圖，具象第 8 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "188",
+      "text": "露出馬腳",
+      "approved": true,
+      "reason": "使用者 2026-12-10 確認構圖，具象第 8 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "189",
+      "text": "日月如梭",
+      "approved": true,
+      "reason": "使用者 2026-12-10 確認構圖，具象第 8 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "190",
+      "text": "人去樓空",
+      "approved": true,
+      "reason": "使用者 2026-12-10 確認構圖，具象第 8 批（中等級）；圖片來源見 raw-images/log.md"
     }
   ],
   "groupingApproval": "2026-12-06 使用者核可：取消固定關卡順序，改為依難度分數（data/difficulty-scores.json）每次開新一組時抽 10 題（易 4、中 3、難 3），同分隨機，題庫題數取 10 的倍數、多餘的最難題暫不計入。"
