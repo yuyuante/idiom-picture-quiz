@@ -2412,5 +2412,70 @@
       "逃之夭夭"
     ],
     "difficulty": 6.38
+  },
+  {
+    "id": "181",
+    "entryId": "151",
+    "text": "水到渠成",
+    "zhuyin": "ㄕㄨㄟˇ　ㄉㄠˋ　ㄑㄩˊ　ㄔㄥˊ",
+    "definition": "水流過處自然成渠。比喻事情自然發展，結果自成。※＃語或出宋．蘇軾〈答秦太虛書〉其四。後亦用「水到渠成」比喻事情條件完備則自然成功，不須強求。\r\n△「水到魚行」、「瓜熟蒂落」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=151",
+    "image": "images/181.webp",
+    "accepted": [
+      "水到渠成"
+    ],
+    "difficulty": 7.57
+  },
+  {
+    "id": "182",
+    "entryId": "827",
+    "text": "引狼入室",
+    "zhuyin": "ㄧㄣˇ　ㄌㄤˊ　ㄖㄨˋ　ㄕˋ",
+    "definition": "把壞人或敵人引到家中。比喻自招其禍。※＃語或本元．賈仲名《對玉梳》第二折。\r\r\n△「開門揖盜」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=827",
+    "image": "images/182.webp",
+    "accepted": [
+      "引狼入室"
+    ],
+    "difficulty": 7.31
+  },
+  {
+    "id": "183",
+    "entryId": "1294",
+    "text": "調虎離山",
+    "zhuyin": "ㄉㄧㄠˋ　ㄏㄨˇ　ㄌㄧˊ　ㄕㄢ",
+    "definition": "引誘老虎離開牠盤踞的山頭。比喻用計誘使對方離開他的據點，以便趁機行事，達成目的。※語或出《西遊記》第五三回。\r\n△「賺虎離窩」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1294",
+    "image": "images/183.webp",
+    "accepted": [
+      "調虎離山"
+    ],
+    "difficulty": 9.42
+  },
+  {
+    "id": "184",
+    "entryId": "144",
+    "text": "噤若寒蟬",
+    "zhuyin": "ㄐㄧㄣˋ　ㄖㄨㄛˋ　ㄏㄢˊ　ㄔㄢˊ",
+    "definition": "噤，閉口不作聲。「噤若寒蟬」指像寒冷季節時的蟬，一聲不響。比喻不敢說話。語本《後漢書．卷六七．黨錮列傳．杜密》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=144",
+    "image": "images/184.webp",
+    "accepted": [
+      "噤若寒蟬"
+    ],
+    "difficulty": 14.37
+  },
+  {
+    "id": "185",
+    "entryId": "499",
+    "text": "抱頭鼠竄",
+    "zhuyin": "ㄅㄠˋ　ㄊㄡˊ　ㄕㄨˇ　ㄘㄨㄢˋ",
+    "definition": "抱著腦袋，像老鼠似地亂竄。形容倉皇逃跑的狼狽樣子。語本《漢書．卷四五．蒯伍江息夫傳．蒯通》。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=499",
+    "image": "images/185.webp",
+    "accepted": [
+      "抱頭鼠竄"
+    ],
+    "difficulty": 5.31
   }
 ]

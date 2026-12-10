@@ -19,9 +19,9 @@ let source: SourceIdiom[];
 beforeAll(() => { source = readSourceIdioms(); }, 30_000);
 
 describe('正式題庫', () => {
-  it('手寫異體字表涵蓋 180 題的 720 個答案字及保留的舊題回歸用字', () => {
+  it('手寫異體字表涵蓋 185 題的 740 個答案字及保留的舊題回歸用字', () => {
     const answer = idioms.flatMap(idiom => [...idiom.text]);
-    expect(answer).toHaveLength(720);
+    expect(answer).toHaveLength(740);
     expect(Object.keys(variantChars).sort()).toEqual([...new Set([...answer, ...baseline.idioms.flatMap(item => [...item.text])])].sort());
     for (const [char, variants] of Object.entries(variantChars)) {
       expect(new Set(variants).size).toBe(variants.length);
@@ -109,17 +109,17 @@ describe('正式題庫', () => {
     expect(tiles.find(tile => tile.char === '斧')?.isAnswer).toBe(false);
   });
 
-  it('180 題編號連續，詞目與正文 ID 唯一，180 筆現行紀錄、22 筆授權替換及 130 筆新增齊全', () => {
-    expect(idioms).toHaveLength(180);
-    expect(idioms.map(item => item.id).sort((a, b) => Number(a) - Number(b))).toEqual(Array.from({ length: 180 }, (_, index) => String(index + 1).padStart(2, '0')));
+  it('185 題編號連續，詞目與正文 ID 唯一，185 筆現行紀錄、22 筆授權替換及 135 筆新增齊全', () => {
+    expect(idioms).toHaveLength(185);
+    expect(idioms.map(item => item.id).sort((a, b) => Number(a) - Number(b))).toEqual(Array.from({ length: 185 }, (_, index) => String(index + 1).padStart(2, '0')));
     expect(candidates.groupingApproval).toBeTruthy();
     expect(candidates).not.toHaveProperty('levelOrder');
     expect(idioms.map(item => item.id)).toEqual(candidates.selected.map(item => item.id));
     expect(idioms.every(item => !('level' in item))).toBe(true);
-    expect(new Set(idioms.map(item => item.text)).size).toBe(180);
-    expect(new Set(idioms.map(item => item.entryId)).size).toBe(180);
-    expect(candidates.candidates).toHaveLength(180);
-    expect(candidates.additions.map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉', '水落石出', '閉門造車', '過河拆橋', '開門見山', '杯盤狼藉', '呆若木雞', '斬草除根', '木已成舟', '漏網之魚', '疊床架屋', '勢如破竹', '入木三分', '門可羅雀', '歧路亡羊', '愛屋及烏', '自投羅網', '一葉知秋', '同舟共濟', '縱虎歸山', '口若懸河', '投筆從戎', '門庭若市', '空中樓閣', '蜀犬吠日', '安步當車', '飲水思源', '瓜熟蒂落', '沐猴而冠', '勞燕分飛', '害群之馬', '殃及池魚', '長袖善舞', '隔岸觀火', '同床異夢', '一盤散沙', '獨木難支', '粗茶淡飯', '細水長流', '雨後春筍', '枯木逢春', '網開一面', '如坐針氈', '碩果僅存', '臨淵羨魚', '力透紙背', '弱不禁風', '月下老人', '學富五車', '快馬加鞭', '衣錦還鄉', '金城湯池', '守株待兔', '亡羊補牢', '狐假虎威', '鶴立雞群', '刻舟求劍', '望梅止渴', '水滴石穿', '錦上添花', '打草驚蛇', '杯弓蛇影', '走馬看花', '老馬識途', '南轅北轍', '塞翁失馬', '螳臂當車', '狗尾續貂', '破釜沉舟', '臥薪嘗膽', '完璧歸趙', '買櫝還珠', '緣木求魚', '班門弄斧', '雞鳴狗盜', '車水馬龍', '偃旗息鼓', '乘風破浪', '拋磚引玉', '瓜田李下', '吳牛喘月', '袖手旁觀', '披星戴月', '海市蜃樓', '投桃報李', '高山流水', '懸崖勒馬', '狡兔三窟', '金蟬脫殼', '拖泥帶水', '劍拔弩張', '移花接木', '老蚌生珠', '羊質虎皮', '葉落歸根', '牛刀小試', '蛛絲馬跡', '盤根錯節', '馬耳東風', '出水芙蓉', '李代桃僵', '得魚忘筌', '結草銜環', '牝雞司晨', '鳥語花香', '一帆風順', '暮鼓晨鐘', '柳暗花明', '虎視眈眈', '人山人海', '威風凜凜', '蒸蒸日上', '搖搖欲墜', '栩栩如生', '百發百中', '面面相覷', '欣欣向榮', '非驢非馬', '戰戰兢兢', '亭亭玉立', '竊竊私語', '大腹便便', '步步為營', '屋下架屋', '井井有條', '風塵僕僕', '衣冠楚楚', '逃之夭夭']);
+    expect(new Set(idioms.map(item => item.text)).size).toBe(185);
+    expect(new Set(idioms.map(item => item.entryId)).size).toBe(185);
+    expect(candidates.candidates).toHaveLength(185);
+    expect(candidates.additions.map(item => item.text)).toEqual(['破鏡重圓', '因噎廢食', '一丘之貉', '水落石出', '閉門造車', '過河拆橋', '開門見山', '杯盤狼藉', '呆若木雞', '斬草除根', '木已成舟', '漏網之魚', '疊床架屋', '勢如破竹', '入木三分', '門可羅雀', '歧路亡羊', '愛屋及烏', '自投羅網', '一葉知秋', '同舟共濟', '縱虎歸山', '口若懸河', '投筆從戎', '門庭若市', '空中樓閣', '蜀犬吠日', '安步當車', '飲水思源', '瓜熟蒂落', '沐猴而冠', '勞燕分飛', '害群之馬', '殃及池魚', '長袖善舞', '隔岸觀火', '同床異夢', '一盤散沙', '獨木難支', '粗茶淡飯', '細水長流', '雨後春筍', '枯木逢春', '網開一面', '如坐針氈', '碩果僅存', '臨淵羨魚', '力透紙背', '弱不禁風', '月下老人', '學富五車', '快馬加鞭', '衣錦還鄉', '金城湯池', '守株待兔', '亡羊補牢', '狐假虎威', '鶴立雞群', '刻舟求劍', '望梅止渴', '水滴石穿', '錦上添花', '打草驚蛇', '杯弓蛇影', '走馬看花', '老馬識途', '南轅北轍', '塞翁失馬', '螳臂當車', '狗尾續貂', '破釜沉舟', '臥薪嘗膽', '完璧歸趙', '買櫝還珠', '緣木求魚', '班門弄斧', '雞鳴狗盜', '車水馬龍', '偃旗息鼓', '乘風破浪', '拋磚引玉', '瓜田李下', '吳牛喘月', '袖手旁觀', '披星戴月', '海市蜃樓', '投桃報李', '高山流水', '懸崖勒馬', '狡兔三窟', '金蟬脫殼', '拖泥帶水', '劍拔弩張', '移花接木', '老蚌生珠', '羊質虎皮', '葉落歸根', '牛刀小試', '蛛絲馬跡', '盤根錯節', '馬耳東風', '出水芙蓉', '李代桃僵', '得魚忘筌', '結草銜環', '牝雞司晨', '鳥語花香', '一帆風順', '暮鼓晨鐘', '柳暗花明', '虎視眈眈', '人山人海', '威風凜凜', '蒸蒸日上', '搖搖欲墜', '栩栩如生', '百發百中', '面面相覷', '欣欣向榮', '非驢非馬', '戰戰兢兢', '亭亭玉立', '竊竊私語', '大腹便便', '步步為營', '屋下架屋', '井井有條', '風塵僕僕', '衣冠楚楚', '逃之夭夭', '水到渠成', '引狼入室', '調虎離山', '噤若寒蟬', '抱頭鼠竄']);
     expect(candidates.additions.every(item => item.approved)).toBe(true);
     expect(candidates.replacements).toHaveLength(22);
     expect(candidates.replacements.every(item => item.approved)).toBe(true);
@@ -192,8 +192,8 @@ describe('正式題庫', () => {
     expect(Math.max(...counts.values())).toBeLessThanOrEqual(5);
   });
 
-  it('每題難度分數等於評分表加生僻字數與釋義長度的公式值，且 180 題都有評分', () => {
-    expect(Object.keys(difficultyScores)).toHaveLength(180);
+  it('每題難度分數等於評分表加生僻字數與釋義長度的公式值，且 185 題都有評分', () => {
+    expect(Object.keys(difficultyScores)).toHaveLength(185);
     for (const idiom of idioms) {
       const s = difficultyScores[idiom.id as keyof typeof difficultyScores];
       expect(s.text).toBe(idiom.text);

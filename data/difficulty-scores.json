@@ -1196,6 +1196,41 @@
     "trap": 2,
     "allusion": 0
   },
+  "181": {
+    "text": "水到渠成",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 0
+  },
+  "182": {
+    "text": "引狼入室",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 0
+  },
+  "183": {
+    "text": "調虎離山",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 2,
+    "allusion": 1
+  },
+  "184": {
+    "text": "噤若寒蟬",
+    "usage": 2,
+    "clarity": 1,
+    "trap": 1,
+    "allusion": 1
+  },
+  "185": {
+    "text": "抱頭鼠竄",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 0,
+    "allusion": 0
+  },
   "01": {
     "text": "畫蛇添足",
     "usage": 3,

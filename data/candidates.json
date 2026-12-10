@@ -2058,6 +2058,61 @@
       "sourceRow": 898,
       "sourceCategory": "主條成語",
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%80%83%E4%B9%8B%E5%A4%AD%E5%A4%AD&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 180,
+      "text": "水到渠成",
+      "isMainText": true,
+      "entryId": "151",
+      "sourceNumber": "151",
+      "sourceRow": 152,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%B0%B4%E5%88%B0%E6%B8%A0%E6%88%90&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 181,
+      "text": "引狼入室",
+      "isMainText": true,
+      "entryId": "827",
+      "sourceNumber": "827",
+      "sourceRow": 828,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%BC%95%E7%8B%BC%E5%85%A5%E5%AE%A4&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 182,
+      "text": "調虎離山",
+      "isMainText": true,
+      "entryId": "1294",
+      "sourceNumber": "1294",
+      "sourceRow": 1295,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%AA%BF%E8%99%8E%E9%9B%A2%E5%B1%B1&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 183,
+      "text": "噤若寒蟬",
+      "isMainText": true,
+      "entryId": "144",
+      "sourceNumber": "144",
+      "sourceRow": 145,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%99%A4%E8%8B%A5%E5%AF%92%E8%9F%AC&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 184,
+      "text": "抱頭鼠竄",
+      "isMainText": true,
+      "entryId": "499",
+      "sourceNumber": "499",
+      "sourceRow": 500,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%8A%B1%E9%A0%AD%E9%BC%A0%E7%AB%84&qTp=1"
     }
   ],
   "replacements": [
@@ -3116,6 +3171,31 @@
       "id": "180",
       "text": "逃之夭夭",
       "entryId": "897"
+    },
+    {
+      "id": "181",
+      "text": "水到渠成",
+      "entryId": "151"
+    },
+    {
+      "id": "182",
+      "text": "引狼入室",
+      "entryId": "827"
+    },
+    {
+      "id": "183",
+      "text": "調虎離山",
+      "entryId": "1294"
+    },
+    {
+      "id": "184",
+      "text": "噤若寒蟬",
+      "entryId": "144"
+    },
+    {
+      "id": "185",
+      "text": "抱頭鼠竄",
+      "entryId": "499"
     }
   ],
   "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變",
@@ -3899,6 +3979,36 @@
       "text": "逃之夭夭",
       "approved": true,
       "reason": "使用者 2026-12-09 確認構圖，重複字成語第 2 批（具象第 6 批）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "181",
+      "text": "水到渠成",
+      "approved": true,
+      "reason": "使用者 2026-12-10 確認構圖，具象第 7 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "182",
+      "text": "引狼入室",
+      "approved": true,
+      "reason": "使用者 2026-12-10 確認構圖，具象第 7 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "183",
+      "text": "調虎離山",
+      "approved": true,
+      "reason": "使用者 2026-12-10 確認構圖，具象第 7 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "184",
+      "text": "噤若寒蟬",
+      "approved": true,
+      "reason": "使用者 2026-12-10 確認構圖，具象第 7 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "185",
+      "text": "抱頭鼠竄",
+      "approved": true,
+      "reason": "使用者 2026-12-10 確認構圖，具象第 7 批（中等級）；圖片來源見 raw-images/log.md"
     }
   ],
   "groupingApproval": "2026-12-06 使用者核可：取消固定關卡順序，改為依難度分數（data/difficulty-scores.json）每次開新一組時抽 10 題（易 4、中 3、難 3），同分隨機，題庫題數取 10 的倍數、多餘的最難題暫不計入。"

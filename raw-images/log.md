@@ -545,3 +545,32 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 - 174b：紅袍包住肚子，輪廓比 a 的裸腹乾淨。177b：書架各層排列更整齊對稱。180b：捕快氣喘與小偷遠去的距離較清楚。
 - 其餘各題 a、b 差異小，取主體與關鍵線索較清楚者。
 - 狀態：使用者授權整個階段做完，待複核。
+
+## 181 至 185 生圖（2026-12-10，具象第 7 批）
+
+製作方工具：Claude Code（提示詞）；生圖方工具：Codex（內建 image_generation）；審查方工具：待審查。提示詞版本：v1，逐字使用 prompts/image-prompts.md 第 14 階段新增段落。
+
+| 檔名 | 原始路徑 | 提示詞版本 | 產生時間（UTC，工具回傳後記錄） | 結果 |
+|---|---|---|---|---|
+| 181-a.png | C:\Users\user\.codex\generated_images\01a26039-7c0a-7060-9149-ebb02b0d22a4\exec-644a7091-a416-4761-bf31-0c02228c1955.png | v1 | 2026-12-10T13:53:25.0480941Z | 成功 |
+| 181-b.png | C:\Users\user\.codex\generated_images\01a26039-7c0a-7060-9149-ebb02b0d22a4\exec-72fdc58c-276b-4af9-b580-673c6fba6e25.png | v1 | 2026-12-10T13:54:14.3777823Z | 成功 |
+| 182-a.png | C:\Users\user\.codex\generated_images\01a26039-7c0a-7060-9149-ebb02b0d22a4\exec-e490d9b9-5f1f-4768-bd4b-a40d3c9e0ee4.png | v1 | 2026-12-10T13:55:07.9389233Z | 成功 |
+| 182-b.png | C:\Users\user\.codex\generated_images\01a26039-7c0a-7060-9149-ebb02b0d22a4\exec-6c7f5f14-6a12-4385-8e76-441b8a047c97.png | v1 | 2026-12-10T13:56:00.0337156Z | 成功 |
+| 183-a.png | C:\Users\user\.codex\generated_images\01a26039-7c0a-7060-9149-ebb02b0d22a4\exec-ebbf20b4-c454-4dfd-9023-a06447f0e39f.png | v1 | 2026-12-10T13:56:50.0013905Z | 成功 |
+| 183-b.png | C:\Users\user\.codex\generated_images\01a26039-7c0a-7060-9149-ebb02b0d22a4\exec-6020fff6-46ab-452c-a9e8-90c2be10ceda.png | v1 | 2026-12-10T13:57:40.3900697Z | 成功 |
+| 184-a.png | C:\Users\user\.codex\generated_images\01a26039-7c0a-7060-9149-ebb02b0d22a4\exec-2361fc90-caf2-4d03-81dc-59267d7a5e17.png | v1 | 2026-12-10T13:58:31.1810374Z | 成功 |
+| 184-b.png | C:\Users\user\.codex\generated_images\01a26039-7c0a-7060-9149-ebb02b0d22a4\exec-b1dd6642-142e-48d0-8508-2bf97e205197.png | v1 | 2026-12-10T13:59:21.6787965Z | 成功 |
+| 185-a.png | C:\Users\user\.codex\generated_images\01a26039-7c0a-7060-9149-ebb02b0d22a4\exec-b9097f7e-c714-4d7f-9a2a-0d82d636e0e6.png | v1 | 2026-12-10T14:00:03.7878980Z | 成功 |
+| 185-b.png | C:\Users\user\.codex\generated_images\01a26039-7c0a-7060-9149-ebb02b0d22a4\exec-7c865aa1-1980-483e-8ca8-dc03de036409.png | v1 | 2026-12-10T14:00:51.2436366Z | 成功 |
+
+- 本批成功 10 張，失敗 0 張，重試 0 次；未遇 HTTP 429、額度不足或生圖拒絕。
+- 存檔核對：10 張 PNG 檔頭與來源／副本 SHA256 全數相符，10 筆日誌齊全；PowerShell 核對指令退出碼 0。
+- 狀態：待審查與使用者挑圖；未修改 selection.json、未轉檔。
+
+## 181 至 185 選圖（2026-12-10，具象第 7 批）
+
+選圖由 Claude 逐題比對 a、b：181a、182a、183b、184a、185b。標準：題意主體明顯、縮成 512 見方後仍可辨識、無文字符號。
+- 181a：稻田水渠與流水較清楚，農夫表情自然；b 的田區雜亂。182a：狼進門與屋內熟睡孩子同時入鏡，b 的狼被門遮住較多。
+- 183b：左格人物完整入鏡，肉塊與老虎下山路線較清楚；a 左格人物被裁切。184a：人數較少，蟬與眾人噤聲的對比較清楚；b 人群太密。
+- 185b：老鼠也露出驚慌表情，人鼠同向逃竄更明確；a 老鼠無表情，辨識度略低。
+- 狀態：使用者授權整個階段做完，待複核。
