@@ -4,7 +4,7 @@
 
 ## 現狀
 
-- 第 14 階段（具象第 7 批，181 至 185）實作完成，待複核：題庫 185 題。npm test 879 項、build、e2e 36 項全過。見 reviews/stage-14-implementation.md。
+- 第 14 階段（具象第 7 批，181 至 185）實作完成並複核通過：Antigravity 第 1 輪第 1 類 0 項（reviews/stage-14-review-agy-1.md），題庫 185 題。npm test 879 項、build、e2e 36 項全過。見 reviews/stage-14-implementation.md。
 
 - 題庫 185 題（161 至 170 重複字第 1 批，171 至 180 第 2 批，181 至 185 具象第 7 批），可用 180 題，18 組。難度最高的 5 題暫不計入（145老蚌生珠14.47、18按圖索驥14.52、13濫竽充數14.78、153李代桃僵15.29、44圖窮匕見16.61），湊滿 10 的倍數才計入。
 - 第 13 階段完成並複核通過：選圖、轉檔、入庫、字表、測試皆已更新。npm test 859 項、npm run build、npm run test:e2e 36 項全過。Copilot（mai-code-2-flash）複核 2 輪，第 1 類 0 項。
@@ -13,10 +13,11 @@
 
 ## 未完成
 
-- 第 14 階段：Antigravity 複核（第 1 類須為 0 項）後提交並推送。
-- 下一階段內容待使用者指示。可從具象候選「中」等級 60 題（見 data/concrete-review.md 第 2 批）挑選，或決定 6 題風格重生（15、19、34、36、40、48）與 46 的 b 圖。（輪替紀錄上次審查方為 Copilot。順序下一個是 Claude Code，為製作方須排除，再下一個 Codex 為生圖方須排除，所以下一個新變更取 Antigravity。）
+- 下一階段內容待使用者指示。可從具象候選「中」等級 60 題（見 data/concrete-review.md 第 2 批）挑選，或決定 6 題風格重生（15、19、34、36、40、48）與 46 的 b 圖。（輪替紀錄上次審查方為 Antigravity，順序下一個是 Copilot。）
 
 ## 更新紀錄
+
+- 2026-12-10：第 14 階段（181 至 185）完成：Codex 生圖 10 張，Claude Code 選圖、轉檔、入庫與驗證（npm test 879 項、build、e2e 36 項），Antigravity 複核 1 輪第 1 類 0 項。第 3 類既有問題 1 項：STATUS.md 第 13 階段紀錄的「規則文件」宜改「規則檔案」，待使用者同意。
 
 - 2026-12-10：Codex 依 reviews/stage-14-imagegen-task.md，逐字使用 prompts/image-prompts.md 第 14 階段 v1 英文提示詞，生成 181 至 185 共 10 張候選圖；成功 10 張、失敗 0 張、重試 0 次。raw-images/log.md 新增 10 筆原始路徑、版本與 UTC 時間。PNG 檔頭、來源／副本 SHA256 與日誌筆數核對通過（PowerShell，退出碼 0）。git pull 首次因沙箱權限失敗，權限審核後重試成功（Already up to date，退出碼 0）；讀取任務規格後未再執行 Git 指令。狀態：待審查與挑圖。
 
