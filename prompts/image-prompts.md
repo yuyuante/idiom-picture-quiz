@@ -1525,3 +1525,47 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese hat blown by the wind far up above the highest layers of clouds in the sky, with a tiny person far below on the ground looking up with open arms. The hat floating high above the clouds, very far from the person, must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+第 17 階段新增（具象第 10 批，2026-12-11 使用者核可構圖，由 Claude 擬定）
+
+狀態：構圖使用者 2026-12-11 已確認。題號 196 至 200，皆為成語典主條成語，不在題庫內。
+
+### 196 望風披靡
+
+構圖說明：單格。強風吹過草原，整片草齊向一側倒伏，遠處樹木也向同一方向傾斜，沒有人物。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wide grassland swept by a strong wind, with the whole field of grass bent flat in one direction and distant trees leaning the same way, with curved wind streaks in the air. The entire field of grass lying flat under the wind must be the focus. No people. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 197 一衣帶水
+
+構圖說明：單格。一條細窄河流像衣帶橫過畫面，兩岸各站一名古裝人物，隔河相望招手。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A very narrow river winding across the picture like a thin sash or belt, with a green bank on each side, and one ancient Chinese person standing on each bank facing each other across the water and waving. The narrow river shaped like a ribbon belt between the two people must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 198 針鋒相對
+
+構圖說明：單格。兩根粗大的縫衣針從左右兩側針尖對針尖頂在畫面中央，一根穿紅線，一根穿藍線。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Two large sewing needles coming from the left and right sides of the picture, meeting tip to tip exactly at the center, one threaded with red thread and the other with blue thread. The two needle tips pointing directly at each other must be the focus. No people. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 199 馬首是瞻
+
+構圖說明：單格。一排古代士兵站在一匹馬前，全部抬頭望向馬頭，馬頭在畫面中央，不畫衝突。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A row of ancient Chinese soldiers standing in a line in front of a large horse, all of them looking up and gazing at the horse head, which is at the center of the picture. The soldiers all looking toward the horse head must be the focus. No fighting, no blood, no injury. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 200 風燭殘年
+
+構圖說明：單格。老人坐在窗邊桌前，桌上蠟燭的火焰被風吹得歪斜將熄，窗簾被風吹動。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An elderly ancient Chinese person with white hair sitting at a small table beside an open window, with a single large candle on the table whose flame is bent sideways by the wind and almost going out, and a curtain blowing. The large flickering candle flame must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.

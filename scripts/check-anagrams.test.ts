@@ -29,10 +29,10 @@ describe('同字異序判定（2026-12-06 起改為接受，不再排除）', ()
 const hasRaw = existsSync('data/raw/dict_idioms_2020_20260929.xlsx');
 if (!hasRaw) console.warn('略過原始資料同字異序檢查：data/raw XLSX 不存在，未驗證，不能視為通過。');
 describe.skipIf(!hasRaw)('原始成語典全表比對（缺原檔時明確略過）', () => {
-  it('195 題的可接受說法含主條與全表（含非主條）的所有同字異序詞目，且能辨識水滴石穿的另兩種說法', () => {
+  it('200 題的可接受說法含主條與全表（含非主條）的所有同字異序詞目，且能辨識水滴石穿的另兩種說法', () => {
     const source = readSourceIdioms();
     expect(source).toHaveLength(5489);
-    expect(idioms).toHaveLength(195);
+    expect(idioms).toHaveLength(200);
     for (const idiom of idioms) {
       expect(idiom.accepted[0], idiom.text).toBe(idiom.text);
       const found = findAnagrams([idiom], source).map(match => match.alternative);

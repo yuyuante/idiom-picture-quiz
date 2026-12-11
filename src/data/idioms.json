@@ -2607,5 +2607,70 @@
       "九霄雲外"
     ],
     "difficulty": 6.31
+  },
+  {
+    "id": "196",
+    "entryId": "919",
+    "text": "望風披靡",
+    "zhuyin": "ㄨㄤˋ　ㄈㄥ　ㄆㄧ　ㄇㄧˇ",
+    "definition": "草木迎風傾伏倒。語本漢．司馬相如〈上林賦〉。後用「望風披靡」形容為強大的氣勢所壓倒。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=919",
+    "image": "images/196.webp",
+    "accepted": [
+      "望風披靡"
+    ],
+    "difficulty": 10.28
+  },
+  {
+    "id": "197",
+    "entryId": "663",
+    "text": "一衣帶水",
+    "zhuyin": "ㄧ　ㄧ　ㄉㄞˋ　ㄕㄨㄟˇ　（變）　ㄧˋ　ㄧ　ㄉㄞˋ　ㄕㄨㄟˇ",
+    "definition": "形容江流狹窄有如一條衣帶。語出《南史．卷一〇．陳本紀下》。後亦泛指江河阻隔不足以限制交往。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=663",
+    "image": "images/197.webp",
+    "accepted": [
+      "一衣帶水"
+    ],
+    "difficulty": 7.3
+  },
+  {
+    "id": "198",
+    "entryId": "1124",
+    "text": "針鋒相對",
+    "zhuyin": "ㄓㄣ　ㄈㄥ　ㄒㄧㄤ　ㄉㄨㄟˋ",
+    "definition": "「針鋒相對」，典源作「針鋒相投」，原指雙方言語投合，如針與鋒同為尖銳而相對應。語本《景德傳燈錄．卷二五．天臺山德韶國師》。後來轉換成「針鋒相對」，比喻相互對立，不相上下。\r\n△「短兵相接」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1124",
+    "image": "images/198.webp",
+    "accepted": [
+      "針鋒相對"
+    ],
+    "difficulty": 7.63
+  },
+  {
+    "id": "199",
+    "entryId": "714",
+    "text": "馬首是瞻",
+    "zhuyin": "ㄇㄚˇ　ㄕㄡˇ　ㄕˋ　ㄓㄢ",
+    "definition": "瞻，看。「馬首是瞻」指士兵依據主將的馬頭來決定前進的方向，比喻服從指揮或跟隨他人進退。語出《左傳．襄公十四年》。\r\n△「塞井夷灶」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=714",
+    "image": "images/199.webp",
+    "accepted": [
+      "馬首是瞻"
+    ],
+    "difficulty": 11.43
+  },
+  {
+    "id": "200",
+    "entryId": "1201",
+    "text": "風燭殘年",
+    "zhuyin": "ㄈㄥ　ㄓㄨˊ　ㄘㄢˊ　ㄋㄧㄢˊ",
+    "definition": "「風燭」，燈燭在風中搖曳，明暗不定，也極易滅熄。比喻人生命可危。語本古辭〈怨詩行〉。「殘年」，暮年。語出《列子．湯問》。「風燭殘年」形容人身體孱弱，不久於世的晚年。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1201",
+    "image": "images/200.webp",
+    "accepted": [
+      "風燭殘年"
+    ],
+    "difficulty": 8.55
   }
 ]

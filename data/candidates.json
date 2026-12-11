@@ -2223,6 +2223,61 @@
       "sourceRow": 976,
       "sourceCategory": "主條成語",
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B9%9D%E9%9C%84%E9%9B%B2%E5%A4%96&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 195,
+      "text": "望風披靡",
+      "isMainText": true,
+      "entryId": "919",
+      "sourceNumber": "919",
+      "sourceRow": 920,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%9C%9B%E9%A2%A8%E6%8A%AB%E9%9D%A1&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 196,
+      "text": "一衣帶水",
+      "isMainText": true,
+      "entryId": "663",
+      "sourceNumber": "663",
+      "sourceRow": 664,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B8%80%E8%A1%A3%E5%B8%B6%E6%B0%B4&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 197,
+      "text": "針鋒相對",
+      "isMainText": true,
+      "entryId": "1124",
+      "sourceNumber": "1124",
+      "sourceRow": 1125,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%87%9D%E9%8B%92%E7%9B%B8%E5%B0%8D&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 198,
+      "text": "馬首是瞻",
+      "isMainText": true,
+      "entryId": "714",
+      "sourceNumber": "714",
+      "sourceRow": 715,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%A6%AC%E9%A6%96%E6%98%AF%E7%9E%BB&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 199,
+      "text": "風燭殘年",
+      "isMainText": true,
+      "entryId": "1201",
+      "sourceNumber": "1201",
+      "sourceRow": 1202,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E9%A2%A8%E7%87%AD%E6%AE%98%E5%B9%B4&qTp=1"
     }
   ],
   "replacements": [
@@ -3356,6 +3411,31 @@
       "id": "195",
       "text": "九霄雲外",
       "entryId": "975"
+    },
+    {
+      "id": "196",
+      "text": "望風披靡",
+      "entryId": "919"
+    },
+    {
+      "id": "197",
+      "text": "一衣帶水",
+      "entryId": "663"
+    },
+    {
+      "id": "198",
+      "text": "針鋒相對",
+      "entryId": "1124"
+    },
+    {
+      "id": "199",
+      "text": "馬首是瞻",
+      "entryId": "714"
+    },
+    {
+      "id": "200",
+      "text": "風燭殘年",
+      "entryId": "1201"
     }
   ],
   "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變",
@@ -4229,6 +4309,36 @@
       "text": "九霄雲外",
       "approved": true,
       "reason": "使用者 2026-12-11 確認構圖，具象第 9 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "196",
+      "text": "望風披靡",
+      "approved": true,
+      "reason": "使用者 2026-12-11 確認構圖，具象第 10 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "197",
+      "text": "一衣帶水",
+      "approved": true,
+      "reason": "使用者 2026-12-11 確認構圖，具象第 10 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "198",
+      "text": "針鋒相對",
+      "approved": true,
+      "reason": "使用者 2026-12-11 確認構圖，具象第 10 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "199",
+      "text": "馬首是瞻",
+      "approved": true,
+      "reason": "使用者 2026-12-11 確認構圖，具象第 10 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "200",
+      "text": "風燭殘年",
+      "approved": true,
+      "reason": "使用者 2026-12-11 確認構圖，具象第 10 批（中等級）；圖片來源見 raw-images/log.md"
     }
   ],
   "groupingApproval": "2026-12-06 使用者核可：取消固定關卡順序，改為依難度分數（data/difficulty-scores.json）每次開新一組時抽 10 題（易 4、中 3、難 3），同分隨機，題庫題數取 10 的倍數、多餘的最難題暫不計入。"

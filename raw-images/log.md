@@ -633,3 +633,32 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 - 195a：帽子在雲層上方，下方崖邊小人仰望，距離感明確；b 的帽子較小、村落雜訊多。
 - 193 為 2 格構圖，縮成 512 見方後兩格皆可辨識。
 - 狀態：待複核。
+
+## 196 至 200 生圖（2026-12-11，具象第 10 批）
+
+製作方工具：Claude Code（提示詞）；生圖方工具：Codex（內建 image_generation）；審查方工具：待審查。提示詞版本：v1，逐字使用 prompts/image-prompts.md 第 17 階段新增段落。
+
+| 檔名 | 原始路徑 | 提示詞版本 | 產生時間（UTC，工具回傳後記錄） | 結果 |
+|---|---|---|---|---|
+| 196-a.png | C:\Users\user\.codex\generated_images\01a2654c-da53-7e02-8387-eccfa4d2faec\exec-6760aac7-d14b-4546-96d0-6167114708ed.png | v1 | 2026-12-11T13:32:24.6939157Z | 成功 |
+| 196-b.png | C:\Users\user\.codex\generated_images\01a2654c-da53-7e02-8387-eccfa4d2faec\exec-bf8bf03a-9ded-44a0-8939-46b70719142a.png | v1 | 2026-12-11T13:33:12.0699481Z | 成功 |
+| 197-a.png | C:\Users\user\.codex\generated_images\01a2654c-da53-7e02-8387-eccfa4d2faec\exec-c202a38d-ad9c-42b4-84b9-9870703f9a14.png | v1 | 2026-12-11T13:34:00.6287605Z | 成功 |
+| 197-b.png | C:\Users\user\.codex\generated_images\01a2654c-da53-7e02-8387-eccfa4d2faec\exec-41e971ee-e088-4825-8873-f3c498432766.png | v1 | 2026-12-11T13:34:55.3894966Z | 成功 |
+| 198-a.png | C:\Users\user\.codex\generated_images\01a2654c-da53-7e02-8387-eccfa4d2faec\exec-6052eb57-7484-4a60-88ce-94d51a389745.png | v1 | 2026-12-11T13:35:28.8904795Z | 成功 |
+| 198-b.png | C:\Users\user\.codex\generated_images\01a2654c-da53-7e02-8387-eccfa4d2faec\exec-f2bcf930-0484-4087-9baf-603f85f85dbc.png | v1 | 2026-12-11T13:36:10.0691117Z | 成功 |
+| 199-a.png | C:\Users\user\.codex\generated_images\01a2654c-da53-7e02-8387-eccfa4d2faec\exec-5d322808-fc0a-42f7-b506-42466a5fffc0.png | v1 | 2026-12-11T13:36:54.5066076Z | 成功 |
+| 199-b.png | C:\Users\user\.codex\generated_images\01a2654c-da53-7e02-8387-eccfa4d2faec\exec-12297546-18e4-43db-9fbf-99884776ca18.png | v1 | 2026-12-11T13:37:42.9380897Z | 成功 |
+| 200-a.png | C:\Users\user\.codex\generated_images\01a2654c-da53-7e02-8387-eccfa4d2faec\exec-97a8fcc8-29bd-4fc2-9671-76aa6585aa7b.png | v1 | 2026-12-11T13:38:22.4173320Z | 成功 |
+| 200-b.png | C:\Users\user\.codex\generated_images\01a2654c-da53-7e02-8387-eccfa4d2faec\exec-60ffcff7-be57-4bf5-bc07-a644793fb344.png | v1 | 2026-12-11T13:39:12.5424635Z | 成功 |
+
+- 本批成功 10 張，失敗 0 張，重試 0 次；未遇 HTTP 429、額度不足或生圖拒絕。
+- 存檔核對：10 張 PNG 檔頭與來源／副本 SHA256 全數相符，10 筆日誌齊全；PowerShell 核對指令退出碼 0。
+- 狀態：待審查與使用者挑圖；未修改 selection.json、未轉檔、未提交或推送。
+
+## 196 至 200 選圖（2026-12-11，具象第 10 批）
+
+選圖由 Claude Code 逐題比對 a、b：196a、197a、198a、199a、200a。標準：題意主體明顯、縮成 512 見方後仍可辨識、無文字符號。
+- 196a：草向同一方向倒伏，遠樹明顯傾斜，風線清楚；b 的樹較遠較小。197a：細河居中分隔兩人，兩人對望招手，構圖平衡；b 的河偏下，留白較多。
+- 198a：兩針尖對頂在中央，紅藍線都穿過針孔；b 的線只掛在針孔外側。199a：馬頭居中，六名士兵全抬頭望馬頭；b 的馬飾較雜。
+- 200a：燭台與火焰大而居中，火焰被風吹斜，窗簾飄動；b 的蠟燭偏小。
+- 狀態：待複核。
