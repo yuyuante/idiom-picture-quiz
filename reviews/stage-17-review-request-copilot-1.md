@@ -7,8 +7,7 @@
 
 ## 範圍
 
-最新提交 HEAD（`git show HEAD --stat`）：題庫由 195 題擴充為 200 題（196 至 200：望風披靡、一衣帶水、針鋒相對、馬首是瞻、風燭殘年）。實作說明見 reviews/stage-17-implementation.md。另含 提交 bba4745（已推送）scripts/check-anagrams.test.ts 逾時上限 30 秒改 60 秒（第 3 類既有問題，使用者已同意，請確認斷言未被弱化）。
-
+最新提交 HEAD（`git show HEAD --stat`）：題庫由 195 題擴充為 200 題（196 至 200：望風披靡、一衣帶水、針鋒相對、馬首是瞻、風燭殘年）。實作說明見 reviews/stage-17-implementation.md。
 ## 複核重點
 
 1. data/candidates.json、src/data/idioms.json 新增 5 題的正文、注音、釋義、entryId、sourceUrl 是否與 data/raw 的成語典資料一致。注意：candidates 的 `order` 比題號小 1 是既有慣例（第 13 階段已說明），不算錯；本批 entryId 與 sourceNumber 皆相同。
