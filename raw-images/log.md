@@ -603,3 +603,33 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 - 188a：四隻馬蹄露出，兩人指向蹄的動作明確；b 的獅毛下襬遮住小腿，馬蹄較不突出。189a：日、月兩個圖案都在拖出的線上，線條完整；b 的線短，日月擠在梭旁。
 - 190b：門窗敞開、屋內空蕩，遠去的人影在街道盡頭，落葉較多；a 的樓下較暗。
 - 狀態：使用者授權整個階段做完，待複核。
+
+## 191 至 195 生圖（2026-12-11，具象第 9 批）
+
+製作方工具：Claude Code（提示詞）；生圖方工具：Codex（內建 image_generation）；審查方工具：待審查。提示詞版本：v1，逐字使用 prompts/image-prompts.md 第 16 階段新增段落。
+
+| 檔名 | 原始路徑 | 提示詞版本 | 產生時間（UTC，工具回傳後記錄） | 結果 |
+|---|---|---|---|---|
+| 191-a.png | C:\Users\user\.codex\generated_images\01a26532-bdcd-7fa0-bb58-932eb0031ef8\exec-fcffe4c0-a279-4014-9d48-6f2fedf1d32a.png | v1 | 2026-12-11T13:04:24.3443563Z | 成功 |
+| 191-b.png | C:\Users\user\.codex\generated_images\01a26532-bdcd-7fa0-bb58-932eb0031ef8\exec-c48f92a0-9298-41e4-b023-77a9452474ca.png | v1 | 2026-12-11T13:05:18.6130113Z | 成功 |
+| 192-a.png | C:\Users\user\.codex\generated_images\01a26532-bdcd-7fa0-bb58-932eb0031ef8\exec-f93a3c1f-59a3-4190-9f7f-132c47c7535d.png | v1 | 2026-12-11T13:05:58.8441581Z | 成功 |
+| 192-b.png | C:\Users\user\.codex\generated_images\01a26532-bdcd-7fa0-bb58-932eb0031ef8\exec-883dcb47-c08a-446c-b1d2-8d715d22980e.png | v1 | 2026-12-11T13:06:38.3560779Z | 成功 |
+| 193-a.png | C:\Users\user\.codex\generated_images\01a26532-bdcd-7fa0-bb58-932eb0031ef8\exec-205f31f3-acb0-4830-b3f1-1fb3cc900683.png | v1 | 2026-12-11T13:07:25.0949829Z | 成功 |
+| 193-b.png | C:\Users\user\.codex\generated_images\01a26532-bdcd-7fa0-bb58-932eb0031ef8\exec-db6b454a-6c60-494d-ae84-497c3db06b84.png | v1 | 2026-12-11T13:08:15.2052199Z | 成功 |
+| 194-a.png | C:\Users\user\.codex\generated_images\01a26532-bdcd-7fa0-bb58-932eb0031ef8\exec-bdbb5784-ffe7-4a4c-981b-1c454adc2b93.png | v1 | 2026-12-11T13:08:55.3315649Z | 成功 |
+| 194-b.png | C:\Users\user\.codex\generated_images\01a26532-bdcd-7fa0-bb58-932eb0031ef8\exec-ca2230e0-5e1f-4528-ac84-df3d58b7b065.png | v1 | 2026-12-11T13:09:31.3001873Z | 成功 |
+| 195-a.png | C:\Users\user\.codex\generated_images\01a26532-bdcd-7fa0-bb58-932eb0031ef8\exec-12887d81-321d-4504-b289-4c1be581b7e8.png | v1 | 2026-12-11T13:10:11.8562952Z | 成功 |
+| 195-b.png | C:\Users\user\.codex\generated_images\01a26532-bdcd-7fa0-bb58-932eb0031ef8\exec-b033fe0b-3167-427a-9830-fc56c955de6f.png | v1 | 2026-12-11T13:11:03.2823828Z | 成功 |
+
+- 本批成功 10 張，失敗 0 張，重試 0 次；未遇 HTTP 429、額度不足或生圖拒絕。
+- 存檔核對：10 張 PNG 檔頭與來源／副本 SHA256 全數相符，10 筆日誌齊全；PowerShell 核對指令退出碼 0。
+- 狀態：待審查與使用者挑圖；未修改 selection.json、未轉檔。
+
+## 191 至 195 選圖（2026-12-11，具象第 9 批）
+
+選圖由 Claude Code 逐題比對 a、b：191b、192a、193b、194a、195a。標準：題意主體明顯、縮成 512 見方後仍可辨識、無文字符號。
+- 191b：巷內人群更密、幾乎無空隙，仰頭表情一致；a 的巷道較寬、人群較疏。192a：背後河面寬闊，列陣士兵與矛盾整齊，無衝突；b 的圓盾與將領較搶眼。
+- 193b：左格珍珠完整，右格行人背簍、驚訝，暗處伸出的手清楚；a 的左格留白過多。194a：人物大笑張臂，胸口花朵完整；b 的花朵蓋住大半身體。
+- 195a：帽子在雲層上方，下方崖邊小人仰望，距離感明確；b 的帽子較小、村落雜訊多。
+- 193 為 2 格構圖，縮成 512 見方後兩格皆可辨識。
+- 狀態：待複核。

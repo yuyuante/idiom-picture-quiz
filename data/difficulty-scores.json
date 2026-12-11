@@ -1266,6 +1266,41 @@
     "trap": 1,
     "allusion": 0
   },
+  "191": {
+    "text": "水泄不通",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
+  "192": {
+    "text": "背水一戰",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 1
+  },
+  "193": {
+    "text": "明珠暗投",
+    "usage": 2,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 1
+  },
+  "194": {
+    "text": "心花怒放",
+    "usage": 3,
+    "clarity": 2,
+    "trap": 1,
+    "allusion": 0
+  },
+  "195": {
+    "text": "九霄雲外",
+    "usage": 3,
+    "clarity": 3,
+    "trap": 1,
+    "allusion": 0
+  },
   "01": {
     "text": "畫蛇添足",
     "usage": 3,

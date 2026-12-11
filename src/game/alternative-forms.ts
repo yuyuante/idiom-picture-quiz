@@ -25,4 +25,6 @@ export const alternativeFormChars: Readonly<Record<string, readonly string[]>> =
   鶴立雞群: ['之'], // 雞群之鶴
   入木三分: ['石'], // 入石三分
   殃及池魚: ['之'], // 魚池之殃
+  細水長流: ['破'], // 長風破浪（新增答案字使字庫洗牌，補排除）
+  鳥語花香: ['鳴'], // 花香鳥鳴（同上）
 };

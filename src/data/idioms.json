@@ -2542,5 +2542,70 @@
       "人去樓空"
     ],
     "difficulty": 5.36
+  },
+  {
+    "id": "191",
+    "entryId": "330",
+    "text": "水泄不通",
+    "zhuyin": "ㄕㄨㄟˇ　ㄒㄧㄝˋ　ㄅㄨˋ　ㄊㄨㄥ",
+    "definition": "一點水也無法泄漏，形容包圍得極為嚴密。※語或本《敦煌變文集新書．卷五．伍子胥變文》。後亦用「水泄不通」形容擁擠不堪。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=330",
+    "image": "images/191.webp",
+    "accepted": [
+      "水泄不通"
+    ],
+    "difficulty": 6.39
+  },
+  {
+    "id": "192",
+    "entryId": "1587",
+    "text": "背水一戰",
+    "zhuyin": "ㄅㄟˋ　ㄕㄨㄟˇ　ㄧ　ㄓㄢˋ　（變）　ㄅㄟˋ　ㄕㄨㄟˇ　ㄧˊ　ㄓㄢˋ",
+    "definition": "「背水一戰」的「背水」，就是背對著河流，毫無退路的意思。「背水一戰」比喻抱著必死的決心，奮戰取勝。※語或本《尉繚子．天官》。\r\n△「孤注一擲」、「破釜沉舟」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1587",
+    "image": "images/192.webp",
+    "accepted": [
+      "背水一戰"
+    ],
+    "difficulty": 8.52
+  },
+  {
+    "id": "193",
+    "entryId": "1610",
+    "text": "明珠暗投",
+    "zhuyin": "ㄇㄧㄥˊ　ㄓㄨ　ㄢˋ　ㄊㄡˊ",
+    "definition": "珍貴的寶珠落入不明價值的人手裡，而得不到賞識或珍愛。比喻懷才不遇，高才屈居下位。＃語本漢．鄒陽〈獄中上書自明〉。後亦用「明珠暗投」比喻好人誤入歧途。\r\n△「明月闇投」",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1610",
+    "image": "images/193.webp",
+    "accepted": [
+      "明珠暗投"
+    ],
+    "difficulty": 10.55
+  },
+  {
+    "id": "194",
+    "entryId": "445",
+    "text": "心花怒放",
+    "zhuyin": "ㄒㄧㄣ　ㄏㄨㄚ　ㄋㄨˋ　ㄈㄤˋ",
+    "definition": "形容心情極其快活。「心花」一詞，※語或本《圓覺經》之「心華發明」。「心華發明」指如花純淨的本心，豁然開朗，發放光明。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=445",
+    "image": "images/194.webp",
+    "accepted": [
+      "心花怒放"
+    ],
+    "difficulty": 7.39
+  },
+  {
+    "id": "195",
+    "entryId": "975",
+    "text": "九霄雲外",
+    "zhuyin": "ㄐㄧㄡˇ　ㄒㄧㄠ　ㄩㄣˊ　ㄨㄞˋ",
+    "definition": "九霄，指極高的天空。「九霄雲外」比喻天上極其高遠之處。語本唐．劉禹錫〈同樂天登棲靈寺塔〉詩。",
+    "sourceUrl": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=975",
+    "image": "images/195.webp",
+    "accepted": [
+      "九霄雲外"
+    ],
+    "difficulty": 6.31
   }
 ]

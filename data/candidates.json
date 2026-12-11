@@ -2168,6 +2168,61 @@
       "sourceRow": 1316,
       "sourceCategory": "主條成語",
       "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%BA%BA%E5%8E%BB%E6%A8%93%E7%A9%BA&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 190,
+      "text": "水泄不通",
+      "isMainText": true,
+      "entryId": "330",
+      "sourceNumber": "330",
+      "sourceRow": 331,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%B0%B4%E6%B3%84%E4%B8%8D%E9%80%9A&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 191,
+      "text": "背水一戰",
+      "isMainText": true,
+      "entryId": "1587",
+      "sourceNumber": "1586",
+      "sourceRow": 1587,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E8%83%8C%E6%B0%B4%E4%B8%80%E6%88%B0&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 192,
+      "text": "明珠暗投",
+      "isMainText": true,
+      "entryId": "1610",
+      "sourceNumber": "1609",
+      "sourceRow": 1610,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E6%98%8E%E7%8F%A0%E6%9A%97%E6%8A%95&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 193,
+      "text": "心花怒放",
+      "isMainText": true,
+      "entryId": "445",
+      "sourceNumber": "445",
+      "sourceRow": 446,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E5%BF%83%E8%8A%B1%E6%80%92%E6%94%BE&qTp=1"
+    },
+    {
+      "list": "primary",
+      "order": 194,
+      "text": "九霄雲外",
+      "isMainText": true,
+      "entryId": "975",
+      "sourceNumber": "975",
+      "sourceRow": 976,
+      "sourceCategory": "主條成語",
+      "searchUrl": "https://dict.idioms.moe.edu.tw/idiomList.jsp?idiom=%E4%B9%9D%E9%9C%84%E9%9B%B2%E5%A4%96&qTp=1"
     }
   ],
   "replacements": [
@@ -3276,6 +3331,31 @@
       "id": "190",
       "text": "人去樓空",
       "entryId": "1315"
+    },
+    {
+      "id": "191",
+      "text": "水泄不通",
+      "entryId": "330"
+    },
+    {
+      "id": "192",
+      "text": "背水一戰",
+      "entryId": "1587"
+    },
+    {
+      "id": "193",
+      "text": "明珠暗投",
+      "entryId": "1610"
+    },
+    {
+      "id": "194",
+      "text": "心花怒放",
+      "entryId": "445"
+    },
+    {
+      "id": "195",
+      "text": "九霄雲外",
+      "entryId": "975"
     }
   ],
   "replacementApproval": "2026-12-02 使用者維持排除規則，明確指定並授權共 22 題原位替換；其餘 28 題全欄位不變",
@@ -4119,6 +4199,36 @@
       "text": "人去樓空",
       "approved": true,
       "reason": "使用者 2026-12-10 確認構圖，具象第 8 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "191",
+      "text": "水泄不通",
+      "approved": true,
+      "reason": "使用者 2026-12-11 確認構圖，具象第 9 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "192",
+      "text": "背水一戰",
+      "approved": true,
+      "reason": "使用者 2026-12-11 確認構圖，具象第 9 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "193",
+      "text": "明珠暗投",
+      "approved": true,
+      "reason": "使用者 2026-12-11 確認構圖，具象第 9 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "194",
+      "text": "心花怒放",
+      "approved": true,
+      "reason": "使用者 2026-12-11 確認構圖，具象第 9 批（中等級）；圖片來源見 raw-images/log.md"
+    },
+    {
+      "id": "195",
+      "text": "九霄雲外",
+      "approved": true,
+      "reason": "使用者 2026-12-11 確認構圖，具象第 9 批（中等級）；圖片來源見 raw-images/log.md"
     }
   ],
   "groupingApproval": "2026-12-06 使用者核可：取消固定關卡順序，改為依難度分數（data/difficulty-scores.json）每次開新一組時抽 10 題（易 4、中 3、難 3），同分隨機，題庫題數取 10 的倍數、多餘的最難題暫不計入。"

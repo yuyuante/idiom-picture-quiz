@@ -1481,3 +1481,47 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A two-story ancient Chinese wooden building with doors and windows wide open, the rooms inside empty except for a table and a few chairs, fallen leaves on the ground, and a single person seen from behind walking away down the road into the distance. The empty building left behind must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+第 16 階段新增（具象第 9 批，2026-12-11 使用者核可構圖，由 Claude 擬定）
+
+狀態：構圖使用者 2026-12-11 已確認。題號 191 至 195，皆為成語典主條成語，不在題庫內。
+
+### 191 水泄不通
+
+構圖說明：單格。窄巷口擠滿古裝人群，前後排緊貼，後排踮腳伸頭，沒有任何縫隙。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A narrow ancient Chinese alley entrance completely packed with a dense crowd of people standing shoulder to shoulder, back rows standing on tiptoe and craning their necks, with no gap anywhere between them. The tightly packed crowd blocking the alley must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 192 背水一戰
+
+構圖說明：單格。一排古代士兵背對寬闊河流列陣，面向前方，手持長矛與盾，神情堅定，不畫衝突。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A line of ancient Chinese soldiers standing in formation with their backs to a wide river, facing forward with spears and shields and firm determined expressions. The river directly behind their backs and the lined-up soldiers facing forward must be the focus. No fighting, no blood, no injury. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 193 明珠暗投
+
+構圖說明：兩格並排。左格：一顆發亮的大珍珠；右格：昏暗夜路上，一名行人面對從暗處飛來的珍珠，神情疑惑，沒有接。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. Two panels side by side, divided by a thin vertical line. Left panel: one large glowing pearl on a plain background. Right panel: a dark night road where a lone ancient Chinese passerby looks puzzled and does not catch a glowing pearl that is tossed toward him out of the darkness. The glowing pearl being thrown into the dark toward an unprepared passerby must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 194 心花怒放
+
+構圖說明：單格。一個人張開雙臂開懷大笑，胸口綻開一朵大花，花瓣向外舒展。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A joyful ancient Chinese person with arms flung wide open and laughing, with one large blooming flower bursting open from the center of the chest, petals spreading outward. The big flower blooming from the chest must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 195 九霄雲外
+
+構圖說明：單格。一頂帽子被風吹上高空雲層之上，下方小小的人抬頭張望。
+
+英文提示詞：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An ancient Chinese hat blown by the wind far up above the highest layers of clouds in the sky, with a tiny person far below on the ground looking up with open arms. The hat floating high above the clouds, very far from the person, must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
