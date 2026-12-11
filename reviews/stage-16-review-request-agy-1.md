@@ -7,7 +7,7 @@
 
 ## 範圍
 
-最新提交 HEAD（`git show HEAD --stat`）：題庫由 190 題擴充為 195 題（191 至 195：水泄不通、背水一戰、明珠暗投、心花怒放、九霄雲外）。實作說明見 reviews/stage-16-implementation.md。另含 HEAD 前一提交 scripts/check-anagrams.test.ts 逾時上限 30 秒改 60 秒（第 3 類既有問題，使用者已同意，請確認斷言未被弱化）。
+最新提交 HEAD（`git show HEAD --stat`）：題庫由 190 題擴充為 195 題（191 至 195：水泄不通、背水一戰、明珠暗投、心花怒放、九霄雲外）。實作說明見 reviews/stage-16-implementation.md。另含 提交 bba4745（已推送）scripts/check-anagrams.test.ts 逾時上限 30 秒改 60 秒（第 3 類既有問題，使用者已同意，請確認斷言未被弱化）。
 
 ## 複核重點
 
