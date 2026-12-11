@@ -1569,3 +1569,49 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 英文提示詞：
 
 Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. An elderly ancient Chinese person with white hair sitting at a small table beside an open window, with a single large candle on the table whose flame is bent sideways by the wind and almost going out, and a curtain blowing. The large flickering candle flame must be the focus. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+第 18 階段重生（2026-12-11 使用者核可，由 Claude 擬定）
+
+狀態：使用者 2026-12-11 同意處理 6 題風格重生（15、19、34、36、40、48）與 46 的 b 圖。提示詞版本 v2：構圖與內容同前，15 與 46 補上「No modern clothing or Western elements.」（其餘 5 題原提示詞已含此句）。舊圖保留為 NN-v1-a、NN-v1-b；46 只補產生 b，保留現有 46-a。
+
+### 15 如魚得水
+
+英文提示詞（v2）：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A lively fish swims freely in abundant clear water, fins spread comfortably and tail curving in an easy motion. Use a simple pond cross-section with a visible water surface and a few aquatic plants. Emphasize ease and belonging in the water. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 19 三人成虎
+
+英文提示詞（v2）：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless sequence of three small connected scenes shows three different ancient Chinese messengers successively reporting to the same ruler and pointing toward an empty marketplace. The ruler changes from skeptical to worried to frightened. In the final scene only, a soft-edged imagination bubble contains a tiger silhouette. The real marketplace stays empty of tigers. No speech text or written symbols. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 34 虎頭蛇尾
+
+英文提示詞（v2）：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. One symbolic creature in full side view has an impressively large fierce tiger head with recognizable stripes and whiskers, but its body rapidly tapers into a tiny thin snake tail. Keep the head and tail joined as one creature and exaggerate the strong beginning versus feeble ending. No separate snake, dragon, wings, or Western heraldry. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 36 守口如瓶
+
+英文提示詞（v2）：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A person in ancient Chinese robes keeps their lips firmly closed and calmly shakes their head while another person leans forward inquisitively. Beside the silent person stands an earthenware bottle with its mouth tightly closed by a snug stopper, creating a clear visual parallel between sealed bottle and closed mouth. Convey keeping a secret. No speech bubbles, zippers, tape, stitches, or injury to the mouth. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 40 草木皆兵
+
+英文提示詞（v2）：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A frightened ancient Chinese general peers from a Chinese city wall toward a hillside covered only with grasses and trees. A soft-edged imagination inset echoes those exact plant silhouettes as spear-carrying enemy soldiers. Keep the real hillside visibly free of people, showing fear turning harmless vegetation into imagined enemies. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 46 削足適履
+
+英文提示詞（v2）：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A stubborn man sits on a low stool comparing his bare foot with a shoe visibly much too small. One hand holds the undersized shoe beside his foot; the other holds a small knife poised near, but never touching, the foot. Suggest the misguided intention to alter the foot to fit the shoe. No cutting, injuries, or blood. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.
+
+### 48 張冠李戴
+
+英文提示詞（v2）：
+
+Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white background, no text, no letters, no numbers, no Chinese characters, no signs, no captions. A wordless two-panel story shows the same two ancient Chinese men with distinct clothing colors. Left: each wears a different hat matching his own robe. Right: a confused attendant mistakenly places the first man's distinctive hat on the second man, while the bareheaded owner reaches to reclaim it. Preserve faces, robe colors, and hat shapes across panels to make mistaken ownership clear. No names or labels. No modern clothing or Western elements. No written marks, signage, calligraphy, seals, or watermarks on any surface.

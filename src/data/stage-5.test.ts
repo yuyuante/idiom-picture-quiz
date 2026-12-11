@@ -61,18 +61,18 @@ describe('第 5 階段變更邊界', () => {
   });
 
   const replaced = Object.keys(replacements);
-  // 07、24、38 文字未變，但圖片因現代或西式元素於 2026-12-05 重生；基準圖片比對改為排除這 3 題。
-  const regenerated = ['07', '24', '38'];
+  // 07、24、38 文字未變，但圖片因現代或西式元素於 2026-12-05 重生；15 同樣文字未變，於 2026-12-11 重生（第 18 階段）。基準圖片比對改為排除這 4 題。
+  const regenerated = ['07', '24', '38', '15'];
   const rebuilt = [...replaced, ...regenerated];
   const baseIds = Array.from({ length: 50 }, (_, index) => String(index + 1).padStart(2, '0'));
   const allIds = [...baseIds, ...Array.from({ length: 150 }, (_, index) => String(index + 51))];
   const selection = JSON.parse(readFileSync('raw-images/selection.json', 'utf8')) as Record<string, string>;
   const sha = (path: string) => createHash('sha256').update(readFileSync(path)).digest('hex');
 
-  it('未替換也未重生的 25 題 public 圖片與階段前逐位元組相同', () => {
+  it('未替換也未重生的 24 題 public 圖片與階段前逐位元組相同', () => {
     const publicEntries = Object.entries(baseline.hashes).filter(([p]) => p.startsWith('public/images/'));
     expect(publicEntries.map(([p]) => p).sort()).toEqual(baseIds.map(id => `public/images/${id}.webp`));
-    expect(publicEntries.filter(([p]) => !rebuilt.includes(p.slice('public/images/'.length, -'.webp'.length)))).toHaveLength(25);
+    expect(publicEntries.filter(([p]) => !rebuilt.includes(p.slice('public/images/'.length, -'.webp'.length)))).toHaveLength(24);
     for (const [path, hash] of publicEntries) {
       const id = path.slice('public/images/'.length, -'.webp'.length);
       if (rebuilt.includes(id)) continue;
@@ -88,7 +88,7 @@ describe('第 5 階段變更邊界', () => {
   it('未替換題的 raw 圖片與階段前逐位元組相同；替換題的新 a、b 原圖都存在', () => {
     const rawEntries = Object.entries(baseline.hashes).filter(([p]) => p.startsWith('raw-images/') && p.endsWith('.png'));
     const protectedRaw = rawEntries.filter(([p]) => !rebuilt.includes(p.slice('raw-images/'.length, 'raw-images/'.length + 2)));
-    expect(protectedRaw).toHaveLength(51);
+    expect(protectedRaw).toHaveLength(49);
     for (const [path, hash] of protectedRaw) {
       expect(existsSync(path), `原圖缺少：${path}`).toBe(true);
       expect(sha(path), path).toBe(hash);

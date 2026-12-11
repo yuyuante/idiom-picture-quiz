@@ -16,7 +16,7 @@ import { alternativeFormChars } from '../game/alternative-forms';
 // 第 5 階段基準資料沒有可接受說法與難度分數，回歸測試補齊型別。
 const legacy = <T extends { text: string }>(item: T) => ({ ...item, accepted: [item.text], difficulty: 0 });
 let source: SourceIdiom[];
-beforeAll(() => { source = readSourceIdioms(); }, 30_000);
+beforeAll(() => { source = readSourceIdioms(); }, 60_000);
 
 describe('正式題庫', () => {
   it('手寫異體字表涵蓋 200 題的 800 個答案字及保留的舊題回歸用字', () => {

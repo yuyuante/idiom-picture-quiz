@@ -662,3 +662,38 @@ Flat vector illustration, square 1:1, simple shapes, soft pastel palette, white 
 - 198a：兩針尖對頂在中央，紅藍線都穿過針孔；b 的線只掛在針孔外側。199a：馬頭居中，六名士兵全抬頭望馬頭；b 的馬飾較雜。
 - 200a：燭台與火焰大而居中，火焰被風吹斜，窗簾飄動；b 的蠟燭偏小。
 - 狀態：待複核。
+
+
+## 第 18 階段重生（2026-12-11）
+
+製作方工具：Claude Code（提示詞）；生圖方工具：Codex（內建 image_generation）；審查方工具：待審查。提示詞版本：v2，逐字使用 prompts/image-prompts.md 第 18 階段重生段落。
+
+| 檔名 | 原始路徑 | 提示詞版本 | 產生時間（UTC，工具回傳後記錄） | 結果 |
+|---|---|---|---|---|
+| 15-a.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-54aca233-b6f8-4688-84ec-11274044ff29.png | v2 | 2026-12-11T14:34:21.4012571Z | 成功 |
+| 15-b.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-551ddf67-7fcc-458b-a78d-1c867f93b131.png | v2 | 2026-12-11T14:35:13.2563912Z | 成功 |
+| 19-a.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-a214a867-1993-4eee-9277-6a995e6fec54.png | v2 | 2026-12-11T14:36:45.7807256Z | 成功 |
+| 19-b.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-c04a5f26-7522-4255-a101-3193f5b75f58.png | v2 | 2026-12-11T14:38:25.3484579Z | 成功 |
+| 34-a.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-40ffbf06-763b-4b7f-852a-754ec20fd0ec.png | v2 | 2026-12-11T14:39:11.5401863Z | 成功 |
+| 34-b.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-0190815d-f822-4c1d-b1b2-d4336f9cabaf.png | v2 | 2026-12-11T14:39:51.2390759Z | 成功 |
+| 36-a.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-1d77ec2b-e107-4e61-bdde-cf2409a4d878.png | v2 | 2026-12-11T14:40:34.8909195Z | 成功 |
+| 36-b.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-3c390556-b970-4967-9221-07fc7ba52656.png | v2 | 2026-12-11T14:41:26.0070912Z | 成功 |
+| 40-a.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-f14ca519-4fd9-4922-8256-cd6b1d285cd3.png | v2 | 2026-12-11T14:44:23.5237624Z | 成功 |
+| 40-b.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-e1afb3de-65af-49ad-8323-6ffa20fd15fe.png | v2 | 2026-12-11T14:45:16.3185900Z | 成功 |
+| 48-a.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-fed9a812-0491-4dd3-815d-29aeb0acfe77.png | v2 | 2026-12-11T14:46:22.3736464Z | 成功 |
+| 48-b.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-666c6d3f-44ce-4e23-ad4e-1f8e0f68daea.png | v2 | 2026-12-11T14:47:18.1878083Z | 成功 |
+| 46-b.png | C:\Users\user\.codex\generated_images\01a26585-523e-7e70-b27c-49d1688a4abc\exec-9f8bf609-ce50-4e2f-9d76-556a33575644.png | v2 | 2026-12-11T14:48:19.6969867Z | 成功 |
+
+- 本批成功 13 張，失敗 0 張，跳過 0 張，重試 0 次；未遇 HTTP 429、額度不足或生圖拒絕。
+- 存檔核對：13 張 PNG 檔頭與來源／副本 SHA256 全數相符，13 筆日誌齊全；46-a.png SHA256 與生圖前相同。PowerShell 核對指令退出碼 0。
+- 狀態：待審查與使用者挑圖；未修改 selection.json、未轉檔。依本次任務要求，讀取任務後未執行 Git 指令。
+
+## 第 18 階段選圖（2026-12-11）
+
+選圖由 Claude Code 逐題比對 a、b：15a、19b、34b、36a、40b、46a（維持，不改）、48b。標準：題意主體明顯、縮成 512 見方後仍可辨識、無文字符號、無現代或西式元素。
+- 15a：魚仰頭擺尾，荷花與水草齊全；b 的魚身偏小。19b：三格之間有箭頭，順序清楚；a 無箭頭。
+- 34b：虎頭大而威猛，尾細如蛇，頭尾連為一體；a 相近，b 的頭部比例更突出。36a：陶瓶以瓶塞封口，搖頭殘影清楚；b 無殘影。
+- 40b：真實山坡只有草木，想像泡泡內為同樣輪廓的持矛士兵；a 的真實草坡有風吹動，易誤為真有埋伏。
+- 48b：僕人正把藍帽戴到紫衣人頭上，原主人伸手要取回，動作最清楚；a 的帽色與衣色對應較弱。
+- 46：新生成 46-b 後與 46-a 比較，兩張相近，維持 46a，因此 selection 不變。46-b 這次未被安全系統拒絕。
+- 狀態：待複核。
