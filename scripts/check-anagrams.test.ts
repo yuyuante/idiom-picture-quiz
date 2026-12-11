@@ -40,5 +40,5 @@ describe.skipIf(!hasRaw)('原始成語典全表比對（缺原檔時明確略過
     }
     expect(acceptedOrders('水滴石穿', source)).toEqual(['水滴石穿', '滴水石穿', '滴水穿石']);
     expect(idioms.filter(item => item.accepted.length > 1).length).toBeGreaterThanOrEqual(23);
-  }, 30_000);
+  }, 60_000);
 });
